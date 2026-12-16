@@ -1,0 +1,754 @@
+{
+  "allergens": [
+    {"id": "gluten", "name": "Gluten"},
+    {"id": "sut", "name": "Süt"},
+    {"id": "yumurta", "name": "Yumurta"},
+    {"id": "kuruyemis", "name": "Kuruyemiş"},
+    {"id": "soya", "name": "Soya"},
+    {"id": "balik", "name": "Balık ve deniz ürünü"},
+    {"id": "susam", "name": "Susam"},
+    {"id": "kereviz", "name": "Kereviz"},
+    {"id": "hardal", "name": "Hardal"}
+  ],
+  "categories": {
+    "ana": [
+      {"id": "makarna", "name": "Makarna", "image": "img/kategori/makarna.svg", "alt": "Üzerinde domates sosu olan spagetti tabağı çizimi"},
+      {"id": "et", "name": "Et", "image": "img/kategori/et.svg", "alt": "Izgara biftek tabağı çizimi"},
+      {"id": "tavuk", "name": "Tavuk", "image": "img/kategori/tavuk.svg", "alt": "Tavuk but tabağı çizimi"},
+      {"id": "deniz", "name": "Deniz ürünleri", "image": "img/kategori/deniz.svg", "alt": "Limonlu balık tabağı çizimi"},
+      {"id": "sebze", "name": "Sebze ve vegan", "image": "img/kategori/sebze.svg", "alt": "Brokoli, havuç ve domates tabağı çizimi"},
+      {"id": "salata", "name": "Salata", "image": "img/kategori/salata.svg", "alt": "Domatesli yeşil salata çizimi"},
+      {"id": "corba", "name": "Çorba", "image": "img/kategori/corba.svg", "alt": "Kıtır ekmekli mercimek çorbası çizimi"},
+      {"id": "kahvalti", "name": "Kahvaltı", "image": "img/kategori/kahvalti.svg", "alt": "Sahanda iki yumurta çizimi"},
+      {"id": "tatli", "name": "Tatlı", "image": "img/kategori/tatli.svg", "alt": "Dondurmalı brownie çizimi"},
+      {"id": "icecek", "name": "İçecek", "image": "img/kategori/icecek.svg", "alt": "Limonlu ve buzlu içecek çizimi"}
+    ],
+    "fit": [
+      {"id": "protein", "name": "Protein ağırlıklı"},
+      {"id": "karbonhidrat", "name": "Karbonhidrat ağırlıklı"},
+      {"id": "keto", "name": "Keto"},
+      {"id": "vegan", "name": "Vegan"},
+      {"id": "dusuk", "name": "Düşük kalori"},
+      {"id": "atistirmalik", "name": "Fit atıştırmalık"}
+    ]
+  },
+  "builder": {
+    "defaultLimit": 750,
+    "main": [
+      { "name": "Et", "options": [
+        {"ingredient": "bonfile", "grams": 150, "step": 10},
+        {"ingredient": "kofte", "grams": 150, "step": 10},
+        {"ingredient": "kuzu-pirzola", "grams": 150, "step": 10}
+      ] },
+      { "name": "Tavuk", "options": [
+        {"ingredient": "tavuk-gogsu", "grams": 150, "step": 10},
+        {"ingredient": "tavuk-but", "grams": 150, "step": 10},
+        {"ingredient": "yogurtlu-tavuk-sis", "grams": 150, "step": 10}
+      ] },
+      { "name": "Sebze", "options": [
+        {"ingredient": "tofu", "grams": 150, "step": 10},
+        {"ingredient": "falafel", "grams": 120, "step": 10},
+        {"ingredient": "baharatli-nohut", "grams": 150, "step": 10}
+      ] }
+    ],
+    "extras": [
+      { "name": "Karbonhidrat", "options": [
+        {"ingredient": "bulgur", "grams": 100, "step": 10},
+        {"ingredient": "pirinc-pilavi", "grams": 100, "step": 10},
+        {"ingredient": "kinoa", "grams": 100, "step": 10},
+        {"ingredient": "tam-bugday-makarna", "grams": 100, "step": 10},
+        {"ingredient": "firin-patates", "grams": 120, "step": 10},
+        {"ingredient": "lavas", "grams": 50, "step": 10}
+      ] },
+      { "name": "Sebze", "options": [
+        {"ingredient": "brokoli", "grams": 80, "step": 10},
+        {"ingredient": "yesillik", "grams": 40, "step": 10},
+        {"ingredient": "izgara-sebze", "grams": 100, "step": 10},
+        {"ingredient": "ceri-domates", "grams": 60, "step": 10},
+        {"ingredient": "avokado", "grams": 50, "step": 10},
+        {"ingredient": "misir", "grams": 40, "step": 10}
+      ] },
+      { "name": "Sos ve ekstra", "options": [
+        {"ingredient": "yogurt", "grams": 60, "step": 10},
+        {"ingredient": "humus", "grams": 40, "step": 10},
+        {"ingredient": "zeytinyagi", "grams": 10, "step": 5},
+        {"ingredient": "tahin", "grams": 15, "step": 5},
+        {"ingredient": "beyaz-peynir", "grams": 30, "step": 10},
+        {"ingredient": "ceviz", "grams": 15, "step": 5},
+        {"ingredient": "balli-hardal", "grams": 20, "step": 5},
+        {"ingredient": "soya-sosu", "grams": 15, "step": 5}
+      ] }
+    ]
+  },
+  "ingredients": {
+    "lazanya-yapragi": {"name": "Lazanya yaprağı", "kcal": 356, "protein": 13, "carb": 69, "fat": 3, "allergens": ["gluten", "yumurta"], "diet": "vejetaryen", "color": "#e8c468"},
+    "dana-kiyma": {"name": "Dana kıyma", "kcal": 250, "protein": 26, "carb": 0, "fat": 16, "allergens": [], "diet": "et", "color": "#a8583c"},
+    "domates-sosu": {"name": "Domates sosu", "kcal": 50, "protein": 1.5, "carb": 7, "fat": 2, "allergens": [], "diet": "vegan", "color": "#e0492f"},
+    "besamel": {"name": "Beşamel sos", "kcal": 154, "protein": 4, "carb": 10, "fat": 11, "allergens": ["sut", "gluten"], "diet": "vejetaryen", "color": "#f3e6c4"},
+    "mozzarella": {"name": "Mozzarella", "kcal": 300, "protein": 22, "carb": 2.2, "fat": 22, "allergens": ["sut"], "diet": "vejetaryen", "color": "#fbf3dc"},
+    "parmesan": {"name": "Parmesan", "kcal": 400, "protein": 36, "carb": 4, "fat": 28, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f0d27a"},
+    "sogan-sarimsak": {"name": "Soğan ve sarımsak", "kcal": 50, "protein": 1.5, "carb": 11, "fat": 0.1, "allergens": [], "diet": "vegan", "color": "#d9b8d6"},
+    "kereviz": {"name": "Kereviz sapı", "kcal": 14, "protein": 0.7, "carb": 3, "fat": 0.2, "allergens": ["kereviz"], "diet": "vegan", "color": "#b7d77a"},
+    "feslegen": {"name": "Fesleğen", "kcal": 23, "protein": 3.2, "carb": 2.7, "fat": 0.6, "allergens": [], "diet": "vegan", "color": "#4fa047"},
+    "spagetti": {"name": "Spagetti", "kcal": 158, "protein": 5.8, "carb": 31, "fat": 0.9, "allergens": ["gluten"], "diet": "vegan", "color": "#ecc96f"},
+    "bolonez-sos": {"name": "Bolonez sos", "kcal": 125, "protein": 9, "carb": 6, "fat": 7, "allergens": ["kereviz"], "diet": "et", "color": "#c4472d"},
+    "fettuccine": {"name": "Fettuccine", "kcal": 165, "protein": 6, "carb": 31, "fat": 1.8, "allergens": ["gluten", "yumurta"], "diet": "vejetaryen", "color": "#efd07c"},
+    "alfredo-sos": {"name": "Alfredo sos", "kcal": 250, "protein": 5, "carb": 5, "fat": 23, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f6ebcb"},
+    "tavuk-gogsu": {"name": "Tavuk göğsü", "kcal": 165, "protein": 31, "carb": 0, "fat": 3.6, "allergens": [], "diet": "et", "color": "#e6ac6c"},
+    "mantar": {"name": "Mantar", "kcal": 28, "protein": 3, "carb": 4, "fat": 0.5, "allergens": [], "diet": "vegan", "color": "#bfa58c"},
+    "penne": {"name": "Penne", "kcal": 158, "protein": 5.8, "carb": 31, "fat": 0.9, "allergens": ["gluten"], "diet": "vegan", "color": "#e9c15f"},
+    "kabak": {"name": "Kabak", "kcal": 20, "protein": 1.2, "carb": 3.3, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#8fc45a"},
+    "biber": {"name": "Biber", "kcal": 30, "protein": 1, "carb": 6, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#e5862f"},
+    "zeytinyagi": {"name": "Zeytinyağı", "kcal": 884, "protein": 0, "carb": 0, "fat": 100, "allergens": [], "diet": "vegan", "color": "#c2b136"},
+    "manti": {"name": "Mantı", "kcal": 215, "protein": 9, "carb": 33, "fat": 5, "allergens": ["gluten", "yumurta"], "diet": "et", "color": "#e7cf9c"},
+    "sarimsakli-yogurt": {"name": "Sarımsaklı yoğurt", "kcal": 65, "protein": 3.5, "carb": 5, "fat": 3.4, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f7f4ea"},
+    "pul-biberli-tereyagi": {"name": "Tereyağlı pul biber", "kcal": 680, "protein": 1, "carb": 4, "fat": 74, "allergens": ["sut"], "diet": "vejetaryen", "color": "#d9541e"},
+    "nane": {"name": "Nane", "kcal": 44, "protein": 3.3, "carb": 8, "fat": 0.7, "allergens": [], "diet": "vegan", "color": "#5fae5a"},
+    "kofte": {"name": "Izgara köfte", "kcal": 230, "protein": 19, "carb": 6, "fat": 14.5, "allergens": ["gluten", "yumurta"], "diet": "et", "color": "#9c5237"},
+    "bulgur": {"name": "Bulgur pilavı", "kcal": 120, "protein": 3.5, "carb": 22, "fat": 2.2, "allergens": ["gluten"], "diet": "vegan", "color": "#d7a650"},
+    "kozlenmis-sebze": {"name": "Közlenmiş biber ve domates", "kcal": 38, "protein": 1.2, "carb": 7, "fat": 0.6, "allergens": [], "diet": "vegan", "color": "#dd5a35"},
+    "piyaz": {"name": "Piyaz", "kcal": 130, "protein": 6.5, "carb": 16, "fat": 4.5, "allergens": [], "diet": "vegan", "color": "#e9dcc0"},
+    "yogurt": {"name": "Yoğurt", "kcal": 61, "protein": 3.5, "carb": 4.7, "fat": 3.3, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f8f5ee"},
+    "bonfile": {"name": "Bonfile", "kcal": 200, "protein": 29, "carb": 0, "fat": 9, "allergens": [], "diet": "et", "color": "#94463b"},
+    "firin-patates": {"name": "Fırın patates", "kcal": 110, "protein": 2.4, "carb": 21, "fat": 2, "allergens": [], "diet": "vegan", "color": "#e4b552"},
+    "brokoli": {"name": "Brokoli", "kcal": 35, "protein": 2.4, "carb": 7, "fat": 0.4, "allergens": [], "diet": "vegan", "color": "#58a348"},
+    "tereyagi": {"name": "Tereyağı", "kcal": 717, "protein": 0.9, "carb": 0.1, "fat": 81, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f5d95e"},
+    "kuzu-pirzola": {"name": "Kuzu pirzola", "kcal": 270, "protein": 25, "carb": 0, "fat": 19, "allergens": [], "diet": "et", "color": "#a64f45"},
+    "yesillik": {"name": "Yeşillik", "kcal": 18, "protein": 1.4, "carb": 3.2, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#79b84c"},
+    "adana": {"name": "Adana kebap", "kcal": 275, "protein": 18, "carb": 2, "fat": 22, "allergens": [], "diet": "et", "color": "#b0472c"},
+    "lavas": {"name": "Lavaş", "kcal": 275, "protein": 9, "carb": 56, "fat": 1.5, "allergens": ["gluten"], "diet": "vegan", "color": "#ead2a2"},
+    "pirinc-pilavi": {"name": "Pirinç pilavı", "kcal": 145, "protein": 2.6, "carb": 28, "fat": 2.5, "allergens": [], "diet": "vegan", "color": "#faf2de"},
+    "kuru-fasulye": {"name": "Kuru fasulye", "kcal": 118, "protein": 7.5, "carb": 20, "fat": 1, "allergens": [], "diet": "vegan", "color": "#e3c7a0"},
+    "kusbasi": {"name": "Dana kuşbaşı", "kcal": 215, "protein": 29, "carb": 0, "fat": 11, "allergens": [], "diet": "et", "color": "#8f4a38"},
+    "salca": {"name": "Salçalı sos", "kcal": 75, "protein": 2, "carb": 10, "fat": 3, "allergens": [], "diet": "vegan", "color": "#d43f25"},
+    "hunkar": {"name": "Beğendi (közlenmiş patlıcan püresi)", "kcal": 115, "protein": 3.5, "carb": 9, "fat": 7.5, "allergens": ["sut", "gluten"], "diet": "vejetaryen", "color": "#cfc09a"},
+    "hamburger-ekmegi": {"name": "Hamburger ekmeği", "kcal": 275, "protein": 9, "carb": 49, "fat": 4.5, "allergens": ["gluten", "susam"], "diet": "vejetaryen", "color": "#dba556"},
+    "burger-kofte": {"name": "Dana burger köftesi", "kcal": 240, "protein": 22, "carb": 2, "fat": 16, "allergens": [], "diet": "et", "color": "#8d4630"},
+    "cheddar": {"name": "Cheddar", "kcal": 403, "protein": 25, "carb": 1.3, "fat": 33, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f2a532"},
+    "karamelize-sogan": {"name": "Karamelize soğan", "kcal": 110, "protein": 1.2, "carb": 15, "fat": 5, "allergens": [], "diet": "vegan", "color": "#c08a4e"},
+    "patates-kizartmasi": {"name": "Patates kızartması", "kcal": 290, "protein": 3.4, "carb": 38, "fat": 14, "allergens": [], "diet": "vegan", "color": "#efc04e"},
+    "kinoa": {"name": "Kinoa", "kcal": 120, "protein": 4.4, "carb": 21, "fat": 1.9, "allergens": [], "diet": "vegan", "color": "#dcc59a"},
+    "tavuk-sis": {"name": "Tavuk şiş", "kcal": 170, "protein": 27, "carb": 2, "fat": 6, "allergens": ["sut"], "diet": "et", "color": "#dd9650"},
+    "tavuk-but": {"name": "Derisiz tavuk but", "kcal": 190, "protein": 25, "carb": 0, "fat": 10, "allergens": [], "diet": "et", "color": "#cf8f58"},
+    "domates": {"name": "Domates", "kcal": 18, "protein": 0.9, "carb": 3.9, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#ea5a42"},
+    "kori-sos": {"name": "Köri sos", "kcal": 130, "protein": 2, "carb": 7, "fat": 10.5, "allergens": ["sut", "hardal"], "diet": "vejetaryen", "color": "#e6a51f"},
+    "tortilla": {"name": "Tortilla", "kcal": 300, "protein": 8, "carb": 50, "fat": 7.5, "allergens": ["gluten"], "diet": "vegan", "color": "#ecd5a0"},
+    "avokado": {"name": "Avokado", "kcal": 160, "protein": 2, "carb": 8.5, "fat": 14.7, "allergens": [], "diet": "vegan", "color": "#a5c64f"},
+    "tam-bugday-lavas": {"name": "Tam buğday lavaş", "kcal": 260, "protein": 9.5, "carb": 46, "fat": 4, "allergens": ["gluten"], "diet": "vegan", "color": "#c89a5f"},
+    "somon": {"name": "Izgara somon", "kcal": 208, "protein": 22, "carb": 0, "fat": 13, "allergens": ["balik"], "diet": "et", "color": "#f08a63"},
+    "limonlu-tereyagi": {"name": "Limonlu tereyağı", "kcal": 650, "protein": 0.8, "carb": 1, "fat": 72, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f6e06a"},
+    "levrek": {"name": "Levrek", "kcal": 125, "protein": 23, "carb": 0, "fat": 3.5, "allergens": ["balik"], "diet": "et", "color": "#d9d6d3"},
+    "limon": {"name": "Limon", "kcal": 29, "protein": 1.1, "carb": 9, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#f4e04d"},
+    "karides": {"name": "Karides", "kcal": 99, "protein": 23, "carb": 0.3, "fat": 0.6, "allergens": ["balik"], "diet": "et", "color": "#f39a7f"},
+    "falafel": {"name": "Falafel", "kcal": 290, "protein": 11, "carb": 31, "fat": 14, "allergens": ["gluten", "susam"], "diet": "vegan", "color": "#b5813e"},
+    "humus": {"name": "Humus", "kcal": 180, "protein": 7, "carb": 15, "fat": 10.5, "allergens": ["susam"], "diet": "vegan", "color": "#e6cf96"},
+    "tahin": {"name": "Tahin", "kcal": 610, "protein": 18, "carb": 19, "fat": 54, "allergens": ["susam"], "diet": "vegan", "color": "#cfa767"},
+    "tofu": {"name": "Tofu", "kcal": 125, "protein": 13.5, "carb": 3, "fat": 7, "allergens": ["soya"], "diet": "vegan", "color": "#f4ead2"},
+    "pirinc-eristesi": {"name": "Pirinç eriştesi", "kcal": 110, "protein": 1.8, "carb": 25, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#f5eddb"},
+    "yer-fistigi": {"name": "Yer fıstığı", "kcal": 585, "protein": 25, "carb": 18, "fat": 49, "allergens": ["kuruyemis"], "diet": "vegan", "color": "#c78d4c"},
+    "soya-sosu": {"name": "Soya sosu", "kcal": 60, "protein": 8, "carb": 6, "fat": 0.1, "allergens": ["soya", "gluten"], "diet": "vegan", "color": "#8b5a3c"},
+    "havuc": {"name": "Havuç", "kcal": 41, "protein": 0.9, "carb": 9, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#f0852d"},
+    "mercimek-koftesi": {"name": "Mercimek köftesi", "kcal": 165, "protein": 6.5, "carb": 26, "fat": 4, "allergens": ["gluten"], "diet": "vegan", "color": "#d9702e"},
+    "marul": {"name": "Marul", "kcal": 15, "protein": 1.4, "carb": 2.5, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#94c95d"},
+    "taze-fasulye": {"name": "Taze fasulye", "kcal": 35, "protein": 1.9, "carb": 7, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#69a844"},
+    "krema": {"name": "Krema", "kcal": 200, "protein": 2.8, "carb": 4, "fat": 19.5, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f8efd8"},
+    "karnabahar": {"name": "Karnabahar", "kcal": 28, "protein": 2, "carb": 5, "fat": 0.4, "allergens": [], "diet": "vegan", "color": "#f1ead0"},
+    "nohut": {"name": "Nohut", "kcal": 160, "protein": 8.5, "carb": 26, "fat": 2.6, "allergens": [], "diet": "vegan", "color": "#deb66b"},
+    "tatli-patates": {"name": "Tatlı patates", "kcal": 90, "protein": 2, "carb": 20.5, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#e8772c"},
+    "salatalik": {"name": "Salatalık", "kcal": 15, "protein": 0.7, "carb": 3.4, "fat": 0.1, "allergens": [], "diet": "vegan", "color": "#9fd17a"},
+    "sogan": {"name": "Soğan", "kcal": 40, "protein": 1.1, "carb": 9, "fat": 0.1, "allergens": [], "diet": "vegan", "color": "#cfa6cc"},
+    "maydanoz": {"name": "Maydanoz", "kcal": 36, "protein": 3, "carb": 6, "fat": 0.8, "allergens": [], "diet": "vegan", "color": "#4c9f3f"},
+    "sezar-sos": {"name": "Sezar sos", "kcal": 400, "protein": 3, "carb": 5, "fat": 41, "allergens": ["yumurta", "balik", "hardal", "sut"], "diet": "et", "color": "#f1e3b0"},
+    "kitir-ekmek": {"name": "Kıtır ekmek", "kcal": 400, "protein": 11, "carb": 66, "fat": 10, "allergens": ["gluten"], "diet": "vegan", "color": "#d69e51"},
+    "beyaz-peynir": {"name": "Beyaz peynir", "kcal": 265, "protein": 15, "carb": 3, "fat": 21.5, "allergens": ["sut"], "diet": "vejetaryen", "color": "#fbf8ef"},
+    "zeytin": {"name": "Zeytin", "kcal": 145, "protein": 1, "carb": 4, "fat": 14.5, "allergens": [], "diet": "vegan", "color": "#7d7a3c"},
+    "ton-baligi": {"name": "Ton balığı", "kcal": 125, "protein": 27, "carb": 0, "fat": 1.5, "allergens": ["balik"], "diet": "et", "color": "#d99a8c"},
+    "misir": {"name": "Mısır", "kcal": 90, "protein": 3.2, "carb": 18, "fat": 1.3, "allergens": [], "diet": "vegan", "color": "#f6cd3c"},
+    "kirmizi-mercimek": {"name": "Kırmızı mercimek", "kcal": 116, "protein": 9, "carb": 20, "fat": 0.4, "allergens": [], "diet": "vegan", "color": "#ea8a3c"},
+    "un": {"name": "Un", "kcal": 364, "protein": 10, "carb": 76, "fat": 1, "allergens": ["gluten"], "diet": "vegan", "color": "#efe3c8"},
+    "tel-sehriye": {"name": "Tel şehriye", "kcal": 158, "protein": 5.8, "carb": 31, "fat": 0.9, "allergens": ["gluten"], "diet": "vegan", "color": "#edcb72"},
+    "tavuk-suyu": {"name": "Tavuk suyu", "kcal": 10, "protein": 1.2, "carb": 0.5, "fat": 0.3, "allergens": ["kereviz"], "diet": "et", "color": "#e9cf77"},
+    "sebze-suyu": {"name": "Sebze suyu", "kcal": 6, "protein": 0.2, "carb": 1.2, "fat": 0, "allergens": ["kereviz"], "diet": "vegan", "color": "#d9c45f"},
+    "yumurta": {"name": "Yumurta", "kcal": 150, "protein": 12.6, "carb": 1.1, "fat": 10.5, "allergens": ["yumurta"], "diet": "vejetaryen", "color": "#fadb5a"},
+    "kasar": {"name": "Kaşar peyniri", "kcal": 350, "protein": 25, "carb": 2, "fat": 27, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f5cf5f"},
+    "yulaf": {"name": "Yulaf", "kcal": 380, "protein": 13, "carb": 66, "fat": 7, "allergens": ["gluten"], "diet": "vegan", "color": "#d8b57c"},
+    "sut": {"name": "Süt", "kcal": 60, "protein": 3.2, "carb": 4.7, "fat": 3.2, "allergens": ["sut"], "diet": "vejetaryen", "color": "#faf8f2"},
+    "muz": {"name": "Muz", "kcal": 89, "protein": 1.1, "carb": 23, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#f5da66"},
+    "cilek": {"name": "Çilek", "kcal": 32, "protein": 0.7, "carb": 7.7, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#e63e50"},
+    "ceviz": {"name": "Ceviz", "kcal": 654, "protein": 15, "carb": 14, "fat": 65, "allergens": ["kuruyemis"], "diet": "vegan", "color": "#a8743f"},
+    "bal": {"name": "Bal", "kcal": 304, "protein": 0.3, "carb": 82, "fat": 0, "allergens": [], "diet": "vejetaryen", "color": "#e9a11f"},
+    "tam-bugday-ekmegi": {"name": "Tam buğday ekmeği", "kcal": 250, "protein": 11, "carb": 42, "fat": 3.5, "allergens": ["gluten"], "diet": "vegan", "color": "#b98550"},
+    "protein-tozu": {"name": "Peynir altı suyu proteini", "kcal": 385, "protein": 78, "carb": 8, "fat": 5, "allergens": ["sut"], "diet": "vejetaryen", "color": "#ecdcc0"},
+    "sutlac": {"name": "Sütlaç", "kcal": 130, "protein": 3.5, "carb": 22, "fat": 3.2, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f3ddb0"},
+    "findik": {"name": "Fındık", "kcal": 628, "protein": 15, "carb": 17, "fat": 61, "allergens": ["kuruyemis"], "diet": "vegan", "color": "#b57f47"},
+    "tarcin": {"name": "Tarçın", "kcal": 247, "protein": 4, "carb": 81, "fat": 1.2, "allergens": [], "diet": "vegan", "color": "#a65e2e"},
+    "kazandibi": {"name": "Kazandibi", "kcal": 160, "protein": 4, "carb": 27, "fat": 4.2, "allergens": ["sut"], "diet": "vejetaryen", "color": "#c98d4a"},
+    "elma": {"name": "Elma", "kcal": 52, "protein": 0.3, "carb": 14, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#d4494a"},
+    "portakal": {"name": "Portakal", "kcal": 47, "protein": 0.9, "carb": 12, "fat": 0.1, "allergens": [], "diet": "vegan", "color": "#f5962a"},
+    "kivi": {"name": "Kivi", "kcal": 61, "protein": 1.1, "carb": 15, "fat": 0.5, "allergens": [], "diet": "vegan", "color": "#8ebf3f"},
+    "brownie": {"name": "Brownie", "kcal": 430, "protein": 5.5, "carb": 52, "fat": 22.5, "allergens": ["gluten", "yumurta", "sut", "kuruyemis"], "diet": "vejetaryen", "color": "#7b4a33"},
+    "vanilyali-dondurma": {"name": "Vanilyalı dondurma", "kcal": 207, "protein": 3.5, "carb": 24, "fat": 11, "allergens": ["sut", "yumurta"], "diet": "vejetaryen", "color": "#fbefcf"},
+    "cikolata-sosu": {"name": "Çikolata sosu", "kcal": 300, "protein": 3, "carb": 55, "fat": 8, "allergens": ["sut"], "diet": "vejetaryen", "color": "#6f4130"},
+    "granola": {"name": "Granola", "kcal": 450, "protein": 10, "carb": 62, "fat": 18, "allergens": ["gluten", "kuruyemis"], "diet": "vejetaryen", "color": "#c38a46"},
+    "yaban-mersini": {"name": "Yaban mersini", "kcal": 57, "protein": 0.7, "carb": 14.5, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#6f7fd0"},
+    "chia": {"name": "Chia tohumu", "kcal": 486, "protein": 17, "carb": 42, "fat": 31, "allergens": [], "diet": "vegan", "color": "#8d8794"},
+    "badem-sutu": {"name": "Badem sütü", "kcal": 24, "protein": 0.6, "carb": 2.5, "fat": 1.3, "allergens": ["kuruyemis"], "diet": "vegan", "color": "#f5ecdc"},
+    "ayran": {"name": "Ayran", "kcal": 37, "protein": 1.9, "carb": 2.8, "fat": 2, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f8f6f0"},
+    "portakal-suyu": {"name": "Portakal suyu", "kcal": 45, "protein": 0.7, "carb": 10.4, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#f7a02d"},
+    "limon-suyu": {"name": "Limon suyu", "kcal": 22, "protein": 0.4, "carb": 6.9, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#f4e45c"},
+    "seker": {"name": "Şeker", "kcal": 387, "protein": 0, "carb": 100, "fat": 0, "allergens": [], "diet": "vegan", "color": "#fbf7f2"},
+    "hindi-fume": {"name": "Hindi füme", "kcal": 105, "protein": 19, "carb": 3, "fat": 1.8, "allergens": [], "diet": "et", "color": "#e39b8b"},
+    "lor": {"name": "Lor peyniri", "kcal": 95, "protein": 13, "carb": 3.5, "fat": 3.2, "allergens": ["sut"], "diet": "vejetaryen", "color": "#faf6ea"},
+    "yagsiz-kofte": {"name": "Yağsız dana köfte", "kcal": 180, "protein": 26, "carb": 1, "fat": 8, "allergens": [], "diet": "et", "color": "#97503a"},
+    "suzme-yogurt": {"name": "Süzme yoğurt", "kcal": 75, "protein": 9.5, "carb": 4, "fat": 2.2, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f9f6ef"},
+    "tam-bugday-makarna": {"name": "Tam buğday makarna", "kcal": 145, "protein": 5.5, "carb": 29, "fat": 1.1, "allergens": ["gluten"], "diet": "vegan", "color": "#cf9f55"},
+    "ispanak": {"name": "Ispanak", "kcal": 25, "protein": 2.9, "carb": 3.6, "fat": 0.4, "allergens": [], "diet": "vegan", "color": "#4b9a45"},
+    "karnabahar-pilavi": {"name": "Karnabahar pilavı", "kcal": 35, "protein": 2, "carb": 5, "fat": 1, "allergens": [], "diet": "vegan", "color": "#f3edd6"},
+    "biftek": {"name": "Biftek", "kcal": 210, "protein": 29, "carb": 0, "fat": 10, "allergens": [], "diet": "et", "color": "#8f4339"},
+    "edamame": {"name": "Edamame", "kcal": 122, "protein": 12, "carb": 9, "fat": 5.2, "allergens": ["soya"], "diet": "vegan", "color": "#8cc63f"},
+    "enginar": {"name": "Enginar", "kcal": 50, "protein": 3.3, "carb": 10.5, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#a9bd62"},
+    "bezelye": {"name": "Bezelye", "kcal": 81, "protein": 5.4, "carb": 14.5, "fat": 0.4, "allergens": [], "diet": "vegan", "color": "#7fc04a"},
+    "roka": {"name": "Roka", "kcal": 25, "protein": 2.6, "carb": 3.7, "fat": 0.7, "allergens": [], "diet": "vegan", "color": "#5fae3f"},
+    "hurma": {"name": "Hurma", "kcal": 280, "protein": 2.5, "carb": 75, "fat": 0.4, "allergens": [], "diet": "vegan", "color": "#8a5132"},
+    "kakao": {"name": "Kakao", "kcal": 230, "protein": 20, "carb": 58, "fat": 14, "allergens": [], "diet": "vegan", "color": "#70442f"},
+    "yogurtlu-tavuk-sis": {"name": "Yoğurtlu tavuk şiş", "kcal": 165, "protein": 27, "carb": 2.5, "fat": 5, "allergens": ["sut"], "diet": "et", "color": "#e2a25e"},
+    "baharatli-nohut": {"name": "Baharatlı nohut", "kcal": 180, "protein": 8.5, "carb": 26, "fat": 4.5, "allergens": [], "diet": "vegan", "color": "#d99a3d"},
+    "izgara-sebze": {"name": "Izgara sebze", "kcal": 55, "protein": 1.6, "carb": 7, "fat": 2.5, "allergens": [], "diet": "vegan", "color": "#c9752e"},
+    "ceri-domates": {"name": "Çeri domates", "kcal": 18, "protein": 0.9, "carb": 3.9, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#ea4f3d"},
+    "balli-hardal": {"name": "Ballı hardal", "kcal": 290, "protein": 2, "carb": 35, "fat": 16, "allergens": ["hardal", "yumurta"], "diet": "vejetaryen", "color": "#e8b42c"}
+  },
+  "dishes": [
+    { "id": "klasik-lazanya", "menu": "ana", "category": "makarna", "name": "Klasik lazanya", "items": [
+      {"ingredient": "lazanya-yapragi", "grams": 90, "removable": false},
+      {"ingredient": "dana-kiyma", "grams": 100, "removable": false},
+      {"ingredient": "domates-sosu", "grams": 80, "removable": false},
+      {"ingredient": "besamel", "grams": 70, "removable": true},
+      {"ingredient": "mozzarella", "grams": 40, "removable": true},
+      {"ingredient": "parmesan", "grams": 15, "removable": true},
+      {"ingredient": "sogan-sarimsak", "grams": 30, "removable": true},
+      {"ingredient": "kereviz", "grams": 15, "removable": true},
+      {"ingredient": "feslegen", "grams": 3, "removable": true}
+    ] },
+    { "id": "spagetti-bolonez", "menu": "ana", "category": "makarna", "name": "Spagetti bolonez", "items": [
+      {"ingredient": "spagetti", "grams": 220, "removable": false},
+      {"ingredient": "bolonez-sos", "grams": 160, "removable": false},
+      {"ingredient": "parmesan", "grams": 15, "removable": true},
+      {"ingredient": "feslegen", "grams": 3, "removable": true}
+    ] },
+    { "id": "fettuccine-alfredo", "menu": "ana", "category": "makarna", "name": "Tavuklu fettuccine Alfredo", "items": [
+      {"ingredient": "fettuccine", "grams": 200, "removable": false},
+      {"ingredient": "alfredo-sos", "grams": 100, "removable": false},
+      {"ingredient": "tavuk-gogsu", "grams": 100, "removable": true},
+      {"ingredient": "mantar", "grams": 50, "removable": true}
+    ] },
+    { "id": "sebzeli-penne", "menu": "ana", "category": "makarna", "name": "Sebzeli penne", "items": [
+      {"ingredient": "penne", "grams": 220, "removable": false},
+      {"ingredient": "domates-sosu", "grams": 80, "removable": true},
+      {"ingredient": "kabak", "grams": 60, "removable": true},
+      {"ingredient": "biber", "grams": 50, "removable": true},
+      {"ingredient": "mantar", "grams": 50, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
+    ] },
+    { "id": "kayseri-mantisi", "menu": "ana", "category": "makarna", "name": "Kayseri mantısı", "items": [
+      {"ingredient": "manti", "grams": 220, "removable": false},
+      {"ingredient": "sarimsakli-yogurt", "grams": 120, "removable": true},
+      {"ingredient": "pul-biberli-tereyagi", "grams": 12, "removable": true},
+      {"ingredient": "nane", "grams": 1, "removable": true}
+    ] },
+    { "id": "izgara-kofte", "menu": "ana", "category": "et", "name": "Izgara köfte tabağı", "items": [
+      {"ingredient": "kofte", "grams": 160, "removable": false},
+      {"ingredient": "bulgur", "grams": 120, "removable": true},
+      {"ingredient": "kozlenmis-sebze", "grams": 80, "removable": true},
+      {"ingredient": "piyaz", "grams": 80, "removable": true},
+      {"ingredient": "yogurt", "grams": 60, "removable": true}
+    ] },
+    { "id": "bonfile", "menu": "ana", "category": "et", "name": "Bonfile", "items": [
+      {"ingredient": "bonfile", "grams": 180, "removable": false},
+      {"ingredient": "firin-patates", "grams": 150, "removable": true},
+      {"ingredient": "brokoli", "grams": 80, "removable": true},
+      {"ingredient": "tereyagi", "grams": 10, "removable": true}
+    ] },
+    { "id": "kuzu-pirzola", "menu": "ana", "category": "et", "name": "Kuzu pirzola", "items": [
+      {"ingredient": "kuzu-pirzola", "grams": 180, "removable": false},
+      {"ingredient": "firin-patates", "grams": 120, "removable": true},
+      {"ingredient": "kozlenmis-sebze", "grams": 80, "removable": true},
+      {"ingredient": "yesillik", "grams": 30, "removable": true}
+    ] },
+    { "id": "adana-kebap", "menu": "ana", "category": "et", "name": "Adana kebap", "items": [
+      {"ingredient": "adana", "grams": 160, "removable": false},
+      {"ingredient": "lavas", "grams": 60, "removable": true},
+      {"ingredient": "pirinc-pilavi", "grams": 120, "removable": true},
+      {"ingredient": "kozlenmis-sebze", "grams": 100, "removable": true}
+    ] },
+    { "id": "etli-kuru-fasulye", "menu": "ana", "category": "et", "name": "Etli kuru fasulye", "items": [
+      {"ingredient": "kuru-fasulye", "grams": 220, "removable": false},
+      {"ingredient": "kusbasi", "grams": 70, "removable": false},
+      {"ingredient": "salca", "grams": 50, "removable": true},
+      {"ingredient": "pirinc-pilavi", "grams": 130, "removable": true}
+    ] },
+    { "id": "hunkar-begendi", "menu": "ana", "category": "et", "name": "Hünkâr beğendi", "items": [
+      {"ingredient": "hunkar", "grams": 200, "removable": false},
+      {"ingredient": "kusbasi", "grams": 130, "removable": false},
+      {"ingredient": "salca", "grams": 50, "removable": true},
+      {"ingredient": "maydanoz", "grams": 3, "removable": true}
+    ] },
+    { "id": "cheeseburger", "menu": "ana", "category": "et", "name": "Cheeseburger", "items": [
+      {"ingredient": "hamburger-ekmegi", "grams": 75, "removable": false},
+      {"ingredient": "burger-kofte", "grams": 130, "removable": false},
+      {"ingredient": "cheddar", "grams": 25, "removable": true},
+      {"ingredient": "karamelize-sogan", "grams": 30, "removable": true},
+      {"ingredient": "marul", "grams": 15, "removable": true},
+      {"ingredient": "domates", "grams": 25, "removable": true},
+      {"ingredient": "patates-kizartmasi", "grams": 100, "removable": true}
+    ] },
+    { "id": "izgara-tavuk-gogsu", "menu": "ana", "category": "tavuk", "name": "Izgara tavuk göğsü", "items": [
+      {"ingredient": "tavuk-gogsu", "grams": 170, "removable": false},
+      {"ingredient": "brokoli", "grams": 100, "removable": true},
+      {"ingredient": "kinoa", "grams": 120, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+    ] },
+    { "id": "tavuk-sis", "menu": "ana", "category": "tavuk", "name": "Tavuk şiş", "items": [
+      {"ingredient": "tavuk-sis", "grams": 170, "removable": false},
+      {"ingredient": "pirinc-pilavi", "grams": 120, "removable": true},
+      {"ingredient": "kozlenmis-sebze", "grams": 80, "removable": true},
+      {"ingredient": "lavas", "grams": 40, "removable": true}
+    ] },
+    { "id": "tavuk-sote", "menu": "ana", "category": "tavuk", "name": "Tavuk sote", "items": [
+      {"ingredient": "tavuk-gogsu", "grams": 160, "removable": false},
+      {"ingredient": "biber", "grams": 70, "removable": true},
+      {"ingredient": "domates", "grams": 80, "removable": true},
+      {"ingredient": "sogan", "grams": 40, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 10, "removable": true},
+      {"ingredient": "pirinc-pilavi", "grams": 100, "removable": true}
+    ] },
+    { "id": "kori-soslu-tavuk", "menu": "ana", "category": "tavuk", "name": "Köri soslu tavuk", "items": [
+      {"ingredient": "tavuk-gogsu", "grams": 150, "removable": false},
+      {"ingredient": "kori-sos", "grams": 100, "removable": false},
+      {"ingredient": "pirinc-pilavi", "grams": 130, "removable": true},
+      {"ingredient": "maydanoz", "grams": 3, "removable": true}
+    ] },
+    { "id": "tavuklu-fajita", "menu": "ana", "category": "tavuk", "name": "Tavuklu fajita", "items": [
+      {"ingredient": "tavuk-gogsu", "grams": 140, "removable": false},
+      {"ingredient": "tortilla", "grams": 80, "removable": true},
+      {"ingredient": "biber", "grams": 70, "removable": true},
+      {"ingredient": "sogan", "grams": 40, "removable": true},
+      {"ingredient": "cheddar", "grams": 25, "removable": true},
+      {"ingredient": "avokado", "grams": 50, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+    ] },
+    { "id": "tam-bugday-wrap", "menu": "ana", "category": "tavuk", "name": "Tam buğday wrap", "items": [
+      {"ingredient": "tam-bugday-lavas", "grams": 70, "removable": false},
+      {"ingredient": "tavuk-gogsu", "grams": 110, "removable": false},
+      {"ingredient": "marul", "grams": 30, "removable": true},
+      {"ingredient": "domates", "grams": 40, "removable": true},
+      {"ingredient": "avokado", "grams": 40, "removable": true},
+      {"ingredient": "yogurt", "grams": 30, "removable": true}
+    ] },
+    { "id": "izgara-somon", "menu": "ana", "category": "deniz", "name": "Izgara somon", "items": [
+      {"ingredient": "somon", "grams": 170, "removable": false},
+      {"ingredient": "brokoli", "grams": 100, "removable": true},
+      {"ingredient": "firin-patates", "grams": 130, "removable": true},
+      {"ingredient": "limonlu-tereyagi", "grams": 10, "removable": true}
+    ] },
+    { "id": "levrek-bugulama", "menu": "ana", "category": "deniz", "name": "Levrek buğulama", "items": [
+      {"ingredient": "levrek", "grams": 200, "removable": false},
+      {"ingredient": "firin-patates", "grams": 100, "removable": true},
+      {"ingredient": "domates", "grams": 80, "removable": true},
+      {"ingredient": "sogan", "grams": 40, "removable": true},
+      {"ingredient": "limon", "grams": 20, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 8, "removable": true},
+      {"ingredient": "maydanoz", "grams": 3, "removable": true}
+    ] },
+    { "id": "karides-guvec", "menu": "ana", "category": "deniz", "name": "Karides güveç", "items": [
+      {"ingredient": "karides", "grams": 150, "removable": false},
+      {"ingredient": "domates-sosu", "grams": 100, "removable": true},
+      {"ingredient": "mantar", "grams": 60, "removable": true},
+      {"ingredient": "biber", "grams": 50, "removable": true},
+      {"ingredient": "kasar", "grams": 30, "removable": true},
+      {"ingredient": "tereyagi", "grams": 8, "removable": true}
+    ] },
+    { "id": "falafel-bowl", "menu": "ana", "category": "sebze", "name": "Falafel bowl", "items": [
+      {"ingredient": "falafel", "grams": 120, "removable": false},
+      {"ingredient": "humus", "grams": 60, "removable": true},
+      {"ingredient": "bulgur", "grams": 100, "removable": true},
+      {"ingredient": "tahin", "grams": 12, "removable": true},
+      {"ingredient": "yesillik", "grams": 40, "removable": true},
+      {"ingredient": "domates", "grams": 50, "removable": true}
+    ] },
+    { "id": "tofu-wok", "menu": "ana", "category": "sebze", "name": "Tofu wok", "items": [
+      {"ingredient": "tofu", "grams": 150, "removable": false},
+      {"ingredient": "pirinc-eristesi", "grams": 150, "removable": true},
+      {"ingredient": "soya-sosu", "grams": 20, "removable": true},
+      {"ingredient": "biber", "grams": 60, "removable": true},
+      {"ingredient": "havuc", "grams": 40, "removable": true},
+      {"ingredient": "yer-fistigi", "grams": 15, "removable": true}
+    ] },
+    { "id": "mercimek-koftesi", "menu": "ana", "category": "sebze", "name": "Mercimek köftesi", "items": [
+      {"ingredient": "mercimek-koftesi", "grams": 200, "removable": false},
+      {"ingredient": "marul", "grams": 40, "removable": true},
+      {"ingredient": "limon", "grams": 20, "removable": true},
+      {"ingredient": "maydanoz", "grams": 5, "removable": true}
+    ] },
+    { "id": "zeytinyagli-taze-fasulye", "menu": "ana", "category": "sebze", "name": "Zeytinyağlı taze fasulye", "items": [
+      {"ingredient": "taze-fasulye", "grams": 220, "removable": false},
+      {"ingredient": "domates", "grams": 60, "removable": true},
+      {"ingredient": "sogan", "grams": 30, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 14, "removable": true}
+    ] },
+    { "id": "sebze-graten", "menu": "ana", "category": "sebze", "name": "Sebze graten", "items": [
+      {"ingredient": "brokoli", "grams": 120, "removable": false},
+      {"ingredient": "karnabahar", "grams": 120, "removable": false},
+      {"ingredient": "krema", "grams": 60, "removable": true},
+      {"ingredient": "kasar", "grams": 40, "removable": true},
+      {"ingredient": "besamel", "grams": 50, "removable": true}
+    ] },
+    { "id": "buddha-bowl", "menu": "ana", "category": "sebze", "name": "Nohutlu Buddha bowl", "items": [
+      {"ingredient": "nohut", "grams": 110, "removable": false},
+      {"ingredient": "tatli-patates", "grams": 120, "removable": true},
+      {"ingredient": "kinoa", "grams": 100, "removable": true},
+      {"ingredient": "avokado", "grams": 60, "removable": true},
+      {"ingredient": "yesillik", "grams": 40, "removable": true},
+      {"ingredient": "tahin", "grams": 10, "removable": true}
+    ] },
+    { "id": "izgara-tavuk-salatasi", "menu": "ana", "category": "salata", "name": "Izgara tavuk salatası", "items": [
+      {"ingredient": "tavuk-gogsu", "grams": 130, "removable": false},
+      {"ingredient": "yesillik", "grams": 100, "removable": false},
+      {"ingredient": "domates", "grams": 60, "removable": true},
+      {"ingredient": "salatalik", "grams": 60, "removable": true},
+      {"ingredient": "misir", "grams": 30, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 10, "removable": true}
+    ] },
+    { "id": "tavuklu-sezar", "menu": "ana", "category": "salata", "name": "Tavuklu Sezar salata", "items": [
+      {"ingredient": "marul", "grams": 120, "removable": false},
+      {"ingredient": "tavuk-gogsu", "grams": 120, "removable": true},
+      {"ingredient": "sezar-sos", "grams": 35, "removable": true},
+      {"ingredient": "kitir-ekmek", "grams": 20, "removable": true},
+      {"ingredient": "parmesan", "grams": 15, "removable": true}
+    ] },
+    { "id": "coban-salata", "menu": "ana", "category": "salata", "name": "Çoban salata", "items": [
+      {"ingredient": "domates", "grams": 120, "removable": false},
+      {"ingredient": "salatalik", "grams": 100, "removable": false},
+      {"ingredient": "biber", "grams": 30, "removable": true},
+      {"ingredient": "sogan", "grams": 30, "removable": true},
+      {"ingredient": "maydanoz", "grams": 5, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 10, "removable": true}
+    ] },
+    { "id": "kinoali-salata", "menu": "ana", "category": "salata", "name": "Kinoalı salata", "items": [
+      {"ingredient": "kinoa", "grams": 130, "removable": false},
+      {"ingredient": "yesillik", "grams": 60, "removable": true},
+      {"ingredient": "domates", "grams": 50, "removable": true},
+      {"ingredient": "salatalik", "grams": 50, "removable": true},
+      {"ingredient": "avokado", "grams": 40, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
+    ] },
+    { "id": "akdeniz-salata", "menu": "ana", "category": "salata", "name": "Akdeniz salata", "items": [
+      {"ingredient": "yesillik", "grams": 100, "removable": false},
+      {"ingredient": "beyaz-peynir", "grams": 50, "removable": true},
+      {"ingredient": "zeytin", "grams": 30, "removable": true},
+      {"ingredient": "domates", "grams": 70, "removable": true},
+      {"ingredient": "salatalik", "grams": 60, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
+    ] },
+    { "id": "ton-balikli-salata", "menu": "ana", "category": "salata", "name": "Ton balıklı salata", "items": [
+      {"ingredient": "ton-baligi", "grams": 100, "removable": false},
+      {"ingredient": "yesillik", "grams": 100, "removable": false},
+      {"ingredient": "misir", "grams": 40, "removable": true},
+      {"ingredient": "domates", "grams": 60, "removable": true},
+      {"ingredient": "sogan", "grams": 20, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
+    ] },
+    { "id": "mercimek-corbasi", "menu": "ana", "category": "corba", "name": "Mercimek çorbası", "items": [
+      {"ingredient": "kirmizi-mercimek", "grams": 120, "removable": false},
+      {"ingredient": "sebze-suyu", "grams": 180, "removable": false},
+      {"ingredient": "sogan", "grams": 20, "removable": true},
+      {"ingredient": "havuc", "grams": 20, "removable": true},
+      {"ingredient": "tereyagi", "grams": 5, "removable": true},
+      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+      {"ingredient": "limon", "grams": 15, "removable": true}
+    ] },
+    { "id": "ezogelin-corbasi", "menu": "ana", "category": "corba", "name": "Ezogelin çorbası", "items": [
+      {"ingredient": "kirmizi-mercimek", "grams": 90, "removable": false},
+      {"ingredient": "bulgur", "grams": 30, "removable": false},
+      {"ingredient": "sebze-suyu", "grams": 180, "removable": false},
+      {"ingredient": "salca", "grams": 25, "removable": true},
+      {"ingredient": "tereyagi", "grams": 5, "removable": true},
+      {"ingredient": "nane", "grams": 1, "removable": true},
+      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+      {"ingredient": "limon", "grams": 15, "removable": true}
+    ] },
+    { "id": "domates-corbasi", "menu": "ana", "category": "corba", "name": "Domates çorbası", "items": [
+      {"ingredient": "domates-sosu", "grams": 180, "removable": false},
+      {"ingredient": "sebze-suyu", "grams": 100, "removable": false},
+      {"ingredient": "un", "grams": 8, "removable": true},
+      {"ingredient": "krema", "grams": 20, "removable": true},
+      {"ingredient": "kasar", "grams": 10, "removable": true},
+      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+      {"ingredient": "limon", "grams": 15, "removable": true}
+    ] },
+    { "id": "tavuk-suyu-corbasi", "menu": "ana", "category": "corba", "name": "Tavuk suyu çorbası", "items": [
+      {"ingredient": "tavuk-suyu", "grams": 220, "removable": false},
+      {"ingredient": "tavuk-gogsu", "grams": 50, "removable": true},
+      {"ingredient": "tel-sehriye", "grams": 50, "removable": true},
+      {"ingredient": "havuc", "grams": 20, "removable": true},
+      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+      {"ingredient": "limon", "grams": 15, "removable": true}
+    ] },
+    { "id": "mantar-corbasi", "menu": "ana", "category": "corba", "name": "Mantar çorbası", "items": [
+      {"ingredient": "mantar", "grams": 120, "removable": false},
+      {"ingredient": "sebze-suyu", "grams": 140, "removable": false},
+      {"ingredient": "krema", "grams": 40, "removable": true},
+      {"ingredient": "un", "grams": 8, "removable": true},
+      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+      {"ingredient": "limon", "grams": 15, "removable": true}
+    ] },
+    { "id": "menemen", "menu": "ana", "category": "kahvalti", "name": "Menemen", "items": [
+      {"ingredient": "yumurta", "grams": 110, "removable": false},
+      {"ingredient": "domates", "grams": 150, "removable": false},
+      {"ingredient": "biber", "grams": 50, "removable": true},
+      {"ingredient": "tereyagi", "grams": 10, "removable": true},
+      {"ingredient": "tam-bugday-ekmegi", "grams": 50, "removable": true}
+    ] },
+    { "id": "sebzeli-omlet", "menu": "ana", "category": "kahvalti", "name": "Sebzeli omlet", "items": [
+      {"ingredient": "yumurta", "grams": 150, "removable": false},
+      {"ingredient": "mantar", "grams": 40, "removable": true},
+      {"ingredient": "biber", "grams": 40, "removable": true},
+      {"ingredient": "ispanak", "grams": 30, "removable": true},
+      {"ingredient": "kasar", "grams": 25, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+    ] },
+    { "id": "yulaf-kasesi", "menu": "ana", "category": "kahvalti", "name": "Yulaf kâsesi", "items": [
+      {"ingredient": "yulaf", "grams": 50, "removable": false},
+      {"ingredient": "sut", "grams": 180, "removable": true},
+      {"ingredient": "muz", "grams": 70, "removable": true},
+      {"ingredient": "cilek", "grams": 60, "removable": true},
+      {"ingredient": "ceviz", "grams": 12, "removable": true},
+      {"ingredient": "bal", "grams": 12, "removable": true}
+    ] },
+    { "id": "avokadolu-tost", "menu": "ana", "category": "kahvalti", "name": "Avokadolu tost", "items": [
+      {"ingredient": "tam-bugday-ekmegi", "grams": 80, "removable": false},
+      {"ingredient": "avokado", "grams": 80, "removable": false},
+      {"ingredient": "yumurta", "grams": 55, "removable": true},
+      {"ingredient": "ceri-domates", "grams": 40, "removable": true},
+      {"ingredient": "limon", "grams": 5, "removable": true}
+    ] },
+    { "id": "protein-pankek", "menu": "ana", "category": "kahvalti", "name": "Protein pankek", "items": [
+      {"ingredient": "yulaf", "grams": 40, "removable": false},
+      {"ingredient": "yumurta", "grams": 60, "removable": false},
+      {"ingredient": "protein-tozu", "grams": 25, "removable": false},
+      {"ingredient": "muz", "grams": 80, "removable": true},
+      {"ingredient": "yaban-mersini", "grams": 40, "removable": true},
+      {"ingredient": "bal", "grams": 10, "removable": true}
+    ] },
+    { "id": "firin-sutlac", "menu": "ana", "category": "tatli", "name": "Fırın sütlaç", "items": [
+      {"ingredient": "sutlac", "grams": 200, "removable": false},
+      {"ingredient": "findik", "grams": 8, "removable": true},
+      {"ingredient": "tarcin", "grams": 1, "removable": true}
+    ] },
+    { "id": "kazandibi", "menu": "ana", "category": "tatli", "name": "Kazandibi", "items": [
+      {"ingredient": "kazandibi", "grams": 170, "removable": false},
+      {"ingredient": "tarcin", "grams": 1, "removable": true}
+    ] },
+    { "id": "meyve-salatasi", "menu": "ana", "category": "tatli", "name": "Meyve salatası", "items": [
+      {"ingredient": "elma", "grams": 60, "removable": false},
+      {"ingredient": "portakal", "grams": 60, "removable": false},
+      {"ingredient": "muz", "grams": 50, "removable": true},
+      {"ingredient": "cilek", "grams": 50, "removable": true},
+      {"ingredient": "kivi", "grams": 50, "removable": true}
+    ] },
+    { "id": "dondurmali-brownie", "menu": "ana", "category": "tatli", "name": "Dondurmalı brownie", "items": [
+      {"ingredient": "brownie", "grams": 80, "removable": false},
+      {"ingredient": "vanilyali-dondurma", "grams": 60, "removable": true},
+      {"ingredient": "cikolata-sosu", "grams": 15, "removable": true},
+      {"ingredient": "cilek", "grams": 20, "removable": true}
+    ] },
+    { "id": "yogurtlu-meyve-kasesi", "menu": "ana", "category": "tatli", "name": "Yoğurtlu meyve kâsesi", "items": [
+      {"ingredient": "yogurt", "grams": 180, "removable": false},
+      {"ingredient": "cilek", "grams": 60, "removable": true},
+      {"ingredient": "muz", "grams": 50, "removable": true},
+      {"ingredient": "granola", "grams": 25, "removable": true},
+      {"ingredient": "bal", "grams": 8, "removable": true}
+    ] },
+    { "id": "chia-puding", "menu": "ana", "category": "tatli", "name": "Chia puding", "items": [
+      {"ingredient": "chia", "grams": 30, "removable": false},
+      {"ingredient": "badem-sutu", "grams": 180, "removable": false},
+      {"ingredient": "yaban-mersini", "grams": 40, "removable": true},
+      {"ingredient": "cilek", "grams": 40, "removable": true},
+      {"ingredient": "bal", "grams": 12, "removable": true}
+    ] },
+    { "id": "ayran", "menu": "ana", "category": "icecek", "name": "Ayran", "items": [
+      {"ingredient": "ayran", "grams": 250, "removable": false}
+    ] },
+    { "id": "portakal-suyu", "menu": "ana", "category": "icecek", "name": "Taze portakal suyu", "items": [
+      {"ingredient": "portakal-suyu", "grams": 250, "removable": false}
+    ] },
+    { "id": "muzlu-cilekli-smoothie", "menu": "ana", "category": "icecek", "name": "Muz ve çilekli smoothie", "items": [
+      {"ingredient": "muz", "grams": 100, "removable": false},
+      {"ingredient": "cilek", "grams": 100, "removable": false},
+      {"ingredient": "sut", "grams": 150, "removable": true},
+      {"ingredient": "bal", "grams": 8, "removable": true}
+    ] },
+    { "id": "limonata", "menu": "ana", "category": "icecek", "name": "Ev yapımı limonata", "items": [
+      {"ingredient": "limon-suyu", "grams": 50, "removable": false},
+      {"ingredient": "seker", "grams": 22, "removable": true},
+      {"ingredient": "nane", "grams": 2, "removable": true}
+    ] },
+    { "id": "fit-tavuk-brokoli", "menu": "fit", "category": "protein", "name": "Tavuk ve brokoli", "items": [
+      {"ingredient": "tavuk-gogsu", "grams": 180, "removable": false},
+      {"ingredient": "brokoli", "grams": 200, "removable": false},
+      {"ingredient": "zeytinyagi", "grams": 6, "removable": true}
+    ] },
+    { "id": "fit-ton-yumurta", "menu": "fit", "category": "protein", "name": "Ton balıklı yumurta salatası", "items": [
+      {"ingredient": "ton-baligi", "grams": 125, "removable": false},
+      {"ingredient": "yumurta", "grams": 110, "removable": false},
+      {"ingredient": "yesillik", "grams": 80, "removable": true},
+      {"ingredient": "domates", "grams": 55, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+    ] },
+    { "id": "fit-hindi-lor", "menu": "fit", "category": "protein", "name": "Hindi füme ve lor kâsesi", "items": [
+      {"ingredient": "hindi-fume", "grams": 130, "removable": false},
+      {"ingredient": "lor", "grams": 130, "removable": false},
+      {"ingredient": "ceri-domates", "grams": 80, "removable": true},
+      {"ingredient": "salatalik", "grams": 80, "removable": true},
+      {"ingredient": "tam-bugday-ekmegi", "grams": 25, "removable": true}
+    ] },
+    { "id": "fit-somon-kinoa", "menu": "fit", "category": "protein", "name": "Somonlu kinoa", "items": [
+      {"ingredient": "somon", "grams": 155, "removable": false},
+      {"ingredient": "kinoa", "grams": 120, "removable": false},
+      {"ingredient": "ispanak", "grams": 60, "removable": true},
+      {"ingredient": "limon", "grams": 15, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+    ] },
+    { "id": "fit-yogurtlu-kofte", "menu": "fit", "category": "protein", "name": "Yoğurtlu yağsız köfte", "items": [
+      {"ingredient": "yagsiz-kofte", "grams": 190, "removable": false},
+      {"ingredient": "suzme-yogurt", "grams": 120, "removable": true},
+      {"ingredient": "kozlenmis-sebze", "grams": 125, "removable": true},
+      {"ingredient": "nane", "grams": 1, "removable": true}
+    ] },
+    { "id": "fit-makarna-tavuk", "menu": "fit", "category": "karbonhidrat", "name": "Tam buğday makarna ve tavuk", "items": [
+      {"ingredient": "tam-bugday-makarna", "grams": 220, "removable": false},
+      {"ingredient": "tavuk-gogsu", "grams": 125, "removable": false},
+      {"ingredient": "domates-sosu", "grams": 80, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+    ] },
+    { "id": "fit-bulgur-nohut", "menu": "fit", "category": "karbonhidrat", "name": "Bulgur ve nohut", "items": [
+      {"ingredient": "bulgur", "grams": 235, "removable": false},
+      {"ingredient": "nohut", "grams": 130, "removable": false},
+      {"ingredient": "domates", "grams": 75, "removable": true},
+      {"ingredient": "maydanoz", "grams": 5, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+    ] },
+    { "id": "fit-tatli-patates-tavuk", "menu": "fit", "category": "karbonhidrat", "name": "Tatlı patates ve tavuk", "items": [
+      {"ingredient": "tatli-patates", "grams": 235, "removable": false},
+      {"ingredient": "tavuk-gogsu", "grams": 160, "removable": false},
+      {"ingredient": "yesillik", "grams": 50, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+    ] },
+    { "id": "fit-yulaf-muz", "menu": "fit", "category": "karbonhidrat", "name": "Yulaf ve muz", "items": [
+      {"ingredient": "yulaf", "grams": 70, "removable": false},
+      {"ingredient": "muz", "grams": 100, "removable": false},
+      {"ingredient": "sut", "grams": 155, "removable": true},
+      {"ingredient": "tarcin", "grams": 1, "removable": true}
+    ] },
+    { "id": "fit-avokadolu-omlet", "menu": "fit", "category": "keto", "name": "Avokadolu omlet", "items": [
+      {"ingredient": "yumurta", "grams": 145, "removable": false},
+      {"ingredient": "avokado", "grams": 85, "removable": false},
+      {"ingredient": "ispanak", "grams": 42, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+    ] },
+    { "id": "fit-kabak-bolonez", "menu": "fit", "category": "keto", "name": "Kabak spagetti bolonez", "items": [
+      {"ingredient": "kabak", "grams": 250, "removable": false},
+      {"ingredient": "bolonez-sos", "grams": 215, "removable": false},
+      {"ingredient": "parmesan", "grams": 15, "removable": true},
+      {"ingredient": "feslegen", "grams": 3, "removable": true}
+    ] },
+    { "id": "fit-karnabahar-biftek", "menu": "fit", "category": "keto", "name": "Karnabahar pilavlı biftek", "items": [
+      {"ingredient": "biftek", "grams": 180, "removable": false},
+      {"ingredient": "karnabahar-pilavi", "grams": 185, "removable": false},
+      {"ingredient": "tereyagi", "grams": 8, "removable": true}
+    ] },
+    { "id": "fit-somon-ispanak", "menu": "fit", "category": "keto", "name": "Somon ve ıspanak", "items": [
+      {"ingredient": "somon", "grams": 180, "removable": false},
+      {"ingredient": "ispanak", "grams": 160, "removable": false},
+      {"ingredient": "zeytinyagi", "grams": 7, "removable": true},
+      {"ingredient": "limon", "grams": 15, "removable": true}
+    ] },
+    { "id": "fit-mercimek-kinoa", "menu": "fit", "category": "vegan", "name": "Mercimekli kinoa bowl", "items": [
+      {"ingredient": "kirmizi-mercimek", "grams": 140, "removable": false},
+      {"ingredient": "kinoa", "grams": 165, "removable": false},
+      {"ingredient": "havuc", "grams": 50, "removable": true},
+      {"ingredient": "yesillik", "grams": 40, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 7, "removable": true}
+    ] },
+    { "id": "fit-nohut-ispanak-kori", "menu": "fit", "category": "vegan", "name": "Nohut ve ıspanak köri", "items": [
+      {"ingredient": "nohut", "grams": 185, "removable": false},
+      {"ingredient": "ispanak", "grams": 150, "removable": false},
+      {"ingredient": "domates-sosu", "grams": 85, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 4, "removable": true},
+      {"ingredient": "sogan", "grams": 20, "removable": true}
+    ] },
+    { "id": "fit-tofu-sote", "menu": "fit", "category": "vegan", "name": "Tofu sebze sote", "items": [
+      {"ingredient": "tofu", "grams": 215, "removable": false},
+      {"ingredient": "biber", "grams": 75, "removable": true},
+      {"ingredient": "brokoli", "grams": 100, "removable": true},
+      {"ingredient": "soya-sosu", "grams": 15, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+    ] },
+    { "id": "fit-edamame-salata", "menu": "fit", "category": "vegan", "name": "Edamame salata", "items": [
+      {"ingredient": "edamame", "grams": 165, "removable": false},
+      {"ingredient": "yesillik", "grams": 60, "removable": true},
+      {"ingredient": "salatalik", "grams": 60, "removable": true},
+      {"ingredient": "havuc", "grams": 41, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 7, "removable": true}
+    ] },
+    { "id": "fit-sebze-corbasi", "menu": "fit", "category": "dusuk", "name": "Sebze çorbası ve yoğurt", "items": [
+      {"ingredient": "sebze-suyu", "grams": 200, "removable": false},
+      {"ingredient": "havuc", "grams": 80, "removable": false},
+      {"ingredient": "kabak", "grams": 105, "removable": false},
+      {"ingredient": "brokoli", "grams": 85, "removable": false},
+      {"ingredient": "zeytinyagi", "grams": 6, "removable": true},
+      {"ingredient": "yogurt", "grams": 165, "removable": true}
+    ] },
+    { "id": "fit-levrek-roka", "menu": "fit", "category": "dusuk", "name": "Levrek ve roka", "items": [
+      {"ingredient": "levrek", "grams": 205, "removable": false},
+      {"ingredient": "roka", "grams": 60, "removable": false},
+      {"ingredient": "ceri-domates", "grams": 65, "removable": true},
+      {"ingredient": "limon", "grams": 16, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 7, "removable": true}
+    ] },
+    { "id": "fit-enginar", "menu": "fit", "category": "dusuk", "name": "Zeytinyağlı enginar", "items": [
+      {"ingredient": "enginar", "grams": 180, "removable": false},
+      {"ingredient": "havuc", "grams": 40, "removable": true},
+      {"ingredient": "bezelye", "grams": 42, "removable": true},
+      {"ingredient": "zeytinyagi", "grams": 9, "removable": true}
+    ] },
+    { "id": "fit-mucver", "menu": "fit", "category": "dusuk", "name": "Fırında mücver", "items": [
+      {"ingredient": "kabak", "grams": 195, "removable": false},
+      {"ingredient": "yumurta", "grams": 70, "removable": false},
+      {"ingredient": "un", "grams": 18, "removable": false},
+      {"ingredient": "beyaz-peynir", "grams": 25, "removable": true},
+      {"ingredient": "yogurt", "grams": 40, "removable": true}
+    ] },
+    { "id": "fit-chia-puding", "menu": "fit", "category": "atistirmalik", "name": "Chia puding", "items": [
+      {"ingredient": "chia", "grams": 37, "removable": false},
+      {"ingredient": "badem-sutu", "grams": 170, "removable": false},
+      {"ingredient": "yaban-mersini", "grams": 50, "removable": true}
+    ] },
+    { "id": "fit-protein-yogurt", "menu": "fit", "category": "atistirmalik", "name": "Proteinli yoğurt kâsesi", "items": [
+      {"ingredient": "suzme-yogurt", "grams": 160, "removable": false},
+      {"ingredient": "protein-tozu", "grams": 15, "removable": false},
+      {"ingredient": "cilek", "grams": 80, "removable": true},
+      {"ingredient": "yaban-mersini", "grams": 28, "removable": true}
+    ] },
+    { "id": "fit-elma-tarcin", "menu": "fit", "category": "atistirmalik", "name": "Fırında elma ve tarçın", "items": [
+      {"ingredient": "elma", "grams": 190, "removable": false},
+      {"ingredient": "tarcin", "grams": 2, "removable": false},
+      {"ingredient": "ceviz", "grams": 7, "removable": true}
+    ] },
+    { "id": "fit-hurma-toplari", "menu": "fit", "category": "atistirmalik", "name": "Hurmalı enerji topları", "items": [
+      {"ingredient": "hurma", "grams": 36, "removable": false},
+      {"ingredient": "yulaf", "grams": 11, "removable": false},
+      {"ingredient": "findik", "grams": 8, "removable": true},
+      {"ingredient": "kakao", "grams": 3, "removable": true}
+    ] }
+  ]
+}
