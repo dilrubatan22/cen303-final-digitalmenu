@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KaloriMenü: Tabağında ne var, gram gram gör</title>
+  <meta name="description" content="Her yemeğin malzemesini, gramını ve kalorisini gösteren dijital menü.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Tema, sayfa çizilmeden uygulanır; bu yüzden defer kullanılmadı. -->
+  <script src="js/theme.js"></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/nutrition.js" defer></script>
+  <script src="js/dish-view.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>KaloriMenü</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        <span class="menu-toggle__text">Menüyü aç</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Ana gezinme">
+        <ul>
+          <li><a href="index.html" aria-current="page">Ana sayfa</a></li>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="fit-tabak.html">Fit Tabak</a></li>
+          <li><a href="tabagini-tasarla.html">Tabağını Tasarla</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="hero container">
+      <div class="hero__text">
+        <h1>Tabağında ne var, gram gram gör.</h1>
+        <p class="lead">Menüdeki her yemeğin malzemesi, gramajı ve kalorisi açık. İstemediğini çıkar, toplam anında değişsin.</p>
+        <div class="button-row">
+          <a class="button" href="menu.html">Menüye bak</a>
+          <a class="button button--outline" href="tabagini-tasarla.html">Tabağını tasarla</a>
+        </div>
+      </div>
+      <article class="hero__demo panel" aria-labelledby="demo-baslik">
+        <h2 id="demo-baslik">Klasik lazanya</h2>
+        <p>Beşamel, mozzarella ve parmesanı çıkarmayı dene: süt uyarısı da kalkar.</p>
+        <div id="demo-status" class="status" role="status"></div>
+        <div id="demo"></div>
+      </article>
+    </section>
+
+    <section class="container section" aria-labelledby="kategori-baslik">
+      <h2 id="kategori-baslik">Ana menü</h2>
+      <ul class="category-grid" id="category-grid"></ul>
+    </section>
+
+    <section class="container section" aria-labelledby="kimler-baslik">
+      <h2 id="kimler-baslik">Sana göre başla</h2>
+      <div class="audience">
+        <article>
+          <h3>Diyet yapıyorum</h3>
+          <p>Yemekleri en düşük kaloriden başlayarak sırala ya da kendi sınırını koy.</p>
+          <a href="menu.html?siralama=kalori">Düşük kaloriden sırala</a>
+        </article>
+        <article>
+          <h3>Spor yapıyorum</h3>
+          <p>Protein, karbonhidrat ve yağ miktarı her tabağın üzerinde yazıyor.</p>
+          <a href="fit-tabak.html?siralama=protein">Yüksek proteinden sırala</a>
+        </article>
+        <article>
+          <h3>Alerjim var</h3>
+          <p>Dokuz alerjenden sana dokunanları işaretle, onları içeren yemekler gizlensin.</p>
+          <a href="menu.html#filtreler">Alerjen filtresini aç</a>
+        </article>
+        <article>
+          <h3>Vegan ya da vejetaryenim</h3>
+          <p>İçinde hayvansal ürün bulunmayan yemekleri tek seçimle listele.</p>
+          <a href="menu.html?diyet=vegan">Vegan yemekleri gör</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="callout">
+        <div>
+          <h2>Menüde aradığın yoksa kendin kur</h2>
+          <p>Kalori sınırını belirle, ana malzemeni seç, gramajı ayarla. Sınırı aşacak ekleme yapılmaz.</p>
+        </div>
+        <a class="button button--accent" href="tabagini-tasarla.html">Tasarlamaya başla</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Besin değerleri yaklaşıktır. Ciddi bir alerjin varsa sipariş vermeden önce mutlaka servise danış.</p>
+      <p>KaloriMenü, CEN303 Web Mobil Programlama dersi final projesidir.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tabağını Tasarla | KaloriMenü</title>
+  <meta name="description" content="Kalori sınırını belirle, malzemeni ve gramajını seçerek kendi tabağını oluştur.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Tema, sayfa çizilmeden uygulanır; bu yüzden defer kullanılmadı. -->
+  <script src="js/theme.js"></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/nutrition.js" defer></script>
+  <script src="js/dish-view.js" defer></script>
+  <script src="js/builder.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>KaloriMenü</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        <span class="menu-toggle__text">Menüyü aç</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Ana gezinme">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="fit-tabak.html">Fit Tabak</a></li>
+          <li><a href="tabagini-tasarla.html" aria-current="page">Tabağını Tasarla</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <div class="container page-head">
+      <h1>Tabağını Tasarla</h1>
+      <p class="lead">Sınırını koy, malzemeni seç, gramajı ayarla. Sınırı aşacak ekleme yapılmaz.</p>
+    </div>
+
+    <div class="container builder-layout">
+      <div class="builder-steps">
+        <section class="panel" aria-labelledby="adim-1">
+          <h2 id="adim-1">1. Kalori sınırını belirle</h2>
+          <div class="limit-row">
+            <div class="field">
+              <label for="limit-number">Sınır (kcal)</label>
+              <input type="number" id="limit-number" min="200" max="2000" step="10" value="750" inputmode="numeric" aria-describedby="limit-error">
+            </div>
+            <div class="field limit-row__range">
+              <label for="limit-range">Kaydırarak ayarla</label>
+              <input type="range" id="limit-range" min="200" max="2000" step="10" value="750">
+            </div>
+          </div>
+          <p class="field-error" id="limit-error"></p>
+          <details class="allergen-details">
+            <summary>Alerjen içeren malzemeleri gizle <span id="allergen-count"></span></summary>
+            <div class="chips" id="allergen-options"></div>
+          </details>
+        </section>
+
+        <div id="builder-status" class="status" role="status"></div>
+
+        <section class="panel" aria-labelledby="adim-2">
+          <h2 id="adim-2">2. Ana malzemeyi seç</h2>
+          <div class="option-groups" id="main-options"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="adim-3">
+          <h2 id="adim-3">3. Eklemeleri seç</h2>
+          <div class="option-groups" id="extra-options"></div>
+        </section>
+      </div>
+
+      <aside class="builder-summary panel" id="tabagim" aria-labelledby="ozet-baslik">
+        <h2 id="ozet-baslik">Tabağın</h2>
+        <div id="builder-plate"></div>
+        <div id="builder-facts"></div>
+        <ul class="plate-list" id="plate-list"></ul>
+        <button class="button button--outline" id="clear-plate" type="button">Tabağı boşalt</button>
+      </aside>
+
+      <div class="builder-bar">
+        <p class="builder-bar__total"><strong id="bar-total">0</strong> / <span id="bar-limit">750</span> kcal</p>
+        <progress id="bar-progress" max="750" value="0" aria-label="Kalori sınırının kullanılan kısmı"></progress>
+        <p class="builder-bar__message" id="builder-message" role="status"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Besin değerleri yaklaşıktır. Ciddi bir alerjin varsa sipariş vermeden önce mutlaka servise danış.</p>
+      <p>KaloriMenü, CEN303 Web Mobil Programlama dersi final projesidir.</p>
+    </div>
+  </footer>
+</body>
+</html>

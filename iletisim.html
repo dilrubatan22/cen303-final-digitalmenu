@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim | KaloriMenü</title>
+  <meta name="description" content="Öneri, soru ve hata bildirimleri için iletişim formu.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Tema, sayfa çizilmeden uygulanır; bu yüzden defer kullanılmadı. -->
+  <script src="js/theme.js"></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>KaloriMenü</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        <span class="menu-toggle__text">Menüyü aç</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Ana gezinme">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="fit-tabak.html">Fit Tabak</a></li>
+          <li><a href="tabagini-tasarla.html">Tabağını Tasarla</a></li>
+          <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <div class="container page-head">
+      <h1>İletişim</h1>
+      <p class="lead">Yanlış bir gramaj mı gördün, menüde bir yemek mi eksik? Yaz.</p>
+    </div>
+
+    <div class="container contact-layout">
+      <section class="panel" aria-labelledby="form-baslik">
+        <h2 id="form-baslik">Mesaj gönder</h2>
+        <form id="contact-form">
+          <div class="field">
+            <label for="name">Ad soyad</label>
+            <input type="text" id="name" name="name" autocomplete="name" required minlength="3" maxlength="60" aria-describedby="name-error">
+            <p class="field-error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">E-posta</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="field-error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="subject">Konu</label>
+            <select id="subject" name="subject" required aria-describedby="subject-error">
+              <option value="">Bir konu seç</option>
+              <option value="hata">Besin değeri veya alerjen hatası</option>
+              <option value="oneri">Yemek önerisi</option>
+              <option value="soru">Soru</option>
+              <option value="diger">Diğer</option>
+            </select>
+            <p class="field-error" id="subject-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Mesaj</label>
+            <textarea id="message" name="message" rows="6" required minlength="20" maxlength="500" aria-describedby="message-error message-counter"></textarea>
+            <p class="field-hint" id="message-counter">0 / 500 karakter</p>
+            <p class="field-error" id="message-error"></p>
+          </div>
+          <button class="button" type="submit">Mesajı gönder</button>
+          <p class="field-hint" id="draft-note">Yazdıkların gönderene kadar bu tarayıcıda taslak olarak saklanır.</p>
+        </form>
+        <div class="form-success" id="form-success" role="status" tabindex="-1" hidden></div>
+      </section>
+
+      <section class="faq" aria-labelledby="sss-baslik">
+        <h2 id="sss-baslik">Sık sorulanlar</h2>
+        <details>
+          <summary>Kaloriler nasıl hesaplanıyor?</summary>
+          <p>Her malzemenin 100 gramdaki yaklaşık değeri, tabaktaki gramajla çarpılıyor. Yemeğin toplamı, içindeki malzemelerin toplamı.</p>
+        </details>
+        <details>
+          <summary>Neden her malzemeyi çıkaramıyorum?</summary>
+          <p>Yemeği o yemek yapan malzemeler sabit. Lazanyanın yaprağı ve kıyması gibi.</p>
+        </details>
+        <details>
+          <summary>Alerjen filtresine ne kadar güvenebilirim?</summary>
+          <p>Filtre, tarifte yazan malzemelere bakar. Mutfakta bulaşma olasılığını göstermez. Ciddi alerjin varsa servise danış.</p>
+        </details>
+        <details>
+          <summary>Favorilerim nerede saklanıyor?</summary>
+          <p>Yalnızca kendi tarayıcında. Tarayıcı verilerini silersen onlar da silinir.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Besin değerleri yaklaşıktır. Ciddi bir alerjin varsa sipariş vermeden önce mutlaka servise danış.</p>
+      <p>KaloriMenü, CEN303 Web Mobil Programlama dersi final projesidir.</p>
+    </div>
+  </footer>
+</body>
+</html>

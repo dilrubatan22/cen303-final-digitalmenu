@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fit Tabak | KaloriMenü</title>
+  <meta name="description" content="Protein ağırlıklı, keto, vegan ve düşük kalorili 25 diyet yemeği.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Tema, sayfa çizilmeden uygulanır; bu yüzden defer kullanılmadı. -->
+  <script src="js/theme.js"></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/nutrition.js" defer></script>
+  <script src="js/dish-view.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body data-menu="fit">
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>KaloriMenü</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        <span class="menu-toggle__text">Menüyü aç</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Ana gezinme">
+        <ul>
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="fit-tabak.html" aria-current="page">Fit Tabak</a></li>
+          <li><a href="tabagini-tasarla.html">Tabağını Tasarla</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" type="button">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <div class="container page-head">
+      <h1>Fit Tabak</h1>
+      <p class="lead">25 diyet yemeği. Protein, karbonhidrat ve yağ miktarına bakarak seç.</p>
+    </div>
+
+    <div class="container menu-layout">
+      <section class="filters" id="filtreler" aria-label="Yemek filtreleri">
+        <div class="field">
+          <label for="search">Yemek veya malzeme ara</label>
+          <input type="search" id="search" placeholder="Örneğin avokado" autocomplete="off">
+        </div>
+        <button class="button button--outline filters__toggle" id="filters-toggle" type="button" aria-expanded="false" aria-controls="filters-panel">Filtreleri göster</button>
+        <form class="filters__panel" id="filters-panel">
+          <div class="field">
+            <label for="category">Kategori</label>
+            <select id="category"><option value="">Tümü</option></select>
+          </div>
+          <div class="field">
+            <label for="diet">Beslenme tercihi</label>
+            <select id="diet">
+              <option value="">Hepsi</option>
+              <option value="vejetaryen">Vejetaryen</option>
+              <option value="vegan">Vegan</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sort">Sıralama</label>
+            <select id="sort">
+              <option value="">Menü sırası</option>
+              <option value="kalori">Kalori: düşükten yükseğe</option>
+              <option value="protein">Protein: yüksekten düşüğe</option>
+              <option value="ad">Ada göre (A-Z)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="max-kcal">En fazla kalori: <output id="max-kcal-output" for="max-kcal">sınır yok</output></label>
+            <input type="range" id="max-kcal" min="100" max="1000" step="50" value="1000">
+          </div>
+          <fieldset class="field">
+            <legend>Bunları içerenleri gizle</legend>
+            <div class="chips" id="allergen-options"></div>
+          </fieldset>
+          <label class="check"><input type="checkbox" id="only-favorites"> Yalnızca favorilerim</label>
+          <button class="button button--outline" type="reset">Filtreleri temizle</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="sonuc-baslik">
+        <h2 class="visually-hidden" id="sonuc-baslik">Yemekler</h2>
+        <div id="menu-status" class="status" role="status"></div>
+        <div id="dish-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Besin değerleri yaklaşıktır. Ciddi bir alerjin varsa sipariş vermeden önce mutlaka servise danış.</p>
+      <p>KaloriMenü, CEN303 Web Mobil Programlama dersi final projesidir.</p>
+    </div>
+  </footer>
+</body>
+</html>
