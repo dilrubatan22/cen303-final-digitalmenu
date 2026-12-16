@@ -5,7 +5,7 @@ const menuType = document.body.dataset.menu;
 const searchInput = document.querySelector("#search");
 const filtersToggle = document.querySelector("#filters-toggle");
 const filtersPanel = document.querySelector("#filters-panel");
-const categorySelect = document.querySelector("#category");
+const categoryNav = document.querySelector("#category-nav");
 const dietSelect = document.querySelector("#diet");
 const sortSelect = document.querySelector("#sort");
 const kcalRange = document.querySelector("#max-kcal");
@@ -17,6 +17,7 @@ const dishList = document.querySelector("#dish-list");
 
 let menuData = null;
 let menuDishes = [];
+let selectedCategory = "";
 let avoidedAllergens = new Set();
 const savedFavorites = readStorage(STORAGE_KEYS.favorites, []);
 const favoriteIds = new Set(Array.isArray(savedFavorites) ? savedFavorites : []);
@@ -48,7 +49,7 @@ function filterDishes() {
   return menuDishes.filter(
     (dish) =>
       dish.searchText.includes(query) &&
-      (!categorySelect.value || dish.category === categorySelect.value) &&
+      (!selectedCategory || dish.category === selectedCategory) &&
       isSuitableForDiet(dish.items, menuData.ingredients, dietSelect.value) &&
       dish.totals.kcal <= maxKcal &&
       ![...avoidedAllergens].some((allergenId) => dish.allergenIds.has(allergenId)) &&
@@ -93,12 +94,28 @@ function formatIngredientNames([firstName, ...otherNames]) {
   return [firstName, ...otherNames.map((name) => name.toLocaleLowerCase("tr"))].join(", ");
 }
 
+function createMacroList(totals) {
+  const macros = [
+    ["Protein", totals.protein],
+    ["Karb.", totals.carb],
+    ["Yağ", totals.fat],
+  ];
+  return createElement(
+    "dl",
+    { className: "macros" },
+    macros.map(([label, grams]) =>
+      createElement("div", {}, [
+        createElement("dt", { text: label }),
+        createElement("dd", { text: `${Math.round(grams)} g` }),
+      ])
+    )
+  );
+}
+
 function createDishCard(dish) {
   const plate = createPlate(menuData.ingredients);
   plate.update(dish.items);
 
-  const { protein, carb, fat } = dish.totals;
-  const macroText = `Protein ${Math.round(protein)}\u00a0g, karbonhidrat ${Math.round(carb)}\u00a0g, yağ ${Math.round(fat)}\u00a0g`;
   const allergenNames = getAllergenNames(dish.allergenIds, menuData);
   const detailButton = createElement("button", {
     className: "button button--outline button--small",
@@ -113,7 +130,7 @@ function createDishCard(dish) {
       className: "dish-card__ingredients",
       text: formatIngredientNames(dish.ingredientNames),
     }),
-    createElement("p", { text: macroText }),
+    createMacroList(dish.totals),
   ]);
   if (allergenNames.length > 0) {
     content.append(
@@ -132,9 +149,21 @@ function createDishCard(dish) {
   ]);
 }
 
-function createDishGroup(title, dishes) {
+// Ana menü kategorilerinde başlığın arkasında fotoğraf vardır, Fit Tabak'ta yalnızca başlık.
+function createGroupHeading(category) {
+  const title = createElement("h2", { text: category.name });
+  if (!category.image) return title;
+  return createElement("div", { className: "group-banner" }, [
+    createElement("img", {
+      attributes: { src: category.image, alt: category.alt, width: 640, height: 640, loading: "lazy" },
+    }),
+    title,
+  ]);
+}
+
+function createDishGroup(category, dishes) {
   const grid = createElement("div", { className: "dish-grid" }, dishes.map(createDishCard));
-  const children = title ? [createElement("h2", { text: title }), grid] : [grid];
+  const children = category ? [createGroupHeading(category), grid] : [grid];
   return createElement("section", { className: "dish-group" }, children);
 }
 
@@ -159,16 +188,16 @@ function renderDishes() {
 
   // Sıralama seçildiyse tek liste, seçilmediyse kategori başlıkları gösterilir.
   if (sortSelect.value) {
-    dishList.replaceChildren(createDishGroup("", visibleDishes));
+    dishList.replaceChildren(createDishGroup(null, visibleDishes));
     return;
   }
   const groups = menuData.categories[menuType]
     .map((category) => ({
-      name: category.name,
+      category,
       dishes: visibleDishes.filter((dish) => dish.category === category.id),
     }))
     .filter((group) => group.dishes.length > 0)
-    .map((group) => createDishGroup(group.name, group.dishes));
+    .map((group) => createDishGroup(group.category, group.dishes));
   dishList.replaceChildren(...groups);
 }
 
@@ -183,10 +212,37 @@ function selectIfAvailable(select, value) {
   if (value && isAvailable) select.value = value;
 }
 
+function selectCategory(categoryId) {
+  selectedCategory = categoryId;
+  [...categoryNav.children].forEach((button) => {
+    const isSelected = button.dataset.category === categoryId;
+    button.classList.toggle("is-selected", isSelected);
+    button.setAttribute("aria-pressed", String(isSelected));
+  });
+}
+
+function renderCategoryNav(categories) {
+  const buttons = [{ id: "", name: "Tümü" }, ...categories].map((category) => {
+    const button = createElement("button", {
+      className: "category-nav__button",
+      text: category.name,
+      attributes: { type: "button", "data-category": category.id },
+    });
+    button.addEventListener("click", () => {
+      selectCategory(category.id);
+      renderDishes();
+    });
+    return button;
+  });
+  categoryNav.replaceChildren(...buttons);
+}
+
 // Ana sayfadaki bağlantılar filtreyi adresle seçer: menu.html?kategori=et
 function applyAddressFilters() {
   const parameters = new URLSearchParams(window.location.search);
-  selectIfAvailable(categorySelect, parameters.get("kategori"));
+  const requestedCategory = parameters.get("kategori");
+  const isKnownCategory = menuData.categories[menuType].some(({ id }) => id === requestedCategory);
+  selectCategory(isKnownCategory ? requestedCategory : "");
   selectIfAvailable(dietSelect, parameters.get("diyet"));
   selectIfAvailable(sortSelect, parameters.get("siralama"));
   if (window.location.hash === "#filtreler") setFiltersOpen(true);
@@ -197,11 +253,7 @@ function setupMenu(data) {
   menuDishes = prepareDishes(data);
   avoidedAllergens = readAvoidedAllergens(data);
 
-  data.categories[menuType].forEach((category) => {
-    categorySelect.append(
-      createElement("option", { text: category.name, attributes: { value: category.id } })
-    );
-  });
+  renderCategoryNav(data.categories[menuType]);
 
   const highestKcal = Math.max(...menuDishes.map((dish) => dish.totals.kcal));
   kcalRange.max = String(Math.ceil(highestKcal / 50) * 50);
@@ -213,7 +265,7 @@ function setupMenu(data) {
 
   searchInput.addEventListener("input", renderDishes);
   kcalRange.addEventListener("input", renderDishes);
-  [categorySelect, dietSelect, sortSelect, onlyFavoritesCheckbox].forEach((control) => {
+  [dietSelect, sortSelect, onlyFavoritesCheckbox].forEach((control) => {
     control.addEventListener("change", renderDishes);
   });
 
@@ -230,9 +282,9 @@ filtersPanel.addEventListener("reset", (event) => {
   event.preventDefault();
   if (!menuData) return;
   searchInput.value = "";
-  [categorySelect, dietSelect, sortSelect].forEach((select) => {
-    select.value = "";
-  });
+  selectCategory("");
+  dietSelect.value = "";
+  sortSelect.value = "";
   kcalRange.value = kcalRange.max;
   onlyFavoritesCheckbox.checked = false;
   avoidedAllergens.clear();

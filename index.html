@@ -44,21 +44,27 @@
   </header>
 
   <main id="icerik">
-    <section class="hero container">
-      <div class="hero__text">
-        <h1>Tabağında ne var, gram gram gör.</h1>
-        <p class="lead">Menüdeki her yemeğin malzemesi, gramajı ve kalorisi açık. İstemediğini çıkar, toplam anında değişsin.</p>
-        <div class="button-row">
-          <a class="button" href="menu.html">Menüye bak</a>
-          <a class="button button--outline" href="tabagini-tasarla.html">Tabağını tasarla</a>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>Tabağında ne var, gram gram gör.</h1>
+          <p class="lead">Menüdeki her yemeğin malzemesi, gramajı ve kalorisi açık. İstemediğini çıkar, toplam anında değişsin.</p>
+          <div class="button-row">
+            <a class="button button--accent" href="menu.html">Menüye bak</a>
+            <a class="button button--light" href="tabagini-tasarla.html">Tabağını tasarla</a>
+          </div>
         </div>
+        <article class="hero__demo" aria-labelledby="demo-baslik">
+          <div class="hero__plate" id="demo-plate"></div>
+          <div class="hero__controls">
+            <h2 id="demo-baslik">Klasik lazanya</h2>
+            <p>Bir malzemeye dokun, tabaktan çıksın.</p>
+            <div id="demo-status" class="status" role="status"></div>
+            <div class="hero__chips" id="demo-chips"></div>
+            <p class="contains" id="demo-allergens" aria-live="polite"></p>
+          </div>
+        </article>
       </div>
-      <article class="hero__demo panel" aria-labelledby="demo-baslik">
-        <h2 id="demo-baslik">Klasik lazanya</h2>
-        <p>Beşamel, mozzarella ve parmesanı çıkarmayı dene: süt uyarısı da kalkar.</p>
-        <div id="demo-status" class="status" role="status"></div>
-        <div id="demo"></div>
-      </article>
     </section>
 
     <section class="container section" aria-labelledby="kategori-baslik">
@@ -92,21 +98,26 @@
       </div>
     </section>
 
-    <section class="container section">
-      <div class="callout">
-        <div>
-          <h2>Menüde aradığın yoksa kendin kur</h2>
-          <p>Kalori sınırını belirle, ana malzemeni seç, gramajı ayarla. Sınırı aşacak ekleme yapılmaz.</p>
-        </div>
-        <a class="button button--accent" href="tabagini-tasarla.html">Tasarlamaya başla</a>
+    <section class="fit-band" aria-labelledby="fit-baslik">
+      <img src="img/yemek/fit.webp" alt="Kinoa, taze fasulye, domates ve somonlu kâse" width="1000" height="800" loading="lazy">
+      <div class="fit-band__text">
+        <h2 id="fit-baslik">Fit Tabak</h2>
+        <p>150 kalorilik atıştırmalıktan 600 kalorilik antrenman öğününe 25 diyet yemeği. Keto, vegan, protein veya karbonhidrat ağırlıklı.</p>
+        <a class="button button--light" href="fit-tabak.html">Fit yemekleri gör</a>
       </div>
+    </section>
+
+    <section class="container section callout" aria-labelledby="tasarla-baslik">
+      <h2 id="tasarla-baslik">Aradığın yoksa kendin kur</h2>
+      <p>Kalori sınırını belirle, ana malzemeni seç, gramajı ayarla. Sınırı aşacak ekleme yapılmaz.</p>
+      <a class="button" href="tabagini-tasarla.html">Tasarlamaya başla</a>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <p>Besin değerleri yaklaşıktır. Ciddi bir alerjin varsa sipariş vermeden önce mutlaka servise danış.</p>
-      <p>KaloriMenü, CEN303 Web Mobil Programlama dersi final projesidir.</p>
+      <p>CEN303 Web Mobil Programlama dersi final projesi. <a href="iletisim.html#fotograflar">Fotoğraf kaynakları</a></p>
     </div>
   </footer>
 </body>

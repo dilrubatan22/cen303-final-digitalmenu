@@ -95,4 +95,13 @@ contactForm.addEventListener("submit", (event) => {
   showSuccess(name);
 });
 
+// Alt bölümdeki "Fotoğraf kaynakları" bağlantısı ilgili soruyu açık getirir.
+function openLinkedQuestion() {
+  if (window.location.hash === "#fotograflar") {
+    document.querySelector("#fotograflar").open = true;
+  }
+}
+
+window.addEventListener("hashchange", openLinkedQuestion);
+openLinkedQuestion();
 restoreDraft();
