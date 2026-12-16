@@ -13,7 +13,7 @@ Restoranda bir yemeğin içinde ne olduğunu ya da kaç kalori olduğunu çoğu 
 
 | Sayfa | Açıklama |
 |---|---|
-| `index.html` | Tanıtım, malzemeleri çıkarılıp denenebilen lazanya örneği ve kategoriler |
+| `index.html` | Malzemeleri çıkarılıp denenebilen lazanya tabağı, fotoğraflı kategoriler ve Fit Tabak tanıtımı |
 | `menu.html` | 53 yemeklik ana menü: arama, filtre, sıralama, favoriler ve yemek ayrıntısı |
 | `fit-tabak.html` | 25 diyet yemeği, aynı arama ve filtrelerle |
 | `tabagini-tasarla.html` | Kalori sınırı, ana malzeme ve ekleme seçimi, gramaj ayarı |
@@ -25,22 +25,22 @@ Restoranda bir yemeğin içinde ne olduğunu ya da kaç kalori olduğunu çoğu 
 |---|---|
 | En az 3 sayfa | 5 sayfa: `index.html`, `menu.html`, `fit-tabak.html`, `tabagini-tasarla.html`, `iletisim.html` |
 | Ortak gezinme menüsü | `index.html`, 33. satır (tüm sayfalarda aynı) |
-| Anlamsal etiketler | `header`, `nav`, `main`, `section`, `article`, `footer`: örneğin `index.html`, 46. satır; `index.html`, 56. satır |
+| Anlamsal etiketler | `header`, `nav`, `main`, `section`, `article`, `footer`: örneğin `index.html`, 46. satır; `index.html`, 57. satır |
 | Meta viewport | `index.html`, 5. satır |
-| Doğrulama nitelikleri olan form | `iletisim.html`, 53. satır (`required`, `type="email"`, `minlength`) |
-| Görsellerde alt metni | Kategori görselleri: `js/home.js`, 11. satır. Metinler `data.json` içinde. Logo, yanında site adı yazdığı için boş `alt` alır. |
+| Doğrulama nitelikleri olan form | `iletisim.html`, 55. satır (`required`, `type="email"`, `minlength`) |
+| Görsellerde alt metni | Kategori görselleri: `js/home.js`, 56. satır. Metinler `data.json` içinde. Logo, yanında site adı yazdığı için boş `alt` alır. |
 | Tek harici stil dosyası | `css/style.css` |
 | CSS değişkenleri | `css/style.css`, 9. satır |
-| Flexbox | `css/style.css`, 78. satır; `css/style.css`, 210. satır |
-| CSS Grid | `css/style.css`, 719. satır; `css/style.css`, 826. satır |
-| Medya sorguları | Tablet: `css/style.css`, 1212. satır; masaüstü: `css/style.css`, 1267. satır. Telefon temel görünümdür. |
-| Mobilde açılıp kapanan menü | `css/style.css`, 294. satır; `js/common.js`, 64. satır |
-| Geçiş ve animasyon | `css/style.css`, 629. satır; `css/style.css`, 299. satır |
-| `:hover` ve `:focus` | `css/style.css`, 395. satır; `css/style.css`, 472. satır; `css/style.css`, 161. satır |
+| Flexbox | `css/style.css`, 89. satır; `css/style.css`, 221. satır |
+| CSS Grid | `css/style.css`, 873. satır; `css/style.css`, 1010. satır |
+| Medya sorguları | Tablet: `css/style.css`, 1466. satır; masaüstü: `css/style.css`, 1542. satır. Telefon temel görünümdür. |
+| Mobilde açılıp kapanan menü | `css/style.css`, 305. satır; `js/common.js`, 64. satır |
+| Geçiş ve animasyon | `css/style.css`, 694. satır; `css/style.css`, 310. satır |
+| `:hover` ve `:focus` | `css/style.css`, 448. satır; `css/style.css`, 537. satır; `css/style.css`, 172. satır |
 | Harici JavaScript, satır içi olay yok | `js/` klasörü |
-| En az 3 farklı olay | `click`: `js/common.js`, 56. satır; `input`: `js/menu.js`, 214. satır; `submit`: `js/contact.js`, 82. satır. Ayrıca `change`, `keydown`, `blur`, `reset`. |
-| `createElement` ile dinamik öğe | `js/common.js`, 38. satır; `js/menu.js`, 96. satır |
-| Arama ve filtreleme | `js/menu.js`, 44. satır |
+| En az 3 farklı olay | `click`: `js/common.js`, 56. satır; `input`: `js/menu.js`, 266. satır; `submit`: `js/contact.js`, 82. satır. Ayrıca `change`, `keydown`, `blur`, `reset`. |
+| `createElement` ile dinamik öğe | `js/common.js`, 38. satır; `js/menu.js`, 115. satır |
+| Arama ve filtreleme | `js/menu.js`, 45. satır |
 | `classList` ile görünüm değiştirme | Karanlık mod: `js/common.js`, 57. satır; menü: `js/common.js`, 69. satır |
 | `fetch` ve `async/await` | `js/nutrition.js`, 5. satır |
 | Yükleniyor ve hata durumu | `js/nutrition.js`, 14. satır |
@@ -55,6 +55,8 @@ Restoranda bir yemeğin içinde ne olduğunu ya da kaç kalori olduğunu çoğu 
 Harici bir API kullanılmadı. Veriler projedeki `data.json` dosyasından `fetch` ile okunur. Dosyada malzemelerin 100 gramdaki kalori, protein, karbonhidrat ve yağ değerleri, alerjenleri ve yemeklerin gramajları vardır. Yemek toplamları bu değerlerden JavaScript ile hesaplanır. Değerler yaklaşıktır, tıbbi öneri yerine geçmez.
 
 Yazı tipi: Archivo (Google Fonts).
+
+Fotoğraflar Wikimedia Commons'tan alındı (CC BY ve CC0). Fotoğrafçılar ve lisanslar `iletisim.html` sayfasındaki "Fotoğraflar kime ait?" bölümünde listelenir.
 
 ## Yerelde çalıştırma
 
@@ -74,7 +76,7 @@ Yazı tipi: Archivo (Google Fonts).
 
 Proje fikri, menü içeriği, örnek lazanya tarifi, Fit Tabak kalorileri ve özelliklerin tanımı bana aittir. Uygulama aşamasında Claude Code (Anthropic) kullanıldı:
 
-- HTML, CSS ve JavaScript kodları ile SVG çizimleri Claude Code ile yazıldı.
+- HTML, CSS ve JavaScript kodları, logo ve sayfa tasarımı Claude Code ile hazırlandı. Fotoğraflar Claude Code ile seçildi.
 - `data.json` içindeki 100 gramlık besin değerleri ve örnek lazanya dışındaki gramajlar Claude Code tarafından yaklaşık olarak hazırlandı.
 - Sayfaların tarayıcı testleri, ekran görüntüleri ve bu README Claude Code ile hazırlandı.
 
