@@ -12,16 +12,16 @@
   ],
   "categories": {
     "ana": [
-      {"id": "makarna", "name": "Makarna", "image": "img/kategori/makarna.svg", "alt": "Üzerinde domates sosu olan spagetti tabağı çizimi"},
-      {"id": "et", "name": "Et", "image": "img/kategori/et.svg", "alt": "Izgara biftek tabağı çizimi"},
-      {"id": "tavuk", "name": "Tavuk", "image": "img/kategori/tavuk.svg", "alt": "Tavuk but tabağı çizimi"},
-      {"id": "deniz", "name": "Deniz ürünleri", "image": "img/kategori/deniz.svg", "alt": "Limonlu balık tabağı çizimi"},
-      {"id": "sebze", "name": "Sebze ve vegan", "image": "img/kategori/sebze.svg", "alt": "Brokoli, havuç ve domates tabağı çizimi"},
-      {"id": "salata", "name": "Salata", "image": "img/kategori/salata.svg", "alt": "Domatesli yeşil salata çizimi"},
-      {"id": "corba", "name": "Çorba", "image": "img/kategori/corba.svg", "alt": "Kıtır ekmekli mercimek çorbası çizimi"},
-      {"id": "kahvalti", "name": "Kahvaltı", "image": "img/kategori/kahvalti.svg", "alt": "Sahanda iki yumurta çizimi"},
-      {"id": "tatli", "name": "Tatlı", "image": "img/kategori/tatli.svg", "alt": "Dondurmalı brownie çizimi"},
-      {"id": "icecek", "name": "İçecek", "image": "img/kategori/icecek.svg", "alt": "Limonlu ve buzlu içecek çizimi"}
+      {"id": "makarna", "name": "Makarna", "image": "img/yemek/makarna.webp", "alt": "Domates soslu ve köfteli spagetti tabağı"},
+      {"id": "et", "name": "Et", "image": "img/yemek/et.webp", "alt": "Taş tabakta ızgara biftek"},
+      {"id": "tavuk", "name": "Tavuk", "image": "img/yemek/tavuk.webp", "alt": "Brokoli ve renkli biberle tavuk göğsü"},
+      {"id": "deniz", "name": "Deniz ürünleri", "image": "img/yemek/deniz.webp", "alt": "Mantar ve brokoliyle ızgara somon"},
+      {"id": "sebze", "name": "Sebze ve vegan", "image": "img/yemek/sebze.webp", "alt": "Humus ve yeşillikle falafel tabağı"},
+      {"id": "salata", "name": "Salata", "image": "img/yemek/salata.webp", "alt": "Mor lahanalı renkli sebze salatası"},
+      {"id": "corba", "name": "Çorba", "image": "img/yemek/corba.webp", "alt": "Yoğurtlu kırmızı mercimek çorbası"},
+      {"id": "kahvalti", "name": "Kahvaltı", "image": "img/yemek/kahvalti.webp", "alt": "Tavada domatesli yumurta"},
+      {"id": "tatli", "name": "Tatlı", "image": "img/yemek/tatli.webp", "alt": "Çilek ve naneyle çikolatalı kek"},
+      {"id": "icecek", "name": "İçecek", "image": "img/yemek/icecek.webp", "alt": "Bir bardak portakal suyu"}
     ],
     "fit": [
       {"id": "protein", "name": "Protein ağırlıklı"},
