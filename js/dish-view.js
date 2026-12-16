@@ -219,6 +219,30 @@ function createDishDetail(dish, data) {
   ]);
 }
 
+// Fotoğraf ve altındaki kaynak satırı. El yapımı ürünlerin fotoğrafı site sahibinindir.
+function createDishPhoto(dish) {
+  const { photo } = dish;
+  const caption = createElement("figcaption");
+  if (dish.handmade) {
+    caption.textContent = "El yapımı ürün. Fotoğraf: site sahibine ait.";
+  } else {
+    const license = photo.licenseUrl
+      ? createElement("a", { text: photo.license, attributes: { href: photo.licenseUrl } })
+      : photo.license;
+    caption.append(
+      "Temsili fotoğraf: ",
+      createElement("a", { text: photo.title, attributes: { href: photo.source } }),
+      `, ${photo.author}, `,
+      license,
+      ". Kırpıldı."
+    );
+  }
+  return createElement("figure", { className: "dish-photo" }, [
+    createElement("img", { attributes: { src: photo.src, alt: photo.alt, width: 800, height: 600 } }),
+    caption,
+  ]);
+}
+
 function openDishDialog(dish, data) {
   const closeButton = createElement("button", {
     className: "button button--outline button--small",
@@ -233,6 +257,7 @@ function openDishDialog(dish, data) {
         createElement("h2", { text: dish.name, attributes: { id: "dialog-title" } }),
         closeButton,
       ]),
+      createDishPhoto(dish),
       createDishDetail(dish, data),
     ]
   );

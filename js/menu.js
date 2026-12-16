@@ -12,6 +12,7 @@ const kcalRange = document.querySelector("#max-kcal");
 const kcalOutput = document.querySelector("#max-kcal-output");
 const allergenOptions = document.querySelector("#allergen-options");
 const onlyFavoritesCheckbox = document.querySelector("#only-favorites");
+const onlyHandmadeCheckbox = document.querySelector("#only-handmade");
 const menuStatus = document.querySelector("#menu-status");
 const dishList = document.querySelector("#dish-list");
 
@@ -53,6 +54,7 @@ function filterDishes() {
       isSuitableForDiet(dish.items, menuData.ingredients, dietSelect.value) &&
       dish.totals.kcal <= maxKcal &&
       ![...avoidedAllergens].some((allergenId) => dish.allergenIds.has(allergenId)) &&
+      (!onlyHandmadeCheckbox.checked || dish.handmade === true) &&
       (!onlyFavoritesCheckbox.checked || favoriteIds.has(dish.id))
   );
 }
@@ -89,9 +91,14 @@ function createFavoriteButton(dish) {
   return button;
 }
 
-// "Lazanya yaprağı, dana kıyma": yalnızca ilk malzeme büyük harfle başlar.
+// "Lazanya yaprağı, dana kıyma": ilk malzeme ve özel adlar dışındakiler küçük harfle başlar.
+const PROPER_NAMES = /^(Adana|Antep|Belçika|Lotus|Sezar)/;
+
 function formatIngredientNames([firstName, ...otherNames]) {
-  return [firstName, ...otherNames.map((name) => name.toLocaleLowerCase("tr"))].join(", ");
+  const formattedNames = otherNames.map((name) =>
+    PROPER_NAMES.test(name) ? name : name.toLocaleLowerCase("tr")
+  );
+  return [firstName, ...formattedNames].join(", ");
 }
 
 function createMacroList(totals) {
@@ -124,7 +131,23 @@ function createDishCard(dish) {
   });
   detailButton.addEventListener("click", () => openDishDialog(dish, menuData));
 
-  const content = createElement("div", {}, [
+  const media = createElement("div", { className: "dish-card__media" }, [
+    createElement("img", {
+      attributes: {
+        src: dish.photo.src,
+        alt: dish.photo.alt,
+        width: 800,
+        height: 600,
+        loading: "lazy",
+      },
+    }),
+    plate.element,
+  ]);
+  if (dish.handmade) {
+    media.append(createElement("span", { className: "badge", text: "El yapımı" }));
+  }
+
+  const content = createElement("div", { className: "dish-card__body" }, [
     createElement("h3", { text: dish.name }),
     createElement("p", {
       className: "dish-card__ingredients",
@@ -143,7 +166,7 @@ function createDishCard(dish) {
   content.append(detailButton);
 
   return createElement("article", { className: "dish-card" }, [
-    plate.element,
+    media,
     content,
     createFavoriteButton(dish),
   ]);
@@ -237,6 +260,13 @@ function renderCategoryNav(categories) {
   categoryNav.replaceChildren(...buttons);
 }
 
+// menu.html?yemek=trilece adresi o yemeğin ayrıntısını açar.
+function openRequestedDish() {
+  const requestedId = new URLSearchParams(window.location.search).get("yemek");
+  const dish = menuDishes.find(({ id }) => id === requestedId);
+  if (dish) openDishDialog(dish, menuData);
+}
+
 // Ana sayfadaki bağlantılar filtreyi adresle seçer: menu.html?kategori=et
 function applyAddressFilters() {
   const parameters = new URLSearchParams(window.location.search);
@@ -245,6 +275,7 @@ function applyAddressFilters() {
   selectCategory(isKnownCategory ? requestedCategory : "");
   selectIfAvailable(dietSelect, parameters.get("diyet"));
   selectIfAvailable(sortSelect, parameters.get("siralama"));
+  onlyHandmadeCheckbox.checked = parameters.get("elyapimi") === "evet";
   if (window.location.hash === "#filtreler") setFiltersOpen(true);
 }
 
@@ -265,11 +296,12 @@ function setupMenu(data) {
 
   searchInput.addEventListener("input", renderDishes);
   kcalRange.addEventListener("input", renderDishes);
-  [dietSelect, sortSelect, onlyFavoritesCheckbox].forEach((control) => {
+  [dietSelect, sortSelect, onlyHandmadeCheckbox, onlyFavoritesCheckbox].forEach((control) => {
     control.addEventListener("change", renderDishes);
   });
 
   renderDishes();
+  openRequestedDish();
 }
 
 filtersToggle.addEventListener("click", () => {
@@ -286,6 +318,7 @@ filtersPanel.addEventListener("reset", (event) => {
   dietSelect.value = "";
   sortSelect.value = "";
   kcalRange.value = kcalRange.max;
+  onlyHandmadeCheckbox.checked = false;
   onlyFavoritesCheckbox.checked = false;
   avoidedAllergens.clear();
   writeStorage(STORAGE_KEYS.allergens, []);
