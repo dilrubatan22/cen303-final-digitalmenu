@@ -788,137 +788,338 @@ progress {
   color: var(--on-band-muted);
 }
 
-.hero__demo {
-  --plate: #1d0b22;
-  --plate-rim: #5c3a65;
+.hero__title span {
+  display: inline-block;
+  animation: rise-in 700ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
 
-  display: grid;
-  gap: var(--space-5);
+.hero__title span:nth-child(2) {
+  animation-delay: 120ms;
+}
+
+.hero__title span:nth-child(3) {
+  color: var(--accent);
+  animation-delay: 240ms;
+}
+
+.hero__title span:nth-child(4) {
+  animation-delay: 360ms;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.6em);
+  }
+}
+
+.hero__demo {
   min-width: 0;
 }
 
-.hero__plate {
+/* Ortada fotoğraf, çevresinde kalori dilimleri, köşelerde malzeme etiketleri */
+.showcase {
+  --plate: #1d0b22;
+  --plate-rim: transparent;
+}
+
+.showcase__stage {
+  position: relative;
   width: 100%;
-  max-width: 22rem;
+  max-width: 34rem;
   margin-inline: auto;
+  padding: 2.5rem 8%;
+}
+
+.showcase__stage .plate {
   animation: plate-in 900ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-.hero__plate .plate {
+.showcase__stage .plate__slice {
+  r: 53px;
+  stroke-width: 8;
+}
+
+.showcase__stage .plate__slice.is-active {
+  stroke-width: 13;
+}
+
+.showcase__stage .plate text {
+  display: none;
+}
+
+.showcase__photo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 65%;
+  aspect-ratio: 1;
+  object-fit: cover;
   border-radius: 50%;
-  box-shadow: 0 24px 60px rgb(0 0 0 / 0.45);
+  translate: -50% -50%;
+  animation: photo-in 900ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 @keyframes plate-in {
   from {
     opacity: 0;
-    transform: rotate(-60deg) scale(0.8);
+    transform: rotate(-120deg);
   }
 }
 
-.hero__controls p {
-  color: var(--on-band-muted);
+@keyframes photo-in {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
 }
 
-.hero__controls h2 {
-  margin-bottom: var(--space-1);
-}
-
-.hero .contains strong {
-  color: var(--accent);
-}
-
-.hero__chips {
-  display: grid;
-  gap: var(--space-2);
-}
-
-.ingredient-chip {
+.showcase__label {
+  position: absolute;
   display: flex;
   align-items: center;
+  max-width: 46%;
   min-height: 2.75rem;
-  padding: 0 var(--space-4);
-  background: #4a2852;
+  padding: var(--space-2) var(--space-3);
+  background: #ffffff;
   border: 1px solid transparent;
-  border-radius: 2rem;
-  color: var(--on-band);
-  font-variant-numeric: tabular-nums;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 28px rgb(0 0 0 / 0.35);
+  color: #2a1630;
+  line-height: 1.2;
   text-align: left;
-  transition: background-color var(--speed), opacity var(--speed);
+  animation: rise-in 500ms ease-out backwards;
+  transition: background-color var(--speed), color var(--speed);
 }
 
-.ingredient-chip__name {
-  flex: 1;
-  font-weight: 600;
+.showcase__label strong,
+.showcase__label small {
+  display: block;
 }
 
-.ingredient-chip:hover {
-  background: #5f3868;
+.showcase__label strong {
+  font-size: 0.95rem;
 }
 
-.ingredient-chip.is-removed {
-  background: transparent;
+.showcase__label small {
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Etiketler dilimler gibi saat yönünde dizilir. */
+.showcase__label:nth-of-type(1) {
+  top: 4%;
+  right: 0;
+  animation-delay: 450ms;
+}
+
+.showcase__label:nth-of-type(2) {
+  right: 0;
+  bottom: 6%;
+  animation-delay: 650ms;
+}
+
+.showcase__label:nth-of-type(3) {
+  bottom: 6%;
+  left: 0;
+  animation-delay: 850ms;
+}
+
+.showcase__label:nth-of-type(4) {
+  top: 4%;
+  left: 0;
+  animation-delay: 1050ms;
+}
+
+.showcase__label:hover {
+  background: var(--accent);
+}
+
+.showcase__label.is-removed {
+  background: var(--band);
   border: 1px dashed #8d6b96;
+  box-shadow: none;
   color: var(--on-band-muted);
 }
 
-.ingredient-chip.is-removed .ingredient-chip__name {
+.showcase__label.is-removed strong {
   text-decoration: line-through;
 }
 
-.ingredient-chip.is-removed .swatch {
-  opacity: 0.3;
+.showcase__caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-5);
+  min-height: 5.5rem;
 }
 
+.showcase__caption p {
+  margin: 0;
+  color: var(--on-band-muted);
+}
+
+.showcase__caption h2 {
+  margin-bottom: var(--space-1);
+  font-size: 1.35rem;
+}
+
+.showcase__caption .showcase__total {
+  flex: none;
+  color: var(--on-band);
+  font-weight: 700;
+}
+
+.showcase__total span {
+  display: inline-block;
+  min-width: 3ch;
+  color: var(--accent);
+  font-size: 3.5rem;
+  font-weight: 900;
+  font-stretch: 80%;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  text-align: right;
+}
+
+.showcase__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.showcase__dots {
+  display: flex;
+}
+
+/* Nokta küçük görünür ama dokunma alanı geniştir. */
+.showcase__dot {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.75rem;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+
+.showcase__dot::before {
+  content: "";
+  width: 0.7rem;
+  height: 0.7rem;
+  border: 2px solid #b795c0;
+  border-radius: 1rem;
+  transition: width var(--speed), background-color var(--speed), border-color var(--speed);
+}
+
+.showcase__dot:hover::before {
+  border-color: var(--accent);
+}
+
+.showcase__dot[aria-pressed="true"]::before {
+  width: 1.7rem;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.showcase__pause {
+  min-width: 5.5rem;
+  min-height: 2.75rem;
+  background: none;
+  border: 1px solid #8d6b96;
+  border-radius: var(--radius);
+  color: var(--on-band);
+  font-weight: 600;
+}
+
+.showcase__pause:hover {
+  border-color: var(--accent);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 0 var(--space-5);
+  margin-bottom: var(--space-4);
+}
+
+.section-head p {
+  margin-bottom: var(--space-2);
+}
+
+.section-head a {
+  margin-bottom: var(--space-2);
+  font-weight: 700;
+}
+
+.handmade-grid,
 .category-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: var(--space-3);
 }
 
-.category-card {
+/* On bir kategori boşluk bırakmasın diye tatlı kartı iki sütun kaplar. */
+.category-grid__tatli {
+  grid-column: span 2;
+}
+
+.photo-card {
   position: relative;
   display: block;
+  height: 100%;
   overflow: hidden;
   border-radius: var(--radius);
   color: #ffffff;
   text-decoration: none;
 }
 
-.category-card img {
+.photo-card img {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  height: 100%;
   object-fit: cover;
   transition: transform 500ms ease;
 }
 
-.category-card:hover img,
-.category-card:focus-visible img {
+.category-grid img {
+  height: 13rem;
+}
+
+.handmade-grid img {
+  aspect-ratio: 1;
+}
+
+.photo-card:hover img,
+.photo-card:focus-visible img {
   transform: scale(1.07);
 }
 
 /* Yazının her fotoğraf üzerinde okunması için koyu geçiş */
-.category-card__text {
+.photo-card__text {
   position: absolute;
   inset: auto 0 0;
   padding: var(--space-7) var(--space-4) var(--space-3);
   background: linear-gradient(transparent, rgb(30 10 36 / 0.92) 65%);
 }
 
-.category-card:hover,
-.category-card:hover strong {
+.photo-card:hover,
+.photo-card:hover strong {
   color: #ffffff;
 }
 
-.category-card strong {
+.photo-card strong {
   display: block;
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   font-weight: 800;
   font-stretch: 88%;
   line-height: 1.15;
 }
 
-.category-card small {
+.photo-card small {
   font-size: 0.92rem;
 }
 
@@ -1014,11 +1215,8 @@ progress {
 
 .dish-card {
   position: relative;
-  display: grid;
-  grid-template-columns: 6.5rem minmax(0, 1fr);
-  gap: var(--space-4);
-  align-items: start;
-  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
   background: var(--surface);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
@@ -1030,12 +1228,56 @@ progress {
   transform: translateY(-3px);
 }
 
-.dish-card .plate {
-  transition: transform 500ms ease;
+.dish-card__media {
+  position: relative;
+}
+
+.dish-card__media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--accent-soft);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+/* Kalori tabağı fotoğrafın alt kenarına biner. */
+.dish-card__media .plate {
+  position: absolute;
+  right: var(--space-3);
+  bottom: -1.5rem;
+  width: 5.25rem;
+  border: 3px solid var(--surface);
+  border-radius: 50%;
+  background: var(--surface);
+  transition: transform var(--speed);
 }
 
 .dish-card:hover .plate {
-  transform: scale(1.06);
+  transform: scale(1.08);
+}
+
+.badge {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  padding: var(--space-1) var(--space-3);
+  background: var(--accent);
+  border-radius: 2rem;
+  color: var(--on-accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.dish-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--space-4);
+}
+
+.dish-card__body .button {
+  margin-top: auto;
 }
 
 .macros {
@@ -1096,8 +1338,8 @@ progress {
 }
 
 .dish-card h3 {
-  margin-bottom: var(--space-1);
-  padding-right: 2.5rem;
+  margin-bottom: var(--space-2);
+  padding-right: 5.25rem;
 }
 
 .dish-card p {
@@ -1112,12 +1354,12 @@ progress {
 
 .favorite {
   position: absolute;
-  top: var(--space-1);
-  right: var(--space-1);
+  top: var(--space-2);
+  right: var(--space-2);
   width: 2.75rem;
   height: 2.75rem;
   padding: 0;
-  background: none;
+  background: var(--surface);
   border: 0;
   border-radius: 50%;
   color: var(--muted);
@@ -1160,6 +1402,24 @@ progress {
   align-items: flex-start;
   justify-content: space-between;
   gap: var(--space-4);
+}
+
+.dish-photo {
+  margin: 0 0 var(--space-4);
+}
+
+.dish-photo img {
+  width: 100%;
+  max-height: 15rem;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.dish-photo figcaption {
+  margin-top: var(--space-1);
+  color: var(--muted);
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
 }
 
 .dish-detail {
@@ -1480,9 +1740,25 @@ progress {
     overflow: visible;
   }
 
-  .hero__demo {
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
+  .category-nav__button {
+    padding-inline: var(--space-3);
+  }
+
+  .showcase__label {
+    max-width: 12rem;
+  }
+
+  .handmade-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .dish-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
   }
 
   .fit-band {
@@ -1568,22 +1844,13 @@ progress {
   }
 
   .hero__inner {
-    grid-template-columns: 1fr 1.45fr;
+    grid-template-columns: 1fr 1.1fr;
     align-items: center;
     min-height: min(44rem, calc(100vh - 4rem));
   }
 
-  .hero__demo {
-    grid-template-columns: 1.35fr 1fr;
-    gap: var(--space-6);
-  }
-
-  .hero__plate {
-    max-width: none;
-  }
-
   .category-grid {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(6, 1fr);
   }
 
   .audience {
@@ -1615,7 +1882,7 @@ progress {
   }
 
   .dish-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .builder-layout {

@@ -47,24 +47,42 @@
     <section class="hero">
       <div class="container hero__inner">
         <div class="hero__text">
-          <h1>Tabağında ne var, gram gram gör.</h1>
-          <p class="lead">Menüdeki her yemeğin malzemesi, gramajı ve kalorisi açık. İstemediğini çıkar, toplam anında değişsin.</p>
+          <h1 class="hero__title"><span>Tabağında</span> <span>ne var,</span> <span>gram gram</span> <span>gör.</span></h1>
+          <p class="lead">KaloriMenü her yemeğin malzemesini, gramını ve kalorisini gösterir. İstemediğini çıkar, toplam anında değişsin.</p>
           <div class="button-row">
             <a class="button button--accent" href="menu.html">Menüye bak</a>
             <a class="button button--light" href="tabagini-tasarla.html">Tabağını tasarla</a>
           </div>
         </div>
-        <article class="hero__demo" aria-labelledby="demo-baslik">
-          <div class="hero__plate" id="demo-plate"></div>
-          <div class="hero__controls">
-            <h2 id="demo-baslik">Klasik lazanya</h2>
-            <p>Bir malzemeye dokun, tabaktan çıksın.</p>
-            <div id="demo-status" class="status" role="status"></div>
-            <div class="hero__chips" id="demo-chips"></div>
-            <p class="contains" id="demo-allergens" aria-live="polite"></p>
-          </div>
-        </article>
+        <div class="hero__demo">
+          <div id="home-status" class="status" role="status"></div>
+          <article class="showcase" id="showcase" aria-labelledby="showcase-name" hidden>
+            <div class="showcase__stage" id="showcase-stage"></div>
+            <div class="showcase__caption">
+              <p class="showcase__total"><span id="showcase-kcal">0</span> kcal</p>
+              <div>
+                <h2 id="showcase-name"></h2>
+                <p>Bir malzemeye dokun, tabaktan çıksın.</p>
+              </div>
+            </div>
+            <div class="showcase__controls">
+              <div class="showcase__dots" id="showcase-dots"></div>
+              <button class="showcase__pause" id="showcase-pause" type="button">Durdur</button>
+            </div>
+          </article>
+        </div>
       </div>
+    </section>
+
+    <section class="container section" aria-labelledby="el-yapimi-baslik">
+      <div class="section-head">
+        <div>
+          <h2 id="el-yapimi-baslik">El yapımı lezzetler</h2>
+          <p>Kendi mutfağımdan çıkan tatlılar, çikolatalar ve atıştırmalıklar. Fotoğraflar da bana ait.</p>
+        </div>
+        <a href="menu.html?elyapimi=evet">El yapımı olanların hepsini gör</a>
+      </div>
+      <ul class="handmade-grid" id="handmade-grid"></ul>
     </section>
 
     <section class="container section" aria-labelledby="kategori-baslik">
@@ -102,7 +120,7 @@
       <img src="img/yemek/fit.webp" alt="Kinoa, taze fasulye, domates ve somonlu kâse" width="1000" height="800" loading="lazy">
       <div class="fit-band__text">
         <h2 id="fit-baslik">Fit Tabak</h2>
-        <p>150 kalorilik atıştırmalıktan 600 kalorilik antrenman öğününe 25 diyet yemeği. Keto, vegan, protein veya karbonhidrat ağırlıklı.</p>
+        <p>140 kalorilik atıştırmalıktan 600 kalorilik antrenman öğününe 30 diyet yemeği. Keto, vegan, protein veya karbonhidrat ağırlıklı.</p>
         <a class="button button--light" href="fit-tabak.html">Fit yemekleri gör</a>
       </div>
     </section>
