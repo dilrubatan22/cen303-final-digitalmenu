@@ -14,13 +14,14 @@
     "ana": [
       {"id": "makarna", "name": "Makarna", "image": "img/yemek/makarna.webp", "alt": "Domates soslu ve köfteli spagetti tabağı"},
       {"id": "et", "name": "Et", "image": "img/yemek/et.webp", "alt": "Taş tabakta ızgara biftek"},
-      {"id": "tavuk", "name": "Tavuk", "image": "img/yemek/tavuk.webp", "alt": "Brokoli ve renkli biberle tavuk göğsü"},
+      {"id": "tavuk", "name": "Tavuk", "image": "img/yemek/tavuk.webp", "alt": "Dilimlenmiş ızgara tavuk göğsü"},
       {"id": "deniz", "name": "Deniz ürünleri", "image": "img/yemek/deniz.webp", "alt": "Mantar ve brokoliyle ızgara somon"},
       {"id": "sebze", "name": "Sebze ve vegan", "image": "img/yemek/sebze.webp", "alt": "Humus ve yeşillikle falafel tabağı"},
       {"id": "salata", "name": "Salata", "image": "img/yemek/salata.webp", "alt": "Mor lahanalı renkli sebze salatası"},
-      {"id": "corba", "name": "Çorba", "image": "img/yemek/corba.webp", "alt": "Yoğurtlu kırmızı mercimek çorbası"},
+      {"id": "corba", "name": "Çorba", "image": "img/yemek/corba.webp", "alt": "Tavuk parçalı ve erişteli çorba"},
       {"id": "kahvalti", "name": "Kahvaltı", "image": "img/yemek/kahvalti.webp", "alt": "Tavada domatesli yumurta"},
-      {"id": "tatli", "name": "Tatlı", "image": "img/yemek/tatli.webp", "alt": "Çilek ve naneyle çikolatalı kek"},
+      {"id": "tatli", "name": "Tatlı", "image": "img/yemek/tatli.webp", "alt": "Krema, çilek ve ahududulu tartoletler"},
+      {"id": "atistirmalik", "name": "Atıştırmalık", "image": "img/yemek/atistirmalik.webp", "alt": "Üst üste dizilmiş çikolatalı cookie'ler"},
       {"id": "icecek", "name": "İçecek", "image": "img/yemek/icecek.webp", "alt": "Bir bardak portakal suyu"}
     ],
     "fit": [
@@ -35,49 +36,183 @@
   "builder": {
     "defaultLimit": 750,
     "main": [
-      { "name": "Et", "options": [
-        {"ingredient": "bonfile", "grams": 150, "step": 10},
-        {"ingredient": "kofte", "grams": 150, "step": 10},
-        {"ingredient": "kuzu-pirzola", "grams": 150, "step": 10}
-      ] },
-      { "name": "Tavuk", "options": [
-        {"ingredient": "tavuk-gogsu", "grams": 150, "step": 10},
-        {"ingredient": "tavuk-but", "grams": 150, "step": 10},
-        {"ingredient": "yogurtlu-tavuk-sis", "grams": 150, "step": 10}
-      ] },
-      { "name": "Sebze", "options": [
-        {"ingredient": "tofu", "grams": 150, "step": 10},
-        {"ingredient": "falafel", "grams": 120, "step": 10},
-        {"ingredient": "baharatli-nohut", "grams": 150, "step": 10}
-      ] }
+      {
+        "name": "Et",
+        "options": [
+          {
+            "ingredient": "bonfile",
+            "grams": 150,
+            "step": 10
+          },
+          {
+            "ingredient": "kofte",
+            "grams": 150,
+            "step": 10
+          },
+          {
+            "ingredient": "kuzu-pirzola",
+            "grams": 150,
+            "step": 10
+          }
+        ]
+      },
+      {
+        "name": "Tavuk",
+        "options": [
+          {
+            "ingredient": "tavuk-gogsu",
+            "grams": 150,
+            "step": 10
+          },
+          {
+            "ingredient": "tavuk-but",
+            "grams": 150,
+            "step": 10
+          },
+          {
+            "ingredient": "yogurtlu-tavuk-sis",
+            "grams": 150,
+            "step": 10
+          }
+        ]
+      },
+      {
+        "name": "Sebze",
+        "options": [
+          {
+            "ingredient": "tofu",
+            "grams": 150,
+            "step": 10
+          },
+          {
+            "ingredient": "falafel",
+            "grams": 120,
+            "step": 10
+          },
+          {
+            "ingredient": "baharatli-nohut",
+            "grams": 150,
+            "step": 10
+          }
+        ]
+      }
     ],
     "extras": [
-      { "name": "Karbonhidrat", "options": [
-        {"ingredient": "bulgur", "grams": 100, "step": 10},
-        {"ingredient": "pirinc-pilavi", "grams": 100, "step": 10},
-        {"ingredient": "kinoa", "grams": 100, "step": 10},
-        {"ingredient": "tam-bugday-makarna", "grams": 100, "step": 10},
-        {"ingredient": "firin-patates", "grams": 120, "step": 10},
-        {"ingredient": "lavas", "grams": 50, "step": 10}
-      ] },
-      { "name": "Sebze", "options": [
-        {"ingredient": "brokoli", "grams": 80, "step": 10},
-        {"ingredient": "yesillik", "grams": 40, "step": 10},
-        {"ingredient": "izgara-sebze", "grams": 100, "step": 10},
-        {"ingredient": "ceri-domates", "grams": 60, "step": 10},
-        {"ingredient": "avokado", "grams": 50, "step": 10},
-        {"ingredient": "misir", "grams": 40, "step": 10}
-      ] },
-      { "name": "Sos ve ekstra", "options": [
-        {"ingredient": "yogurt", "grams": 60, "step": 10},
-        {"ingredient": "humus", "grams": 40, "step": 10},
-        {"ingredient": "zeytinyagi", "grams": 10, "step": 5},
-        {"ingredient": "tahin", "grams": 15, "step": 5},
-        {"ingredient": "beyaz-peynir", "grams": 30, "step": 10},
-        {"ingredient": "ceviz", "grams": 15, "step": 5},
-        {"ingredient": "balli-hardal", "grams": 20, "step": 5},
-        {"ingredient": "soya-sosu", "grams": 15, "step": 5}
-      ] }
+      {
+        "name": "Karbonhidrat",
+        "options": [
+          {
+            "ingredient": "bulgur",
+            "grams": 100,
+            "step": 10
+          },
+          {
+            "ingredient": "pirinc-pilavi",
+            "grams": 100,
+            "step": 10
+          },
+          {
+            "ingredient": "kinoa",
+            "grams": 100,
+            "step": 10
+          },
+          {
+            "ingredient": "tam-bugday-makarna",
+            "grams": 100,
+            "step": 10
+          },
+          {
+            "ingredient": "firin-patates",
+            "grams": 120,
+            "step": 10
+          },
+          {
+            "ingredient": "lavas",
+            "grams": 50,
+            "step": 10
+          }
+        ]
+      },
+      {
+        "name": "Sebze",
+        "options": [
+          {
+            "ingredient": "brokoli",
+            "grams": 80,
+            "step": 10
+          },
+          {
+            "ingredient": "yesillik",
+            "grams": 40,
+            "step": 10
+          },
+          {
+            "ingredient": "izgara-sebze",
+            "grams": 100,
+            "step": 10
+          },
+          {
+            "ingredient": "ceri-domates",
+            "grams": 60,
+            "step": 10
+          },
+          {
+            "ingredient": "avokado",
+            "grams": 50,
+            "step": 10
+          },
+          {
+            "ingredient": "misir",
+            "grams": 40,
+            "step": 10
+          }
+        ]
+      },
+      {
+        "name": "Sos ve ekstra",
+        "options": [
+          {
+            "ingredient": "yogurt",
+            "grams": 60,
+            "step": 10
+          },
+          {
+            "ingredient": "humus",
+            "grams": 40,
+            "step": 10
+          },
+          {
+            "ingredient": "zeytinyagi",
+            "grams": 10,
+            "step": 5
+          },
+          {
+            "ingredient": "tahin",
+            "grams": 15,
+            "step": 5
+          },
+          {
+            "ingredient": "beyaz-peynir",
+            "grams": 30,
+            "step": 10
+          },
+          {
+            "ingredient": "ceviz",
+            "grams": 15,
+            "step": 5
+          },
+          {
+            "ingredient": "balli-hardal",
+            "grams": 20,
+            "step": 5
+          },
+          {
+            "ingredient": "soya-sosu",
+            "grams": 15,
+            "step": 5
+          }
+        ]
+      }
     ]
   },
   "ingredients": {
@@ -215,540 +350,1212 @@
     "baharatli-nohut": {"name": "Baharatlı nohut", "kcal": 180, "protein": 8.5, "carb": 26, "fat": 4.5, "allergens": [], "diet": "vegan", "color": "#d99a3d"},
     "izgara-sebze": {"name": "Izgara sebze", "kcal": 55, "protein": 1.6, "carb": 7, "fat": 2.5, "allergens": [], "diet": "vegan", "color": "#c9752e"},
     "ceri-domates": {"name": "Çeri domates", "kcal": 18, "protein": 0.9, "carb": 3.9, "fat": 0.2, "allergens": [], "diet": "vegan", "color": "#ea4f3d"},
-    "balli-hardal": {"name": "Ballı hardal", "kcal": 290, "protein": 2, "carb": 35, "fat": 16, "allergens": ["hardal", "yumurta"], "diet": "vejetaryen", "color": "#e8b42c"}
+    "balli-hardal": {"name": "Ballı hardal", "kcal": 290, "protein": 2, "carb": 35, "fat": 16, "allergens": ["hardal", "yumurta"], "diet": "vejetaryen", "color": "#e8b42c"},
+    "bitter-cikolata": {"name": "Bitter çikolata", "kcal": 550, "protein": 6, "carb": 52, "fat": 35, "allergens": ["sut", "soya"], "diet": "vejetaryen", "color": "#4a2a1e"},
+    "sutlu-cikolata": {"name": "Sütlü çikolata", "kcal": 535, "protein": 7.7, "carb": 59, "fat": 30, "allergens": ["sut", "soya"], "diet": "vejetaryen", "color": "#8a5232"},
+    "beyaz-cikolata": {"name": "Beyaz çikolata", "kcal": 545, "protein": 6, "carb": 59, "fat": 32, "allergens": ["sut", "soya"], "diet": "vejetaryen", "color": "#f3e6c4"},
+    "ruby-cikolata": {"name": "Ruby çikolata", "kcal": 560, "protein": 6.5, "carb": 53, "fat": 36, "allergens": ["sut", "soya"], "diet": "vejetaryen", "color": "#d9668a"},
+    "belcika-cikolatasi": {"name": "Belçika çikolatası", "kcal": 540, "protein": 7, "carb": 56, "fat": 32, "allergens": ["sut", "soya"], "diet": "vejetaryen", "color": "#6b3a22"},
+    "sekersiz-bitter-cikolata": {"name": "Şekersiz bitter çikolata", "kcal": 500, "protein": 8, "carb": 27, "fat": 40, "allergens": ["sut", "soya"], "diet": "vejetaryen", "color": "#573326"},
+    "sekersiz-sutlu-cikolata": {"name": "Şekersiz sütlü çikolata", "kcal": 500, "protein": 8, "carb": 31.5, "fat": 38, "allergens": ["sut", "soya"], "diet": "vejetaryen", "color": "#946043"},
+    "visne": {"name": "Vişne", "kcal": 50, "protein": 1, "carb": 12, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#a3142f"},
+    "orman-meyvesi": {"name": "Orman meyveleri", "kcal": 50, "protein": 1.1, "carb": 11, "fat": 0.5, "allergens": [], "diet": "vegan", "color": "#6d3b86"},
+    "ahududu": {"name": "Ahududu", "kcal": 52, "protein": 1.2, "carb": 11.9, "fat": 0.7, "allergens": [], "diet": "vegan", "color": "#e0476a"},
+    "kirmizi-meyve-sosu": {"name": "Kırmızı meyve sosu", "kcal": 135, "protein": 0.7, "carb": 32, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#d3202f"},
+    "orman-meyvesi-sosu": {"name": "Akışkan orman meyvesi sosu", "kcal": 140, "protein": 0.8, "carb": 33, "fat": 0.4, "allergens": [], "diet": "vegan", "color": "#7d2a5c"},
+    "portakal-sosu": {"name": "Portakal sosu", "kcal": 230, "protein": 0.5, "carb": 38, "fat": 8.5, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f0902a"},
+    "limon-kremasi": {"name": "Limon kreması", "kcal": 290, "protein": 3, "carb": 45, "fat": 11, "allergens": ["sut", "yumurta"], "diet": "vejetaryen", "color": "#f7dc4e"},
+    "karamel-sos": {"name": "Karamel sos", "kcal": 320, "protein": 2, "carb": 60, "fat": 8, "allergens": ["sut"], "diet": "vejetaryen", "color": "#c97a24"},
+    "vanilya-sosu": {"name": "Vanilyalı süt sosu", "kcal": 200, "protein": 4, "carb": 32, "fat": 6, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f6ecd0"},
+    "aycicek-yagi": {"name": "Ayçiçek yağı", "kcal": 884, "protein": 0, "carb": 0, "fat": 100, "allergens": [], "diet": "vegan", "color": "#f2cf5b"},
+    "krep": {"name": "Krep", "kcal": 200, "protein": 6.5, "carb": 27, "fat": 7.5, "allergens": ["gluten", "sut", "yumurta"], "diet": "vejetaryen", "color": "#e3b15c"},
+    "mascarpone-kremasi": {"name": "Mascarpone kreması", "kcal": 380, "protein": 4, "carb": 8, "fat": 37, "allergens": ["sut"], "diet": "vejetaryen", "color": "#fff6e2"},
+    "krem-peynir": {"name": "Krem peynir", "kcal": 255, "protein": 6, "carb": 4, "fat": 24, "allergens": ["sut"], "diet": "vejetaryen", "color": "#f5eedb"},
+    "badem": {"name": "Badem", "kcal": 605, "protein": 21, "carb": 19, "fat": 49.5, "allergens": ["kuruyemis"], "diet": "vegan", "color": "#d9a066"},
+    "antep-fistigi": {"name": "Antep fıstığı", "kcal": 570, "protein": 21, "carb": 28, "fat": 45, "allergens": ["kuruyemis"], "diet": "vegan", "color": "#8fb63d"},
+    "antep-fistigi-ezmesi": {"name": "Antep fıstığı ezmesi", "kcal": 600, "protein": 18, "carb": 25, "fat": 48, "allergens": ["kuruyemis"], "diet": "vegan", "color": "#7fa832"},
+    "lotus-biskuvi": {"name": "Lotus bisküvi", "kcal": 480, "protein": 4.9, "carb": 72, "fat": 19, "allergens": ["gluten", "soya"], "diet": "vegan", "color": "#b8692b"},
+    "biskuvi": {"name": "Bisküvi tabanı", "kcal": 470, "protein": 7, "carb": 70, "fat": 18, "allergens": ["gluten", "sut"], "diet": "vejetaryen", "color": "#c99355"},
+    "berliner-hamuru": {"name": "Berliner hamuru (kızarmış)", "kcal": 345, "protein": 7.5, "carb": 46, "fat": 14.5, "allergens": ["gluten", "sut", "yumurta"], "diet": "vejetaryen", "color": "#d08a3e"},
+    "donut-hamuru": {"name": "Donut hamuru (kızarmış)", "kcal": 377, "protein": 6.5, "carb": 45, "fat": 19, "allergens": ["gluten", "sut", "yumurta"], "diet": "vejetaryen", "color": "#dba056"},
+    "pastaci-kremasi": {"name": "Pastacı kreması", "kcal": 155, "protein": 4, "carb": 22, "fat": 5.5, "allergens": ["gluten", "sut", "yumurta"], "diet": "vejetaryen", "color": "#f8e3a0"},
+    "kakaolu-kek": {"name": "Kakaolu kek", "kcal": 370, "protein": 6, "carb": 50, "fat": 16, "allergens": ["gluten", "sut", "yumurta"], "diet": "vejetaryen", "color": "#5d3524"},
+    "muhallebi-kremasi": {"name": "Sütlü muhallebi kreması", "kcal": 165, "protein": 3.5, "carb": 20, "fat": 8, "allergens": ["gluten", "sut"], "diet": "vejetaryen", "color": "#fbf1dc"},
+    "granul-kahve": {"name": "Granül kahve", "kcal": 350, "protein": 12, "carb": 75, "fat": 0.5, "allergens": [], "diet": "vegan", "color": "#6f4426"},
+    "stevia": {"name": "Stevia", "kcal": 0, "protein": 0, "carb": 0, "fat": 0, "allergens": [], "diet": "vegan", "color": "#e8f0dc"},
+    "susam": {"name": "Susam", "kcal": 573, "protein": 17.7, "carb": 23, "fat": 50, "allergens": ["susam"], "diet": "vegan", "color": "#ead9a8"},
+    "hashas": {"name": "Haşhaş tohumu", "kcal": 525, "protein": 18, "carb": 28, "fat": 42, "allergens": [], "diet": "vegan", "color": "#59618f"},
+    "yenilebilir-cicek": {"name": "Yenilebilir çiçek", "kcal": 25, "protein": 1.5, "carb": 4, "fat": 0.3, "allergens": [], "diet": "vegan", "color": "#f1b8d8"},
+    "tart-hamuru": {"name": "Tart hamuru", "kcal": 490, "protein": 6.5, "carb": 55, "fat": 27, "allergens": ["gluten", "sut", "yumurta"], "diet": "vejetaryen", "color": "#d7a45b"},
+    "keciboynuzu-unu": {"name": "Keçiboynuzu unu", "kcal": 222, "protein": 4.6, "carb": 49, "fat": 0.7, "allergens": [], "diet": "vegan", "color": "#8b5a36"},
+    "pandispanya": {"name": "Pandispanya", "kcal": 286, "protein": 8, "carb": 50, "fat": 6, "allergens": ["gluten", "yumurta"], "diet": "vejetaryen", "color": "#f0c97a"},
+    "uc-sut-karisimi": {"name": "Üç süt karışımı", "kcal": 175, "protein": 5.5, "carb": 17, "fat": 9.5, "allergens": ["sut"], "diet": "vejetaryen", "color": "#fdf6e8"},
+    "esmer-seker": {"name": "Esmer şeker", "kcal": 380, "protein": 0, "carb": 95, "fat": 0, "allergens": [], "diet": "vegan", "color": "#a9713b"},
+    "kadayif": {"name": "Tereyağlı kavrulmuş kadayıf", "kcal": 432, "protein": 8, "carb": 55, "fat": 20, "allergens": ["gluten", "sut"], "diet": "vejetaryen", "color": "#e2a63f"}
   },
   "dishes": [
-    { "id": "klasik-lazanya", "menu": "ana", "category": "makarna", "name": "Klasik lazanya", "items": [
-      {"ingredient": "lazanya-yapragi", "grams": 90, "removable": false},
-      {"ingredient": "dana-kiyma", "grams": 100, "removable": false},
-      {"ingredient": "domates-sosu", "grams": 80, "removable": false},
-      {"ingredient": "besamel", "grams": 70, "removable": true},
-      {"ingredient": "mozzarella", "grams": 40, "removable": true},
-      {"ingredient": "parmesan", "grams": 15, "removable": true},
-      {"ingredient": "sogan-sarimsak", "grams": 30, "removable": true},
-      {"ingredient": "kereviz", "grams": 15, "removable": true},
-      {"ingredient": "feslegen", "grams": 3, "removable": true}
-    ] },
-    { "id": "spagetti-bolonez", "menu": "ana", "category": "makarna", "name": "Spagetti bolonez", "items": [
-      {"ingredient": "spagetti", "grams": 220, "removable": false},
-      {"ingredient": "bolonez-sos", "grams": 160, "removable": false},
-      {"ingredient": "parmesan", "grams": 15, "removable": true},
-      {"ingredient": "feslegen", "grams": 3, "removable": true}
-    ] },
-    { "id": "fettuccine-alfredo", "menu": "ana", "category": "makarna", "name": "Tavuklu fettuccine Alfredo", "items": [
-      {"ingredient": "fettuccine", "grams": 200, "removable": false},
-      {"ingredient": "alfredo-sos", "grams": 100, "removable": false},
-      {"ingredient": "tavuk-gogsu", "grams": 100, "removable": true},
-      {"ingredient": "mantar", "grams": 50, "removable": true}
-    ] },
-    { "id": "sebzeli-penne", "menu": "ana", "category": "makarna", "name": "Sebzeli penne", "items": [
-      {"ingredient": "penne", "grams": 220, "removable": false},
-      {"ingredient": "domates-sosu", "grams": 80, "removable": true},
-      {"ingredient": "kabak", "grams": 60, "removable": true},
-      {"ingredient": "biber", "grams": 50, "removable": true},
-      {"ingredient": "mantar", "grams": 50, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
-    ] },
-    { "id": "kayseri-mantisi", "menu": "ana", "category": "makarna", "name": "Kayseri mantısı", "items": [
-      {"ingredient": "manti", "grams": 220, "removable": false},
-      {"ingredient": "sarimsakli-yogurt", "grams": 120, "removable": true},
-      {"ingredient": "pul-biberli-tereyagi", "grams": 12, "removable": true},
-      {"ingredient": "nane", "grams": 1, "removable": true}
-    ] },
-    { "id": "izgara-kofte", "menu": "ana", "category": "et", "name": "Izgara köfte tabağı", "items": [
-      {"ingredient": "kofte", "grams": 160, "removable": false},
-      {"ingredient": "bulgur", "grams": 120, "removable": true},
-      {"ingredient": "kozlenmis-sebze", "grams": 80, "removable": true},
-      {"ingredient": "piyaz", "grams": 80, "removable": true},
-      {"ingredient": "yogurt", "grams": 60, "removable": true}
-    ] },
-    { "id": "bonfile", "menu": "ana", "category": "et", "name": "Bonfile", "items": [
-      {"ingredient": "bonfile", "grams": 180, "removable": false},
-      {"ingredient": "firin-patates", "grams": 150, "removable": true},
-      {"ingredient": "brokoli", "grams": 80, "removable": true},
-      {"ingredient": "tereyagi", "grams": 10, "removable": true}
-    ] },
-    { "id": "kuzu-pirzola", "menu": "ana", "category": "et", "name": "Kuzu pirzola", "items": [
-      {"ingredient": "kuzu-pirzola", "grams": 180, "removable": false},
-      {"ingredient": "firin-patates", "grams": 120, "removable": true},
-      {"ingredient": "kozlenmis-sebze", "grams": 80, "removable": true},
-      {"ingredient": "yesillik", "grams": 30, "removable": true}
-    ] },
-    { "id": "adana-kebap", "menu": "ana", "category": "et", "name": "Adana kebap", "items": [
-      {"ingredient": "adana", "grams": 160, "removable": false},
-      {"ingredient": "lavas", "grams": 60, "removable": true},
-      {"ingredient": "pirinc-pilavi", "grams": 120, "removable": true},
-      {"ingredient": "kozlenmis-sebze", "grams": 100, "removable": true}
-    ] },
-    { "id": "etli-kuru-fasulye", "menu": "ana", "category": "et", "name": "Etli kuru fasulye", "items": [
-      {"ingredient": "kuru-fasulye", "grams": 220, "removable": false},
-      {"ingredient": "kusbasi", "grams": 70, "removable": false},
-      {"ingredient": "salca", "grams": 50, "removable": true},
-      {"ingredient": "pirinc-pilavi", "grams": 130, "removable": true}
-    ] },
-    { "id": "hunkar-begendi", "menu": "ana", "category": "et", "name": "Hünkâr beğendi", "items": [
-      {"ingredient": "hunkar", "grams": 200, "removable": false},
-      {"ingredient": "kusbasi", "grams": 130, "removable": false},
-      {"ingredient": "salca", "grams": 50, "removable": true},
-      {"ingredient": "maydanoz", "grams": 3, "removable": true}
-    ] },
-    { "id": "cheeseburger", "menu": "ana", "category": "et", "name": "Cheeseburger", "items": [
-      {"ingredient": "hamburger-ekmegi", "grams": 75, "removable": false},
-      {"ingredient": "burger-kofte", "grams": 130, "removable": false},
-      {"ingredient": "cheddar", "grams": 25, "removable": true},
-      {"ingredient": "karamelize-sogan", "grams": 30, "removable": true},
-      {"ingredient": "marul", "grams": 15, "removable": true},
-      {"ingredient": "domates", "grams": 25, "removable": true},
-      {"ingredient": "patates-kizartmasi", "grams": 100, "removable": true}
-    ] },
-    { "id": "izgara-tavuk-gogsu", "menu": "ana", "category": "tavuk", "name": "Izgara tavuk göğsü", "items": [
-      {"ingredient": "tavuk-gogsu", "grams": 170, "removable": false},
-      {"ingredient": "brokoli", "grams": 100, "removable": true},
-      {"ingredient": "kinoa", "grams": 120, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
-    ] },
-    { "id": "tavuk-sis", "menu": "ana", "category": "tavuk", "name": "Tavuk şiş", "items": [
-      {"ingredient": "tavuk-sis", "grams": 170, "removable": false},
-      {"ingredient": "pirinc-pilavi", "grams": 120, "removable": true},
-      {"ingredient": "kozlenmis-sebze", "grams": 80, "removable": true},
-      {"ingredient": "lavas", "grams": 40, "removable": true}
-    ] },
-    { "id": "tavuk-sote", "menu": "ana", "category": "tavuk", "name": "Tavuk sote", "items": [
-      {"ingredient": "tavuk-gogsu", "grams": 160, "removable": false},
-      {"ingredient": "biber", "grams": 70, "removable": true},
-      {"ingredient": "domates", "grams": 80, "removable": true},
-      {"ingredient": "sogan", "grams": 40, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 10, "removable": true},
-      {"ingredient": "pirinc-pilavi", "grams": 100, "removable": true}
-    ] },
-    { "id": "kori-soslu-tavuk", "menu": "ana", "category": "tavuk", "name": "Köri soslu tavuk", "items": [
-      {"ingredient": "tavuk-gogsu", "grams": 150, "removable": false},
-      {"ingredient": "kori-sos", "grams": 100, "removable": false},
-      {"ingredient": "pirinc-pilavi", "grams": 130, "removable": true},
-      {"ingredient": "maydanoz", "grams": 3, "removable": true}
-    ] },
-    { "id": "tavuklu-fajita", "menu": "ana", "category": "tavuk", "name": "Tavuklu fajita", "items": [
-      {"ingredient": "tavuk-gogsu", "grams": 140, "removable": false},
-      {"ingredient": "tortilla", "grams": 80, "removable": true},
-      {"ingredient": "biber", "grams": 70, "removable": true},
-      {"ingredient": "sogan", "grams": 40, "removable": true},
-      {"ingredient": "cheddar", "grams": 25, "removable": true},
-      {"ingredient": "avokado", "grams": 50, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
-    ] },
-    { "id": "tam-bugday-wrap", "menu": "ana", "category": "tavuk", "name": "Tam buğday wrap", "items": [
-      {"ingredient": "tam-bugday-lavas", "grams": 70, "removable": false},
-      {"ingredient": "tavuk-gogsu", "grams": 110, "removable": false},
-      {"ingredient": "marul", "grams": 30, "removable": true},
-      {"ingredient": "domates", "grams": 40, "removable": true},
-      {"ingredient": "avokado", "grams": 40, "removable": true},
-      {"ingredient": "yogurt", "grams": 30, "removable": true}
-    ] },
-    { "id": "izgara-somon", "menu": "ana", "category": "deniz", "name": "Izgara somon", "items": [
-      {"ingredient": "somon", "grams": 170, "removable": false},
-      {"ingredient": "brokoli", "grams": 100, "removable": true},
-      {"ingredient": "firin-patates", "grams": 130, "removable": true},
-      {"ingredient": "limonlu-tereyagi", "grams": 10, "removable": true}
-    ] },
-    { "id": "levrek-bugulama", "menu": "ana", "category": "deniz", "name": "Levrek buğulama", "items": [
-      {"ingredient": "levrek", "grams": 200, "removable": false},
-      {"ingredient": "firin-patates", "grams": 100, "removable": true},
-      {"ingredient": "domates", "grams": 80, "removable": true},
-      {"ingredient": "sogan", "grams": 40, "removable": true},
-      {"ingredient": "limon", "grams": 20, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 8, "removable": true},
-      {"ingredient": "maydanoz", "grams": 3, "removable": true}
-    ] },
-    { "id": "karides-guvec", "menu": "ana", "category": "deniz", "name": "Karides güveç", "items": [
-      {"ingredient": "karides", "grams": 150, "removable": false},
-      {"ingredient": "domates-sosu", "grams": 100, "removable": true},
-      {"ingredient": "mantar", "grams": 60, "removable": true},
-      {"ingredient": "biber", "grams": 50, "removable": true},
-      {"ingredient": "kasar", "grams": 30, "removable": true},
-      {"ingredient": "tereyagi", "grams": 8, "removable": true}
-    ] },
-    { "id": "falafel-bowl", "menu": "ana", "category": "sebze", "name": "Falafel bowl", "items": [
-      {"ingredient": "falafel", "grams": 120, "removable": false},
-      {"ingredient": "humus", "grams": 60, "removable": true},
-      {"ingredient": "bulgur", "grams": 100, "removable": true},
-      {"ingredient": "tahin", "grams": 12, "removable": true},
-      {"ingredient": "yesillik", "grams": 40, "removable": true},
-      {"ingredient": "domates", "grams": 50, "removable": true}
-    ] },
-    { "id": "tofu-wok", "menu": "ana", "category": "sebze", "name": "Tofu wok", "items": [
-      {"ingredient": "tofu", "grams": 150, "removable": false},
-      {"ingredient": "pirinc-eristesi", "grams": 150, "removable": true},
-      {"ingredient": "soya-sosu", "grams": 20, "removable": true},
-      {"ingredient": "biber", "grams": 60, "removable": true},
-      {"ingredient": "havuc", "grams": 40, "removable": true},
-      {"ingredient": "yer-fistigi", "grams": 15, "removable": true}
-    ] },
-    { "id": "mercimek-koftesi", "menu": "ana", "category": "sebze", "name": "Mercimek köftesi", "items": [
-      {"ingredient": "mercimek-koftesi", "grams": 200, "removable": false},
-      {"ingredient": "marul", "grams": 40, "removable": true},
-      {"ingredient": "limon", "grams": 20, "removable": true},
-      {"ingredient": "maydanoz", "grams": 5, "removable": true}
-    ] },
-    { "id": "zeytinyagli-taze-fasulye", "menu": "ana", "category": "sebze", "name": "Zeytinyağlı taze fasulye", "items": [
-      {"ingredient": "taze-fasulye", "grams": 220, "removable": false},
-      {"ingredient": "domates", "grams": 60, "removable": true},
-      {"ingredient": "sogan", "grams": 30, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 14, "removable": true}
-    ] },
-    { "id": "sebze-graten", "menu": "ana", "category": "sebze", "name": "Sebze graten", "items": [
-      {"ingredient": "brokoli", "grams": 120, "removable": false},
-      {"ingredient": "karnabahar", "grams": 120, "removable": false},
-      {"ingredient": "krema", "grams": 60, "removable": true},
-      {"ingredient": "kasar", "grams": 40, "removable": true},
-      {"ingredient": "besamel", "grams": 50, "removable": true}
-    ] },
-    { "id": "buddha-bowl", "menu": "ana", "category": "sebze", "name": "Nohutlu Buddha bowl", "items": [
-      {"ingredient": "nohut", "grams": 110, "removable": false},
-      {"ingredient": "tatli-patates", "grams": 120, "removable": true},
-      {"ingredient": "kinoa", "grams": 100, "removable": true},
-      {"ingredient": "avokado", "grams": 60, "removable": true},
-      {"ingredient": "yesillik", "grams": 40, "removable": true},
-      {"ingredient": "tahin", "grams": 10, "removable": true}
-    ] },
-    { "id": "izgara-tavuk-salatasi", "menu": "ana", "category": "salata", "name": "Izgara tavuk salatası", "items": [
-      {"ingredient": "tavuk-gogsu", "grams": 130, "removable": false},
-      {"ingredient": "yesillik", "grams": 100, "removable": false},
-      {"ingredient": "domates", "grams": 60, "removable": true},
-      {"ingredient": "salatalik", "grams": 60, "removable": true},
-      {"ingredient": "misir", "grams": 30, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 10, "removable": true}
-    ] },
-    { "id": "tavuklu-sezar", "menu": "ana", "category": "salata", "name": "Tavuklu Sezar salata", "items": [
-      {"ingredient": "marul", "grams": 120, "removable": false},
-      {"ingredient": "tavuk-gogsu", "grams": 120, "removable": true},
-      {"ingredient": "sezar-sos", "grams": 35, "removable": true},
-      {"ingredient": "kitir-ekmek", "grams": 20, "removable": true},
-      {"ingredient": "parmesan", "grams": 15, "removable": true}
-    ] },
-    { "id": "coban-salata", "menu": "ana", "category": "salata", "name": "Çoban salata", "items": [
-      {"ingredient": "domates", "grams": 120, "removable": false},
-      {"ingredient": "salatalik", "grams": 100, "removable": false},
-      {"ingredient": "biber", "grams": 30, "removable": true},
-      {"ingredient": "sogan", "grams": 30, "removable": true},
-      {"ingredient": "maydanoz", "grams": 5, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 10, "removable": true}
-    ] },
-    { "id": "kinoali-salata", "menu": "ana", "category": "salata", "name": "Kinoalı salata", "items": [
-      {"ingredient": "kinoa", "grams": 130, "removable": false},
-      {"ingredient": "yesillik", "grams": 60, "removable": true},
-      {"ingredient": "domates", "grams": 50, "removable": true},
-      {"ingredient": "salatalik", "grams": 50, "removable": true},
-      {"ingredient": "avokado", "grams": 40, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
-    ] },
-    { "id": "akdeniz-salata", "menu": "ana", "category": "salata", "name": "Akdeniz salata", "items": [
-      {"ingredient": "yesillik", "grams": 100, "removable": false},
-      {"ingredient": "beyaz-peynir", "grams": 50, "removable": true},
-      {"ingredient": "zeytin", "grams": 30, "removable": true},
-      {"ingredient": "domates", "grams": 70, "removable": true},
-      {"ingredient": "salatalik", "grams": 60, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
-    ] },
-    { "id": "ton-balikli-salata", "menu": "ana", "category": "salata", "name": "Ton balıklı salata", "items": [
-      {"ingredient": "ton-baligi", "grams": 100, "removable": false},
-      {"ingredient": "yesillik", "grams": 100, "removable": false},
-      {"ingredient": "misir", "grams": 40, "removable": true},
-      {"ingredient": "domates", "grams": 60, "removable": true},
-      {"ingredient": "sogan", "grams": 20, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
-    ] },
-    { "id": "mercimek-corbasi", "menu": "ana", "category": "corba", "name": "Mercimek çorbası", "items": [
-      {"ingredient": "kirmizi-mercimek", "grams": 120, "removable": false},
-      {"ingredient": "sebze-suyu", "grams": 180, "removable": false},
-      {"ingredient": "sogan", "grams": 20, "removable": true},
-      {"ingredient": "havuc", "grams": 20, "removable": true},
-      {"ingredient": "tereyagi", "grams": 5, "removable": true},
-      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
-      {"ingredient": "limon", "grams": 15, "removable": true}
-    ] },
-    { "id": "ezogelin-corbasi", "menu": "ana", "category": "corba", "name": "Ezogelin çorbası", "items": [
-      {"ingredient": "kirmizi-mercimek", "grams": 90, "removable": false},
-      {"ingredient": "bulgur", "grams": 30, "removable": false},
-      {"ingredient": "sebze-suyu", "grams": 180, "removable": false},
-      {"ingredient": "salca", "grams": 25, "removable": true},
-      {"ingredient": "tereyagi", "grams": 5, "removable": true},
-      {"ingredient": "nane", "grams": 1, "removable": true},
-      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
-      {"ingredient": "limon", "grams": 15, "removable": true}
-    ] },
-    { "id": "domates-corbasi", "menu": "ana", "category": "corba", "name": "Domates çorbası", "items": [
-      {"ingredient": "domates-sosu", "grams": 180, "removable": false},
-      {"ingredient": "sebze-suyu", "grams": 100, "removable": false},
-      {"ingredient": "un", "grams": 8, "removable": true},
-      {"ingredient": "krema", "grams": 20, "removable": true},
-      {"ingredient": "kasar", "grams": 10, "removable": true},
-      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
-      {"ingredient": "limon", "grams": 15, "removable": true}
-    ] },
-    { "id": "tavuk-suyu-corbasi", "menu": "ana", "category": "corba", "name": "Tavuk suyu çorbası", "items": [
-      {"ingredient": "tavuk-suyu", "grams": 220, "removable": false},
-      {"ingredient": "tavuk-gogsu", "grams": 50, "removable": true},
-      {"ingredient": "tel-sehriye", "grams": 50, "removable": true},
-      {"ingredient": "havuc", "grams": 20, "removable": true},
-      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
-      {"ingredient": "limon", "grams": 15, "removable": true}
-    ] },
-    { "id": "mantar-corbasi", "menu": "ana", "category": "corba", "name": "Mantar çorbası", "items": [
-      {"ingredient": "mantar", "grams": 120, "removable": false},
-      {"ingredient": "sebze-suyu", "grams": 140, "removable": false},
-      {"ingredient": "krema", "grams": 40, "removable": true},
-      {"ingredient": "un", "grams": 8, "removable": true},
-      {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
-      {"ingredient": "limon", "grams": 15, "removable": true}
-    ] },
-    { "id": "menemen", "menu": "ana", "category": "kahvalti", "name": "Menemen", "items": [
-      {"ingredient": "yumurta", "grams": 110, "removable": false},
-      {"ingredient": "domates", "grams": 150, "removable": false},
-      {"ingredient": "biber", "grams": 50, "removable": true},
-      {"ingredient": "tereyagi", "grams": 10, "removable": true},
-      {"ingredient": "tam-bugday-ekmegi", "grams": 50, "removable": true}
-    ] },
-    { "id": "sebzeli-omlet", "menu": "ana", "category": "kahvalti", "name": "Sebzeli omlet", "items": [
-      {"ingredient": "yumurta", "grams": 150, "removable": false},
-      {"ingredient": "mantar", "grams": 40, "removable": true},
-      {"ingredient": "biber", "grams": 40, "removable": true},
-      {"ingredient": "ispanak", "grams": 30, "removable": true},
-      {"ingredient": "kasar", "grams": 25, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
-    ] },
-    { "id": "yulaf-kasesi", "menu": "ana", "category": "kahvalti", "name": "Yulaf kâsesi", "items": [
-      {"ingredient": "yulaf", "grams": 50, "removable": false},
-      {"ingredient": "sut", "grams": 180, "removable": true},
-      {"ingredient": "muz", "grams": 70, "removable": true},
-      {"ingredient": "cilek", "grams": 60, "removable": true},
-      {"ingredient": "ceviz", "grams": 12, "removable": true},
-      {"ingredient": "bal", "grams": 12, "removable": true}
-    ] },
-    { "id": "avokadolu-tost", "menu": "ana", "category": "kahvalti", "name": "Avokadolu tost", "items": [
-      {"ingredient": "tam-bugday-ekmegi", "grams": 80, "removable": false},
-      {"ingredient": "avokado", "grams": 80, "removable": false},
-      {"ingredient": "yumurta", "grams": 55, "removable": true},
-      {"ingredient": "ceri-domates", "grams": 40, "removable": true},
-      {"ingredient": "limon", "grams": 5, "removable": true}
-    ] },
-    { "id": "protein-pankek", "menu": "ana", "category": "kahvalti", "name": "Protein pankek", "items": [
-      {"ingredient": "yulaf", "grams": 40, "removable": false},
-      {"ingredient": "yumurta", "grams": 60, "removable": false},
-      {"ingredient": "protein-tozu", "grams": 25, "removable": false},
-      {"ingredient": "muz", "grams": 80, "removable": true},
-      {"ingredient": "yaban-mersini", "grams": 40, "removable": true},
-      {"ingredient": "bal", "grams": 10, "removable": true}
-    ] },
-    { "id": "firin-sutlac", "menu": "ana", "category": "tatli", "name": "Fırın sütlaç", "items": [
-      {"ingredient": "sutlac", "grams": 200, "removable": false},
-      {"ingredient": "findik", "grams": 8, "removable": true},
-      {"ingredient": "tarcin", "grams": 1, "removable": true}
-    ] },
-    { "id": "kazandibi", "menu": "ana", "category": "tatli", "name": "Kazandibi", "items": [
-      {"ingredient": "kazandibi", "grams": 170, "removable": false},
-      {"ingredient": "tarcin", "grams": 1, "removable": true}
-    ] },
-    { "id": "meyve-salatasi", "menu": "ana", "category": "tatli", "name": "Meyve salatası", "items": [
-      {"ingredient": "elma", "grams": 60, "removable": false},
-      {"ingredient": "portakal", "grams": 60, "removable": false},
-      {"ingredient": "muz", "grams": 50, "removable": true},
-      {"ingredient": "cilek", "grams": 50, "removable": true},
-      {"ingredient": "kivi", "grams": 50, "removable": true}
-    ] },
-    { "id": "dondurmali-brownie", "menu": "ana", "category": "tatli", "name": "Dondurmalı brownie", "items": [
-      {"ingredient": "brownie", "grams": 80, "removable": false},
-      {"ingredient": "vanilyali-dondurma", "grams": 60, "removable": true},
-      {"ingredient": "cikolata-sosu", "grams": 15, "removable": true},
-      {"ingredient": "cilek", "grams": 20, "removable": true}
-    ] },
-    { "id": "yogurtlu-meyve-kasesi", "menu": "ana", "category": "tatli", "name": "Yoğurtlu meyve kâsesi", "items": [
-      {"ingredient": "yogurt", "grams": 180, "removable": false},
-      {"ingredient": "cilek", "grams": 60, "removable": true},
-      {"ingredient": "muz", "grams": 50, "removable": true},
-      {"ingredient": "granola", "grams": 25, "removable": true},
-      {"ingredient": "bal", "grams": 8, "removable": true}
-    ] },
-    { "id": "chia-puding", "menu": "ana", "category": "tatli", "name": "Chia puding", "items": [
-      {"ingredient": "chia", "grams": 30, "removable": false},
-      {"ingredient": "badem-sutu", "grams": 180, "removable": false},
-      {"ingredient": "yaban-mersini", "grams": 40, "removable": true},
-      {"ingredient": "cilek", "grams": 40, "removable": true},
-      {"ingredient": "bal", "grams": 12, "removable": true}
-    ] },
-    { "id": "ayran", "menu": "ana", "category": "icecek", "name": "Ayran", "items": [
-      {"ingredient": "ayran", "grams": 250, "removable": false}
-    ] },
-    { "id": "portakal-suyu", "menu": "ana", "category": "icecek", "name": "Taze portakal suyu", "items": [
-      {"ingredient": "portakal-suyu", "grams": 250, "removable": false}
-    ] },
-    { "id": "muzlu-cilekli-smoothie", "menu": "ana", "category": "icecek", "name": "Muz ve çilekli smoothie", "items": [
-      {"ingredient": "muz", "grams": 100, "removable": false},
-      {"ingredient": "cilek", "grams": 100, "removable": false},
-      {"ingredient": "sut", "grams": 150, "removable": true},
-      {"ingredient": "bal", "grams": 8, "removable": true}
-    ] },
-    { "id": "limonata", "menu": "ana", "category": "icecek", "name": "Ev yapımı limonata", "items": [
-      {"ingredient": "limon-suyu", "grams": 50, "removable": false},
-      {"ingredient": "seker", "grams": 22, "removable": true},
-      {"ingredient": "nane", "grams": 2, "removable": true}
-    ] },
-    { "id": "fit-tavuk-brokoli", "menu": "fit", "category": "protein", "name": "Tavuk ve brokoli", "items": [
-      {"ingredient": "tavuk-gogsu", "grams": 180, "removable": false},
-      {"ingredient": "brokoli", "grams": 200, "removable": false},
-      {"ingredient": "zeytinyagi", "grams": 6, "removable": true}
-    ] },
-    { "id": "fit-ton-yumurta", "menu": "fit", "category": "protein", "name": "Ton balıklı yumurta salatası", "items": [
-      {"ingredient": "ton-baligi", "grams": 125, "removable": false},
-      {"ingredient": "yumurta", "grams": 110, "removable": false},
-      {"ingredient": "yesillik", "grams": 80, "removable": true},
-      {"ingredient": "domates", "grams": 55, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
-    ] },
-    { "id": "fit-hindi-lor", "menu": "fit", "category": "protein", "name": "Hindi füme ve lor kâsesi", "items": [
-      {"ingredient": "hindi-fume", "grams": 130, "removable": false},
-      {"ingredient": "lor", "grams": 130, "removable": false},
-      {"ingredient": "ceri-domates", "grams": 80, "removable": true},
-      {"ingredient": "salatalik", "grams": 80, "removable": true},
-      {"ingredient": "tam-bugday-ekmegi", "grams": 25, "removable": true}
-    ] },
-    { "id": "fit-somon-kinoa", "menu": "fit", "category": "protein", "name": "Somonlu kinoa", "items": [
-      {"ingredient": "somon", "grams": 155, "removable": false},
-      {"ingredient": "kinoa", "grams": 120, "removable": false},
-      {"ingredient": "ispanak", "grams": 60, "removable": true},
-      {"ingredient": "limon", "grams": 15, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
-    ] },
-    { "id": "fit-yogurtlu-kofte", "menu": "fit", "category": "protein", "name": "Yoğurtlu yağsız köfte", "items": [
-      {"ingredient": "yagsiz-kofte", "grams": 190, "removable": false},
-      {"ingredient": "suzme-yogurt", "grams": 120, "removable": true},
-      {"ingredient": "kozlenmis-sebze", "grams": 125, "removable": true},
-      {"ingredient": "nane", "grams": 1, "removable": true}
-    ] },
-    { "id": "fit-makarna-tavuk", "menu": "fit", "category": "karbonhidrat", "name": "Tam buğday makarna ve tavuk", "items": [
-      {"ingredient": "tam-bugday-makarna", "grams": 220, "removable": false},
-      {"ingredient": "tavuk-gogsu", "grams": 125, "removable": false},
-      {"ingredient": "domates-sosu", "grams": 80, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
-    ] },
-    { "id": "fit-bulgur-nohut", "menu": "fit", "category": "karbonhidrat", "name": "Bulgur ve nohut", "items": [
-      {"ingredient": "bulgur", "grams": 235, "removable": false},
-      {"ingredient": "nohut", "grams": 130, "removable": false},
-      {"ingredient": "domates", "grams": 75, "removable": true},
-      {"ingredient": "maydanoz", "grams": 5, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
-    ] },
-    { "id": "fit-tatli-patates-tavuk", "menu": "fit", "category": "karbonhidrat", "name": "Tatlı patates ve tavuk", "items": [
-      {"ingredient": "tatli-patates", "grams": 235, "removable": false},
-      {"ingredient": "tavuk-gogsu", "grams": 160, "removable": false},
-      {"ingredient": "yesillik", "grams": 50, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
-    ] },
-    { "id": "fit-yulaf-muz", "menu": "fit", "category": "karbonhidrat", "name": "Yulaf ve muz", "items": [
-      {"ingredient": "yulaf", "grams": 70, "removable": false},
-      {"ingredient": "muz", "grams": 100, "removable": false},
-      {"ingredient": "sut", "grams": 155, "removable": true},
-      {"ingredient": "tarcin", "grams": 1, "removable": true}
-    ] },
-    { "id": "fit-avokadolu-omlet", "menu": "fit", "category": "keto", "name": "Avokadolu omlet", "items": [
-      {"ingredient": "yumurta", "grams": 145, "removable": false},
-      {"ingredient": "avokado", "grams": 85, "removable": false},
-      {"ingredient": "ispanak", "grams": 42, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
-    ] },
-    { "id": "fit-kabak-bolonez", "menu": "fit", "category": "keto", "name": "Kabak spagetti bolonez", "items": [
-      {"ingredient": "kabak", "grams": 250, "removable": false},
-      {"ingredient": "bolonez-sos", "grams": 215, "removable": false},
-      {"ingredient": "parmesan", "grams": 15, "removable": true},
-      {"ingredient": "feslegen", "grams": 3, "removable": true}
-    ] },
-    { "id": "fit-karnabahar-biftek", "menu": "fit", "category": "keto", "name": "Karnabahar pilavlı biftek", "items": [
-      {"ingredient": "biftek", "grams": 180, "removable": false},
-      {"ingredient": "karnabahar-pilavi", "grams": 185, "removable": false},
-      {"ingredient": "tereyagi", "grams": 8, "removable": true}
-    ] },
-    { "id": "fit-somon-ispanak", "menu": "fit", "category": "keto", "name": "Somon ve ıspanak", "items": [
-      {"ingredient": "somon", "grams": 180, "removable": false},
-      {"ingredient": "ispanak", "grams": 160, "removable": false},
-      {"ingredient": "zeytinyagi", "grams": 7, "removable": true},
-      {"ingredient": "limon", "grams": 15, "removable": true}
-    ] },
-    { "id": "fit-mercimek-kinoa", "menu": "fit", "category": "vegan", "name": "Mercimekli kinoa bowl", "items": [
-      {"ingredient": "kirmizi-mercimek", "grams": 140, "removable": false},
-      {"ingredient": "kinoa", "grams": 165, "removable": false},
-      {"ingredient": "havuc", "grams": 50, "removable": true},
-      {"ingredient": "yesillik", "grams": 40, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 7, "removable": true}
-    ] },
-    { "id": "fit-nohut-ispanak-kori", "menu": "fit", "category": "vegan", "name": "Nohut ve ıspanak köri", "items": [
-      {"ingredient": "nohut", "grams": 185, "removable": false},
-      {"ingredient": "ispanak", "grams": 150, "removable": false},
-      {"ingredient": "domates-sosu", "grams": 85, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 4, "removable": true},
-      {"ingredient": "sogan", "grams": 20, "removable": true}
-    ] },
-    { "id": "fit-tofu-sote", "menu": "fit", "category": "vegan", "name": "Tofu sebze sote", "items": [
-      {"ingredient": "tofu", "grams": 215, "removable": false},
-      {"ingredient": "biber", "grams": 75, "removable": true},
-      {"ingredient": "brokoli", "grams": 100, "removable": true},
-      {"ingredient": "soya-sosu", "grams": 15, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
-    ] },
-    { "id": "fit-edamame-salata", "menu": "fit", "category": "vegan", "name": "Edamame salata", "items": [
-      {"ingredient": "edamame", "grams": 165, "removable": false},
-      {"ingredient": "yesillik", "grams": 60, "removable": true},
-      {"ingredient": "salatalik", "grams": 60, "removable": true},
-      {"ingredient": "havuc", "grams": 41, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 7, "removable": true}
-    ] },
-    { "id": "fit-sebze-corbasi", "menu": "fit", "category": "dusuk", "name": "Sebze çorbası ve yoğurt", "items": [
-      {"ingredient": "sebze-suyu", "grams": 200, "removable": false},
-      {"ingredient": "havuc", "grams": 80, "removable": false},
-      {"ingredient": "kabak", "grams": 105, "removable": false},
-      {"ingredient": "brokoli", "grams": 85, "removable": false},
-      {"ingredient": "zeytinyagi", "grams": 6, "removable": true},
-      {"ingredient": "yogurt", "grams": 165, "removable": true}
-    ] },
-    { "id": "fit-levrek-roka", "menu": "fit", "category": "dusuk", "name": "Levrek ve roka", "items": [
-      {"ingredient": "levrek", "grams": 205, "removable": false},
-      {"ingredient": "roka", "grams": 60, "removable": false},
-      {"ingredient": "ceri-domates", "grams": 65, "removable": true},
-      {"ingredient": "limon", "grams": 16, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 7, "removable": true}
-    ] },
-    { "id": "fit-enginar", "menu": "fit", "category": "dusuk", "name": "Zeytinyağlı enginar", "items": [
-      {"ingredient": "enginar", "grams": 180, "removable": false},
-      {"ingredient": "havuc", "grams": 40, "removable": true},
-      {"ingredient": "bezelye", "grams": 42, "removable": true},
-      {"ingredient": "zeytinyagi", "grams": 9, "removable": true}
-    ] },
-    { "id": "fit-mucver", "menu": "fit", "category": "dusuk", "name": "Fırında mücver", "items": [
-      {"ingredient": "kabak", "grams": 195, "removable": false},
-      {"ingredient": "yumurta", "grams": 70, "removable": false},
-      {"ingredient": "un", "grams": 18, "removable": false},
-      {"ingredient": "beyaz-peynir", "grams": 25, "removable": true},
-      {"ingredient": "yogurt", "grams": 40, "removable": true}
-    ] },
-    { "id": "fit-chia-puding", "menu": "fit", "category": "atistirmalik", "name": "Chia puding", "items": [
-      {"ingredient": "chia", "grams": 37, "removable": false},
-      {"ingredient": "badem-sutu", "grams": 170, "removable": false},
-      {"ingredient": "yaban-mersini", "grams": 50, "removable": true}
-    ] },
-    { "id": "fit-protein-yogurt", "menu": "fit", "category": "atistirmalik", "name": "Proteinli yoğurt kâsesi", "items": [
-      {"ingredient": "suzme-yogurt", "grams": 160, "removable": false},
-      {"ingredient": "protein-tozu", "grams": 15, "removable": false},
-      {"ingredient": "cilek", "grams": 80, "removable": true},
-      {"ingredient": "yaban-mersini", "grams": 28, "removable": true}
-    ] },
-    { "id": "fit-elma-tarcin", "menu": "fit", "category": "atistirmalik", "name": "Fırında elma ve tarçın", "items": [
-      {"ingredient": "elma", "grams": 190, "removable": false},
-      {"ingredient": "tarcin", "grams": 2, "removable": false},
-      {"ingredient": "ceviz", "grams": 7, "removable": true}
-    ] },
-    { "id": "fit-hurma-toplari", "menu": "fit", "category": "atistirmalik", "name": "Hurmalı enerji topları", "items": [
-      {"ingredient": "hurma", "grams": 36, "removable": false},
-      {"ingredient": "yulaf", "grams": 11, "removable": false},
-      {"ingredient": "findik", "grams": 8, "removable": true},
-      {"ingredient": "kakao", "grams": 3, "removable": true}
-    ] }
+    {
+      "id": "visneli-brownie", "menu": "ana", "category": "tatli", "name": "Beyaz ve bitter çikolatalı vişneli brownie", "handmade": true,
+      "photo": {"src": "img/yemek/visneli-brownie.webp", "alt": "Tepside dilimlenmiş vişneli brownie"},
+      "items": [
+        {"ingredient": "bitter-cikolata", "grams": 25, "removable": false},
+        {"ingredient": "beyaz-cikolata", "grams": 12, "removable": false},
+        {"ingredient": "visne", "grams": 20, "removable": false},
+        {"ingredient": "tereyagi", "grams": 12, "removable": false},
+        {"ingredient": "seker", "grams": 15, "removable": false},
+        {"ingredient": "yumurta", "grams": 18, "removable": false},
+        {"ingredient": "un", "grams": 10, "removable": false}
+      ]
+    },
+    {
+      "id": "syrniki", "menu": "ana", "category": "tatli", "name": "Syrniki (Rus tatlısı)", "handmade": true,
+      "photo": {"src": "img/yemek/syrniki.webp", "alt": "Üzerinde sos ve orman meyveleri olan üç syrniki"},
+      "items": [
+        {"ingredient": "lor", "grams": 120, "removable": false},
+        {"ingredient": "un", "grams": 20, "removable": false},
+        {"ingredient": "yumurta", "grams": 15, "removable": false},
+        {"ingredient": "seker", "grams": 8, "removable": false},
+        {"ingredient": "aycicek-yagi", "grams": 6, "removable": false},
+        {"ingredient": "vanilya-sosu", "grams": 20, "removable": true},
+        {"ingredient": "orman-meyvesi", "grams": 15, "removable": true}
+      ]
+    },
+    {
+      "id": "krep-suzette", "menu": "ana", "category": "tatli", "name": "Portakallı krep suzette", "handmade": true,
+      "photo": {"src": "img/yemek/krep-suzette.webp", "alt": "Portakal dilimli ve kremalı krep suzette"},
+      "items": [
+        {"ingredient": "krep", "grams": 120, "removable": false},
+        {"ingredient": "portakal-sosu", "grams": 50, "removable": false},
+        {"ingredient": "portakal", "grams": 40, "removable": true},
+        {"ingredient": "mascarpone-kremasi", "grams": 25, "removable": true}
+      ]
+    },
+    {
+      "id": "lotus-cheesecake", "menu": "ana", "category": "tatli", "name": "Mini cheesecake, lotus karamelli", "handmade": true,
+      "photo": {"src": "img/yemek/lotus-cheesecake.webp", "alt": "Lotus bisküvili ve karamelli mini cheesecake'ler"},
+      "items": [
+        {"ingredient": "krem-peynir", "grams": 55, "removable": false},
+        {"ingredient": "lotus-biskuvi", "grams": 20, "removable": false},
+        {"ingredient": "yumurta", "grams": 12, "removable": false},
+        {"ingredient": "seker", "grams": 10, "removable": false},
+        {"ingredient": "tereyagi", "grams": 6, "removable": false},
+        {"ingredient": "karamel-sos", "grams": 20, "removable": true},
+        {"ingredient": "sutlu-cikolata", "grams": 6, "removable": true}
+      ]
+    },
+    {
+      "id": "kirmizi-meyveli-cheesecake", "menu": "ana", "category": "tatli", "name": "Mini cheesecake, kırmızı meyve soslu", "handmade": true,
+      "photo": {"src": "img/yemek/kirmizi-meyveli-cheesecake.webp", "alt": "Kırmızı meyve soslu ve file bademli mini cheesecake'ler"},
+      "items": [
+        {"ingredient": "krem-peynir", "grams": 55, "removable": false},
+        {"ingredient": "biskuvi", "grams": 18, "removable": false},
+        {"ingredient": "yumurta", "grams": 12, "removable": false},
+        {"ingredient": "seker", "grams": 10, "removable": false},
+        {"ingredient": "tereyagi", "grams": 6, "removable": false},
+        {"ingredient": "kirmizi-meyve-sosu", "grams": 30, "removable": true},
+        {"ingredient": "badem", "grams": 3, "removable": true}
+      ]
+    },
+    {
+      "id": "berliner", "menu": "ana", "category": "tatli", "name": "Berliner", "handmade": true,
+      "photo": {"src": "img/yemek/berliner.webp", "alt": "Kremalı ve çikolata soslu berlinerler"},
+      "items": [
+        {"ingredient": "berliner-hamuru", "grams": 65, "removable": false},
+        {"ingredient": "pastaci-kremasi", "grams": 20, "removable": false},
+        {"ingredient": "cikolata-sosu", "grams": 15, "removable": false},
+        {"ingredient": "seker", "grams": 4, "removable": false}
+      ]
+    },
+    {
+      "id": "spoonful", "menu": "ana", "category": "tatli", "name": "Spoonful", "handmade": true,
+      "photo": {"src": "img/yemek/spoonful.webp", "alt": "Cam kapta çikolata ve file bademle süslü spoonful"},
+      "items": [
+        {"ingredient": "muhallebi-kremasi", "grams": 100, "removable": false},
+        {"ingredient": "kakaolu-kek", "grams": 50, "removable": false},
+        {"ingredient": "cikolata-sosu", "grams": 25, "removable": false},
+        {"ingredient": "beyaz-cikolata", "grams": 5, "removable": true},
+        {"ingredient": "badem", "grams": 4, "removable": true}
+      ]
+    },
+    {
+      "id": "limonlu-cheesecake", "menu": "ana", "category": "tatli", "name": "Limonlu cheesecake", "handmade": true,
+      "photo": {"src": "img/yemek/limonlu-cheesecake.webp", "alt": "Antep fıstıklı, üzeri papatyalı limonlu cheesecake"},
+      "items": [
+        {"ingredient": "krem-peynir", "grams": 80, "removable": false},
+        {"ingredient": "biskuvi", "grams": 25, "removable": false},
+        {"ingredient": "yumurta", "grams": 18, "removable": false},
+        {"ingredient": "seker", "grams": 16, "removable": false},
+        {"ingredient": "tereyagi", "grams": 10, "removable": false},
+        {"ingredient": "limon-kremasi", "grams": 25, "removable": false},
+        {"ingredient": "antep-fistigi", "grams": 6, "removable": true},
+        {"ingredient": "yenilebilir-cicek", "grams": 2, "removable": true}
+      ]
+    },
+    {
+      "id": "portakalli-cheesecake", "menu": "ana", "category": "tatli", "name": "Portakallı cheesecake", "handmade": true,
+      "photo": {"src": "img/yemek/portakalli-cheesecake.webp", "alt": "Çiçeklerle süslenmiş portakallı cheesecake"},
+      "items": [
+        {"ingredient": "krem-peynir", "grams": 80, "removable": false},
+        {"ingredient": "biskuvi", "grams": 25, "removable": false},
+        {"ingredient": "yumurta", "grams": 18, "removable": false},
+        {"ingredient": "seker", "grams": 16, "removable": false},
+        {"ingredient": "tereyagi", "grams": 10, "removable": false},
+        {"ingredient": "portakal-sosu", "grams": 25, "removable": false},
+        {"ingredient": "cikolata-sosu", "grams": 4, "removable": true},
+        {"ingredient": "antep-fistigi", "grams": 4, "removable": true}
+      ]
+    },
+    {
+      "id": "kirmizi-meyveli-tartolet", "menu": "ana", "category": "tatli", "name": "Kırmızı meyveli tartolet", "handmade": true,
+      "photo": {"src": "img/yemek/kirmizi-meyveli-tartolet.webp", "alt": "Krema, çilek ve ahududulu tartoletler"},
+      "items": [
+        {"ingredient": "tart-hamuru", "grams": 40, "removable": false},
+        {"ingredient": "pastaci-kremasi", "grams": 45, "removable": false},
+        {"ingredient": "cilek", "grams": 15, "removable": true},
+        {"ingredient": "ahududu", "grams": 10, "removable": true}
+      ]
+    },
+    {
+      "id": "orman-meyveli-crumble", "menu": "ana", "category": "tatli", "name": "Orman meyveli crumble", "handmade": true,
+      "photo": {"src": "img/yemek/orman-meyveli-crumble.webp", "alt": "Üzeri kırıntılı, orman meyveli crumble"},
+      "items": [
+        {"ingredient": "un", "grams": 28, "removable": false},
+        {"ingredient": "orman-meyvesi", "grams": 30, "removable": false},
+        {"ingredient": "seker", "grams": 16, "removable": false},
+        {"ingredient": "tereyagi", "grams": 14, "removable": false},
+        {"ingredient": "yumurta", "grams": 14, "removable": false},
+        {"ingredient": "sut", "grams": 10, "removable": false}
+      ]
+    },
+    {
+      "id": "trilece", "menu": "ana", "category": "tatli", "name": "Trileçe", "handmade": true,
+      "photo": {"src": "img/yemek/trilece.webp", "alt": "Karamel soslu, krema desenli trileçe"},
+      "items": [
+        {"ingredient": "uc-sut-karisimi", "grams": 90, "removable": false},
+        {"ingredient": "pandispanya", "grams": 60, "removable": false},
+        {"ingredient": "karamel-sos", "grams": 25, "removable": true},
+        {"ingredient": "krema", "grams": 5, "removable": true}
+      ]
+    },
+    {
+      "id": "donut", "menu": "ana", "category": "tatli", "name": "Sütlü, beyaz ve ruby çikolatalı donut", "handmade": true,
+      "photo": {"src": "img/yemek/donut.webp", "alt": "Sütlü, beyaz ve ruby çikolata kaplı donutlar"},
+      "items": [
+        {"ingredient": "donut-hamuru", "grams": 55, "removable": false},
+        {"ingredient": "sutlu-cikolata", "grams": 7, "removable": true},
+        {"ingredient": "beyaz-cikolata", "grams": 7, "removable": true},
+        {"ingredient": "ruby-cikolata", "grams": 7, "removable": true}
+      ]
+    },
+    {
+      "id": "cikolatali-magnolia", "menu": "ana", "category": "tatli", "name": "Belçika çikolatalı magnolia", "handmade": true,
+      "photo": {"src": "img/yemek/cikolatali-magnolia.webp", "alt": "Çilekli, Belçika çikolatalı magnolia kadehleri"},
+      "items": [
+        {"ingredient": "muhallebi-kremasi", "grams": 130, "removable": false},
+        {"ingredient": "belcika-cikolatasi", "grams": 20, "removable": false},
+        {"ingredient": "biskuvi", "grams": 18, "removable": false},
+        {"ingredient": "krema", "grams": 10, "removable": false},
+        {"ingredient": "cilek", "grams": 15, "removable": true},
+        {"ingredient": "beyaz-cikolata", "grams": 4, "removable": true},
+        {"ingredient": "antep-fistigi", "grams": 3, "removable": true}
+      ]
+    },
+    {
+      "id": "draje", "menu": "ana", "category": "atistirmalik", "name": "El yapımı badem, fındık ve fıstık draje", "handmade": true,
+      "photo": {"src": "img/yemek/draje.webp", "alt": "Kakaoya bulanmış badem, fındık ve fıstık drajeler"},
+      "items": [
+        {"ingredient": "badem", "grams": 10, "removable": true},
+        {"ingredient": "findik", "grams": 10, "removable": true},
+        {"ingredient": "antep-fistigi", "grams": 10, "removable": true},
+        {"ingredient": "sutlu-cikolata", "grams": 18, "removable": false},
+        {"ingredient": "kakao", "grams": 2, "removable": false}
+      ]
+    },
+    {
+      "id": "tuzlu-atistirmalik", "menu": "ana", "category": "atistirmalik", "name": "Susamlı ve haşhaşlı tuzlu atıştırmalık", "handmade": true,
+      "photo": {"src": "img/yemek/tuzlu-atistirmalik.webp", "alt": "Susam ve haşhaşa bulanmış tuzlu toplar"},
+      "items": [
+        {"ingredient": "un", "grams": 24, "removable": false},
+        {"ingredient": "tereyagi", "grams": 9, "removable": false},
+        {"ingredient": "yogurt", "grams": 8, "removable": false},
+        {"ingredient": "yumurta", "grams": 4, "removable": false},
+        {"ingredient": "susam", "grams": 5, "removable": true},
+        {"ingredient": "hashas", "grams": 4, "removable": true}
+      ]
+    },
+    {
+      "id": "karamelli-cikolata", "menu": "ana", "category": "atistirmalik", "name": "Karamelli el yapımı çikolata", "handmade": true,
+      "photo": {"src": "img/yemek/karamelli-cikolata.webp", "alt": "İçinden karamel görünen el yapımı çikolatalar"},
+      "items": [
+        {"ingredient": "bitter-cikolata", "grams": 18, "removable": false},
+        {"ingredient": "karamel-sos", "grams": 10, "removable": false},
+        {"ingredient": "beyaz-cikolata", "grams": 2, "removable": false}
+      ]
+    },
+    {
+      "id": "orman-meyveli-cikolata", "menu": "ana", "category": "atistirmalik", "name": "Akışkan orman meyveli el yapımı çikolata", "handmade": true,
+      "photo": {"src": "img/yemek/orman-meyveli-cikolata.webp", "alt": "İçinden orman meyvesi sosu akan altın renkli çikolatalar"},
+      "items": [
+        {"ingredient": "bitter-cikolata", "grams": 18, "removable": false},
+        {"ingredient": "orman-meyvesi-sosu", "grams": 12, "removable": false}
+      ]
+    },
+    {
+      "id": "kalpli-kurabiye", "menu": "ana", "category": "atistirmalik", "name": "Kırmızı meyve soslu kurabiye", "handmade": true,
+      "photo": {"src": "img/yemek/kalpli-kurabiye.webp", "alt": "Ortası kalp şeklinde kırmızı meyve soslu kurabiyeler"},
+      "items": [
+        {"ingredient": "un", "grams": 20, "removable": false},
+        {"ingredient": "tereyagi", "grams": 12, "removable": false},
+        {"ingredient": "seker", "grams": 8, "removable": false},
+        {"ingredient": "yumurta", "grams": 3, "removable": false},
+        {"ingredient": "kirmizi-meyve-sosu", "grams": 10, "removable": false}
+      ]
+    },
+    {
+      "id": "uc-cikolatali-cookie", "menu": "ana", "category": "atistirmalik", "name": "Üç çikolatalı esmer şekerli cookie", "handmade": true,
+      "photo": {"src": "img/yemek/uc-cikolatali-cookie.webp", "alt": "Üst üste dizilmiş çikolatalı cookie'ler"},
+      "items": [
+        {"ingredient": "un", "grams": 25, "removable": false},
+        {"ingredient": "esmer-seker", "grams": 18, "removable": false},
+        {"ingredient": "tereyagi", "grams": 14, "removable": false},
+        {"ingredient": "yumurta", "grams": 6, "removable": false},
+        {"ingredient": "bitter-cikolata", "grams": 8, "removable": false},
+        {"ingredient": "sutlu-cikolata", "grams": 8, "removable": false},
+        {"ingredient": "beyaz-cikolata", "grams": 8, "removable": false}
+      ]
+    },
+    {
+      "id": "dubai-cikolatasi", "menu": "ana", "category": "atistirmalik", "name": "Dubai çikolatası", "handmade": true,
+      "photo": {"src": "img/yemek/dubai-cikolatasi.webp", "alt": "Tabakta Antep fıstıklı ve kadayıflı Dubai çikolatası"},
+      "items": [
+        {"ingredient": "sutlu-cikolata", "grams": 30, "removable": false},
+        {"ingredient": "antep-fistigi-ezmesi", "grams": 12, "removable": false},
+        {"ingredient": "kadayif", "grams": 8, "removable": false}
+      ]
+    },
+    {
+      "id": "sekersiz-dubai-cikolatasi", "menu": "ana", "category": "atistirmalik", "name": "Şekersiz Dubai çikolatası", "handmade": true,
+      "photo": {"src": "img/yemek/dubai-cikolatasi.webp", "alt": "Tabakta Antep fıstıklı ve kadayıflı Dubai çikolatası"},
+      "items": [
+        {"ingredient": "sekersiz-sutlu-cikolata", "grams": 30, "removable": false},
+        {"ingredient": "antep-fistigi-ezmesi", "grams": 12, "removable": false},
+        {"ingredient": "kadayif", "grams": 8, "removable": false}
+      ]
+    },
+    {
+      "id": "dalgona-kahvesi", "menu": "ana", "category": "icecek", "name": "Şekersiz dalgona kahvesi", "handmade": true,
+      "photo": {"src": "img/yemek/dalgona-kahvesi.webp", "alt": "Bardakta file bademli dalgona kahveleri"},
+      "items": [
+        {"ingredient": "sut", "grams": 180, "removable": false},
+        {"ingredient": "granul-kahve", "grams": 4, "removable": false},
+        {"ingredient": "kakao", "grams": 4, "removable": false},
+        {"ingredient": "stevia", "grams": 2, "removable": false},
+        {"ingredient": "badem", "grams": 4, "removable": true}
+      ]
+    },
+    {
+      "id": "hurmali-fistikli-topcuk", "menu": "fit", "category": "atistirmalik", "name": "Hurmalı, yer fıstıklı, yulaflı topçuklar", "handmade": true,
+      "photo": {"src": "img/yemek/hurmali-fistikli-topcuk.webp", "alt": "Çikolata kaplı hurmalı ve yer fıstıklı topçuklar"},
+      "items": [
+        {"ingredient": "hurma", "grams": 22, "removable": false},
+        {"ingredient": "yulaf", "grams": 12, "removable": false},
+        {"ingredient": "yer-fistigi", "grams": 10, "removable": false},
+        {"ingredient": "bitter-cikolata", "grams": 10, "removable": true}
+      ]
+    },
+    {
+      "id": "muzlu-cup-ekmek", "menu": "fit", "category": "atistirmalik", "name": "Şekersiz cup banana bread", "handmade": true,
+      "photo": {"src": "img/yemek/muzlu-cup-ekmek.webp", "alt": "Mor kâğıtlarda kakaolu ve meyveli muzlu cup ekmekler"},
+      "items": [
+        {"ingredient": "muz", "grams": 45, "removable": false},
+        {"ingredient": "yulaf", "grams": 25, "removable": false},
+        {"ingredient": "yumurta", "grams": 18, "removable": false},
+        {"ingredient": "sut", "grams": 15, "removable": false},
+        {"ingredient": "kakao", "grams": 4, "removable": false},
+        {"ingredient": "orman-meyvesi", "grams": 12, "removable": true}
+      ]
+    },
+    {
+      "id": "keciboynuzlu-hurma-topu", "menu": "fit", "category": "atistirmalik", "name": "Kakaolu, keçiboynuzlu hurma topları", "handmade": true,
+      "photo": {"src": "img/yemek/keciboynuzlu-hurma-topu.webp", "alt": "Üst üste dizilmiş yulaflı hurma topları"},
+      "items": [
+        {"ingredient": "hurma", "grams": 30, "removable": false},
+        {"ingredient": "yulaf", "grams": 10, "removable": false},
+        {"ingredient": "keciboynuzu-unu", "grams": 4, "removable": false},
+        {"ingredient": "kakao", "grams": 3, "removable": false}
+      ]
+    },
+    {
+      "id": "hurmali-cikolatali-kek", "menu": "fit", "category": "atistirmalik", "name": "Şekersiz hurmalı çikolatalı kek", "handmade": true,
+      "photo": {"src": "img/yemek/hurmali-cikolatali-kek.webp", "alt": "Üzeri çikolata ve fındık kaplı hurmalı kek"},
+      "items": [
+        {"ingredient": "yulaf", "grams": 30, "removable": false},
+        {"ingredient": "hurma", "grams": 20, "removable": false},
+        {"ingredient": "yumurta", "grams": 20, "removable": false},
+        {"ingredient": "sut", "grams": 15, "removable": false},
+        {"ingredient": "bal", "grams": 6, "removable": false},
+        {"ingredient": "kakao", "grams": 5, "removable": false},
+        {"ingredient": "stevia", "grams": 1, "removable": false},
+        {"ingredient": "sekersiz-bitter-cikolata", "grams": 12, "removable": true},
+        {"ingredient": "findik", "grams": 5, "removable": true}
+      ]
+    },
+    {
+      "id": "protein-pankek-cikolatali", "menu": "fit", "category": "atistirmalik", "name": "Fit proteinli pankek", "handmade": true,
+      "photo": {"src": "img/yemek/protein-pankek-cikolatali.webp", "alt": "Çikolatalı ve orman meyveli proteinli pankekler"},
+      "items": [
+        {"ingredient": "yumurta", "grams": 55, "removable": false},
+        {"ingredient": "yulaf", "grams": 35, "removable": false},
+        {"ingredient": "muz", "grams": 40, "removable": false},
+        {"ingredient": "protein-tozu", "grams": 20, "removable": false},
+        {"ingredient": "kakao", "grams": 4, "removable": false},
+        {"ingredient": "sekersiz-bitter-cikolata", "grams": 10, "removable": true},
+        {"ingredient": "orman-meyvesi", "grams": 35, "removable": true}
+      ]
+    },
+    {
+      "id": "klasik-lazanya", "menu": "ana", "category": "makarna", "name": "Klasik lazanya",
+      "photo": {"src": "img/yemek/klasik-lazanya.webp", "alt": "Klasik lazanya", "title": "Lasagne - stonesoup", "author": "jules / stonesoup", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg"},
+      "items": [
+        {"ingredient": "lazanya-yapragi", "grams": 90, "removable": false},
+        {"ingredient": "dana-kiyma", "grams": 100, "removable": false},
+        {"ingredient": "domates-sosu", "grams": 80, "removable": false},
+        {"ingredient": "besamel", "grams": 70, "removable": true},
+        {"ingredient": "mozzarella", "grams": 40, "removable": true},
+        {"ingredient": "parmesan", "grams": 15, "removable": true},
+        {"ingredient": "sogan-sarimsak", "grams": 30, "removable": true},
+        {"ingredient": "kereviz", "grams": 15, "removable": true},
+        {"ingredient": "feslegen", "grams": 3, "removable": true}
+      ]
+    },
+    {
+      "id": "spagetti-bolonez", "menu": "ana", "category": "makarna", "name": "Spagetti bolonez",
+      "photo": {"src": "img/yemek/spagetti-bolonez.webp", "alt": "Spagetti bolonez", "title": "Spaghetti Bolognese in Jätkäsaari", "author": "JIP", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_in_J%C3%A4tk%C3%A4saari.jpg"},
+      "items": [
+        {"ingredient": "spagetti", "grams": 220, "removable": false},
+        {"ingredient": "bolonez-sos", "grams": 160, "removable": false},
+        {"ingredient": "parmesan", "grams": 15, "removable": true},
+        {"ingredient": "feslegen", "grams": 3, "removable": true}
+      ]
+    },
+    {
+      "id": "fettuccine-alfredo", "menu": "ana", "category": "makarna", "name": "Tavuklu fettuccine Alfredo",
+      "photo": {"src": "img/yemek/fettuccine-alfredo.webp", "alt": "Tavuklu fettuccine Alfredo", "title": "Fettuccine Alfredo Chicken", "author": "Akshat S. Chaturvedi", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Fettuccine_Alfredo_Chicken.jpg"},
+      "items": [
+        {"ingredient": "fettuccine", "grams": 200, "removable": false},
+        {"ingredient": "alfredo-sos", "grams": 100, "removable": false},
+        {"ingredient": "tavuk-gogsu", "grams": 100, "removable": true},
+        {"ingredient": "mantar", "grams": 50, "removable": true}
+      ]
+    },
+    {
+      "id": "sebzeli-penne", "menu": "ana", "category": "makarna", "name": "Sebzeli penne",
+      "photo": {"src": "img/yemek/sebzeli-penne.webp", "alt": "Sebzeli penne", "title": "Flickr - cyclonebill - Penne med squash", "author": "cyclonebill", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0", "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Penne_med_squash.jpg"},
+      "items": [
+        {"ingredient": "penne", "grams": 220, "removable": false},
+        {"ingredient": "domates-sosu", "grams": 80, "removable": true},
+        {"ingredient": "kabak", "grams": 60, "removable": true},
+        {"ingredient": "biber", "grams": 50, "removable": true},
+        {"ingredient": "mantar", "grams": 50, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
+      ]
+    },
+    {
+      "id": "kayseri-mantisi", "menu": "ana", "category": "makarna", "name": "Kayseri mantısı",
+      "photo": {"src": "img/yemek/kayseri-mantisi.webp", "alt": "Kayseri mantısı", "title": "Manti in Turkey", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Manti_in_Turkey.jpg"},
+      "items": [
+        {"ingredient": "manti", "grams": 220, "removable": false},
+        {"ingredient": "sarimsakli-yogurt", "grams": 120, "removable": true},
+        {"ingredient": "pul-biberli-tereyagi", "grams": 12, "removable": true},
+        {"ingredient": "nane", "grams": 1, "removable": true}
+      ]
+    },
+    {
+      "id": "izgara-kofte", "menu": "ana", "category": "et", "name": "Izgara köfte tabağı",
+      "photo": {"src": "img/yemek/izgara-kofte.webp", "alt": "Izgara köfte tabağı", "title": "Izgara köfte", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Izgara_k%C3%B6fte.jpg"},
+      "items": [
+        {"ingredient": "kofte", "grams": 160, "removable": false},
+        {"ingredient": "bulgur", "grams": 120, "removable": true},
+        {"ingredient": "kozlenmis-sebze", "grams": 80, "removable": true},
+        {"ingredient": "piyaz", "grams": 80, "removable": true},
+        {"ingredient": "yogurt", "grams": 60, "removable": true}
+      ]
+    },
+    {
+      "id": "bonfile", "menu": "ana", "category": "et", "name": "Bonfile",
+      "photo": {"src": "img/yemek/bonfile.webp", "alt": "Bonfile", "title": "Flo's Filet at Longhorn Steakhouse", "author": "Bonnachoven", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Flo%27s_Filet_at_Longhorn_Steakhouse.jpg"},
+      "items": [
+        {"ingredient": "bonfile", "grams": 180, "removable": false},
+        {"ingredient": "firin-patates", "grams": 150, "removable": true},
+        {"ingredient": "brokoli", "grams": 80, "removable": true},
+        {"ingredient": "tereyagi", "grams": 10, "removable": true}
+      ]
+    },
+    {
+      "id": "kuzu-pirzola", "menu": "ana", "category": "et", "name": "Kuzu pirzola",
+      "photo": {"src": "img/yemek/kuzu-pirzola.webp", "alt": "Kuzu pirzola", "title": "Kuzu Pirzola - Lammkoteletts", "author": "Dr. Bernd Gross", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Kuzu_Pirzola_-_Lammkoteletts.JPG"},
+      "items": [
+        {"ingredient": "kuzu-pirzola", "grams": 180, "removable": false},
+        {"ingredient": "firin-patates", "grams": 120, "removable": true},
+        {"ingredient": "kozlenmis-sebze", "grams": 80, "removable": true},
+        {"ingredient": "yesillik", "grams": 30, "removable": true}
+      ]
+    },
+    {
+      "id": "adana-kebap", "menu": "ana", "category": "et", "name": "Adana kebap",
+      "photo": {"src": "img/yemek/adana-kebap.webp", "alt": "Adana kebap", "title": "Adana kebab", "author": "Anatolianpride", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Adana_kebab.jpg"},
+      "items": [
+        {"ingredient": "adana", "grams": 160, "removable": false},
+        {"ingredient": "lavas", "grams": 60, "removable": true},
+        {"ingredient": "pirinc-pilavi", "grams": 120, "removable": true},
+        {"ingredient": "kozlenmis-sebze", "grams": 100, "removable": true}
+      ]
+    },
+    {
+      "id": "etli-kuru-fasulye", "menu": "ana", "category": "et", "name": "Etli kuru fasulye",
+      "photo": {"src": "img/yemek/etli-kuru-fasulye.webp", "alt": "Etli kuru fasulye", "title": "Etli kuru fasulye", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Etli_kuru_fasulye.jpg"},
+      "items": [
+        {"ingredient": "kuru-fasulye", "grams": 220, "removable": false},
+        {"ingredient": "kusbasi", "grams": 70, "removable": false},
+        {"ingredient": "salca", "grams": 50, "removable": true},
+        {"ingredient": "pirinc-pilavi", "grams": 130, "removable": true}
+      ]
+    },
+    {
+      "id": "hunkar-begendi", "menu": "ana", "category": "et", "name": "Hünkâr beğendi",
+      "photo": {"src": "img/yemek/hunkar-begendi.webp", "alt": "Hünkâr beğendi", "title": "Hünkarbeğendi", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:H%C3%BCnkarbe%C4%9Fendi.jpg"},
+      "items": [
+        {"ingredient": "hunkar", "grams": 200, "removable": false},
+        {"ingredient": "kusbasi", "grams": 130, "removable": false},
+        {"ingredient": "salca", "grams": 50, "removable": true},
+        {"ingredient": "maydanoz", "grams": 3, "removable": true}
+      ]
+    },
+    {
+      "id": "cheeseburger", "menu": "ana", "category": "et", "name": "Cheeseburger",
+      "photo": {"src": "img/yemek/cheeseburger.webp", "alt": "Cheeseburger", "title": "Cheeseburger and fries 4", "author": "Kurtkaiser", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Cheeseburger_and_fries_4.jpg"},
+      "items": [
+        {"ingredient": "hamburger-ekmegi", "grams": 75, "removable": false},
+        {"ingredient": "burger-kofte", "grams": 130, "removable": false},
+        {"ingredient": "cheddar", "grams": 25, "removable": true},
+        {"ingredient": "karamelize-sogan", "grams": 30, "removable": true},
+        {"ingredient": "marul", "grams": 15, "removable": true},
+        {"ingredient": "domates", "grams": 25, "removable": true},
+        {"ingredient": "patates-kizartmasi", "grams": 100, "removable": true}
+      ]
+    },
+    {
+      "id": "izgara-tavuk-gogsu", "menu": "ana", "category": "tavuk", "name": "Izgara tavuk göğsü",
+      "photo": {"src": "img/yemek/izgara-tavuk-gogsu.webp", "alt": "Izgara tavuk göğsü", "title": "Grilled Chicken Breast with Sauteed Vegetables", "author": "Sarkar Sayantan", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Grilled_Chicken_Breast_with_Sauteed_Vegetables.jpg"},
+      "items": [
+        {"ingredient": "tavuk-gogsu", "grams": 170, "removable": false},
+        {"ingredient": "brokoli", "grams": 100, "removable": true},
+        {"ingredient": "kinoa", "grams": 120, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+      ]
+    },
+    {
+      "id": "tavuk-sis", "menu": "ana", "category": "tavuk", "name": "Tavuk şiş",
+      "photo": {"src": "img/yemek/tavuk-sis.webp", "alt": "Tavuk şiş", "title": "Tavuk şiş or Şiş tavuk", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Tavuk_%C5%9Fi%C5%9F_or_%C5%9Ei%C5%9F_tavuk.jpg"},
+      "items": [
+        {"ingredient": "tavuk-sis", "grams": 170, "removable": false},
+        {"ingredient": "pirinc-pilavi", "grams": 120, "removable": true},
+        {"ingredient": "kozlenmis-sebze", "grams": 80, "removable": true},
+        {"ingredient": "lavas", "grams": 40, "removable": true}
+      ]
+    },
+    {
+      "id": "tavuk-sote", "menu": "ana", "category": "tavuk", "name": "Tavuk sote",
+      "photo": {"src": "img/yemek/tavuk-sote.webp", "alt": "Tavuk sote", "title": "Ginger chicken (3168342551)", "author": "Ginny", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0", "source": "https://commons.wikimedia.org/wiki/File:Ginger_chicken_(3168342551).jpg"},
+      "items": [
+        {"ingredient": "tavuk-gogsu", "grams": 160, "removable": false},
+        {"ingredient": "biber", "grams": 70, "removable": true},
+        {"ingredient": "domates", "grams": 80, "removable": true},
+        {"ingredient": "sogan", "grams": 40, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 10, "removable": true},
+        {"ingredient": "pirinc-pilavi", "grams": 100, "removable": true}
+      ]
+    },
+    {
+      "id": "kori-soslu-tavuk", "menu": "ana", "category": "tavuk", "name": "Köri soslu tavuk",
+      "photo": {"src": "img/yemek/kori-soslu-tavuk.webp", "alt": "Köri soslu tavuk", "title": "Friday dinner - Curry chicken with bell peppers and rice - 01", "author": "Infrogmation of New Orleans", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Friday_dinner_-_Curry_chicken_with_bell_peppers_and_rice_-_01.jpg"},
+      "items": [
+        {"ingredient": "tavuk-gogsu", "grams": 150, "removable": false},
+        {"ingredient": "kori-sos", "grams": 100, "removable": false},
+        {"ingredient": "pirinc-pilavi", "grams": 130, "removable": true},
+        {"ingredient": "maydanoz", "grams": 3, "removable": true}
+      ]
+    },
+    {
+      "id": "tavuklu-fajita", "menu": "ana", "category": "tavuk", "name": "Tavuklu fajita",
+      "photo": {"src": "img/yemek/tavuklu-fajita.webp", "alt": "Tavuklu fajita", "title": "Chicken fajitas", "author": "jeffreyw", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Chicken_fajitas.jpg"},
+      "items": [
+        {"ingredient": "tavuk-gogsu", "grams": 140, "removable": false},
+        {"ingredient": "tortilla", "grams": 80, "removable": true},
+        {"ingredient": "biber", "grams": 70, "removable": true},
+        {"ingredient": "sogan", "grams": 40, "removable": true},
+        {"ingredient": "cheddar", "grams": 25, "removable": true},
+        {"ingredient": "avokado", "grams": 50, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+      ]
+    },
+    {
+      "id": "tam-bugday-wrap", "menu": "ana", "category": "tavuk", "name": "Tam buğday wrap",
+      "photo": {"src": "img/yemek/tam-bugday-wrap.webp", "alt": "Tam buğday wrap", "title": "Smoked chicken and avocado wrap", "author": "Takeaway", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Smoked_chicken_and_avocado_wrap.jpg"},
+      "items": [
+        {"ingredient": "tam-bugday-lavas", "grams": 70, "removable": false},
+        {"ingredient": "tavuk-gogsu", "grams": 110, "removable": false},
+        {"ingredient": "marul", "grams": 30, "removable": true},
+        {"ingredient": "domates", "grams": 40, "removable": true},
+        {"ingredient": "avokado", "grams": 40, "removable": true},
+        {"ingredient": "yogurt", "grams": 30, "removable": true}
+      ]
+    },
+    {
+      "id": "izgara-somon", "menu": "ana", "category": "deniz", "name": "Izgara somon",
+      "photo": {"src": "img/yemek/izgara-somon.webp", "alt": "Izgara somon", "title": "Cattlemens Petaluma - June 2022 - Sarah Stierch 13", "author": "Missvain", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Cattlemens_Petaluma_-_June_2022_-_Sarah_Stierch_13.jpg"},
+      "items": [
+        {"ingredient": "somon", "grams": 170, "removable": false},
+        {"ingredient": "brokoli", "grams": 100, "removable": true},
+        {"ingredient": "firin-patates", "grams": 130, "removable": true},
+        {"ingredient": "limonlu-tereyagi", "grams": 10, "removable": true}
+      ]
+    },
+    {
+      "id": "levrek-bugulama", "menu": "ana", "category": "deniz", "name": "Levrek buğulama",
+      "photo": {"src": "img/yemek/levrek-bugulama.webp", "alt": "Levrek buğulama", "title": "Pan seared sea bass at the White Hart Inn, Moreton, Essex, England", "author": "Acabashi", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Pan_seared_sea_bass_at_the_White_Hart_Inn,_Moreton,_Essex,_England.jpg"},
+      "items": [
+        {"ingredient": "levrek", "grams": 200, "removable": false},
+        {"ingredient": "firin-patates", "grams": 100, "removable": true},
+        {"ingredient": "domates", "grams": 80, "removable": true},
+        {"ingredient": "sogan", "grams": 40, "removable": true},
+        {"ingredient": "limon", "grams": 20, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 8, "removable": true},
+        {"ingredient": "maydanoz", "grams": 3, "removable": true}
+      ]
+    },
+    {
+      "id": "karides-guvec", "menu": "ana", "category": "deniz", "name": "Karides güveç",
+      "photo": {"src": "img/yemek/karides-guvec.webp", "alt": "Karides güveç", "title": "Kiremitte tereyağlı karides", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Kiremitte_tereya%C4%9Fl%C4%B1_karides.jpg"},
+      "items": [
+        {"ingredient": "karides", "grams": 150, "removable": false},
+        {"ingredient": "domates-sosu", "grams": 100, "removable": true},
+        {"ingredient": "mantar", "grams": 60, "removable": true},
+        {"ingredient": "biber", "grams": 50, "removable": true},
+        {"ingredient": "kasar", "grams": 30, "removable": true},
+        {"ingredient": "tereyagi", "grams": 8, "removable": true}
+      ]
+    },
+    {
+      "id": "falafel-bowl", "menu": "ana", "category": "sebze", "name": "Falafel bowl",
+      "photo": {"src": "img/yemek/falafel-bowl.webp", "alt": "Falafel bowl", "title": "Tasty Buddha Bowl with Falafel - Dyke Road Park Cafe 2025-05-09", "author": "Andy Li", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg"},
+      "items": [
+        {"ingredient": "falafel", "grams": 120, "removable": false},
+        {"ingredient": "humus", "grams": 60, "removable": true},
+        {"ingredient": "bulgur", "grams": 100, "removable": true},
+        {"ingredient": "tahin", "grams": 12, "removable": true},
+        {"ingredient": "yesillik", "grams": 40, "removable": true},
+        {"ingredient": "domates", "grams": 50, "removable": true}
+      ]
+    },
+    {
+      "id": "tofu-wok", "menu": "ana", "category": "sebze", "name": "Tofu wok",
+      "photo": {"src": "img/yemek/tofu-wok.webp", "alt": "Tofu wok", "title": "Black pepper tofu fried udon - Stir Fry by CK", "author": "Andy Li", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Black_pepper_tofu_fried_udon_-_Stir_Fry_by_CK.jpg"},
+      "items": [
+        {"ingredient": "tofu", "grams": 150, "removable": false},
+        {"ingredient": "pirinc-eristesi", "grams": 150, "removable": true},
+        {"ingredient": "soya-sosu", "grams": 20, "removable": true},
+        {"ingredient": "biber", "grams": 60, "removable": true},
+        {"ingredient": "havuc", "grams": 40, "removable": true},
+        {"ingredient": "yer-fistigi", "grams": 15, "removable": true}
+      ]
+    },
+    {
+      "id": "mercimek-koftesi", "menu": "ana", "category": "sebze", "name": "Mercimek köftesi",
+      "photo": {"src": "img/yemek/mercimek-koftesi.webp", "alt": "Mercimek köftesi", "title": "Lentil meatballs", "author": "İmmortalance", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Lentil_meatballs.jpg"},
+      "items": [
+        {"ingredient": "mercimek-koftesi", "grams": 200, "removable": false},
+        {"ingredient": "marul", "grams": 40, "removable": true},
+        {"ingredient": "limon", "grams": 20, "removable": true},
+        {"ingredient": "maydanoz", "grams": 5, "removable": true}
+      ]
+    },
+    {
+      "id": "zeytinyagli-taze-fasulye", "menu": "ana", "category": "sebze", "name": "Zeytinyağlı taze fasulye",
+      "photo": {"src": "img/yemek/zeytinyagli-taze-fasulye.webp", "alt": "Zeytinyağlı taze fasulye", "title": "Zeytinyağlı taze fasulye in Ankara", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Zeytinya%C4%9Fl%C4%B1_taze_fasulye_in_Ankara.jpg"},
+      "items": [
+        {"ingredient": "taze-fasulye", "grams": 220, "removable": false},
+        {"ingredient": "domates", "grams": 60, "removable": true},
+        {"ingredient": "sogan", "grams": 30, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 14, "removable": true}
+      ]
+    },
+    {
+      "id": "sebze-graten", "menu": "ana", "category": "sebze", "name": "Sebze graten",
+      "photo": {"src": "img/yemek/sebze-graten.webp", "alt": "Sebze graten", "title": "Gratin 4", "author": "Wxao Zexw", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Gratin_4.jpg"},
+      "items": [
+        {"ingredient": "brokoli", "grams": 120, "removable": false},
+        {"ingredient": "karnabahar", "grams": 120, "removable": false},
+        {"ingredient": "krema", "grams": 60, "removable": true},
+        {"ingredient": "kasar", "grams": 40, "removable": true},
+        {"ingredient": "besamel", "grams": 50, "removable": true}
+      ]
+    },
+    {
+      "id": "buddha-bowl", "menu": "ana", "category": "sebze", "name": "Nohutlu Buddha bowl",
+      "photo": {"src": "img/yemek/buddha-bowl.webp", "alt": "Nohutlu Buddha bowl", "title": "Healthy Vegan Buddha Bowl", "author": "FitTasteTic", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0", "source": "https://commons.wikimedia.org/wiki/File:Healthy_Vegan_Buddha_Bowl.jpg"},
+      "items": [
+        {"ingredient": "nohut", "grams": 110, "removable": false},
+        {"ingredient": "tatli-patates", "grams": 120, "removable": true},
+        {"ingredient": "kinoa", "grams": 100, "removable": true},
+        {"ingredient": "avokado", "grams": 60, "removable": true},
+        {"ingredient": "yesillik", "grams": 40, "removable": true},
+        {"ingredient": "tahin", "grams": 10, "removable": true}
+      ]
+    },
+    {
+      "id": "izgara-tavuk-salatasi", "menu": "ana", "category": "salata", "name": "Izgara tavuk salatası",
+      "photo": {"src": "img/yemek/izgara-tavuk-salatasi.webp", "alt": "Izgara tavuk salatası", "title": "Grilled Chicken Fattoush Salad", "author": "TheCulinaryGeek", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Grilled_Chicken_Fattoush_Salad.jpg"},
+      "items": [
+        {"ingredient": "tavuk-gogsu", "grams": 130, "removable": false},
+        {"ingredient": "yesillik", "grams": 100, "removable": false},
+        {"ingredient": "domates", "grams": 60, "removable": true},
+        {"ingredient": "salatalik", "grams": 60, "removable": true},
+        {"ingredient": "misir", "grams": 30, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 10, "removable": true}
+      ]
+    },
+    {
+      "id": "tavuklu-sezar", "menu": "ana", "category": "salata", "name": "Tavuklu Sezar salata",
+      "photo": {"src": "img/yemek/tavuklu-sezar.webp", "alt": "Tavuklu Sezar salata", "title": "Chicken Caesar salad - Auckland, New Zealand", "author": "Daderot", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Chicken_Caesar_salad_-_Auckland,_New_Zealand.jpg"},
+      "items": [
+        {"ingredient": "marul", "grams": 120, "removable": false},
+        {"ingredient": "tavuk-gogsu", "grams": 120, "removable": true},
+        {"ingredient": "sezar-sos", "grams": 35, "removable": true},
+        {"ingredient": "kitir-ekmek", "grams": 20, "removable": true},
+        {"ingredient": "parmesan", "grams": 15, "removable": true}
+      ]
+    },
+    {
+      "id": "coban-salata", "menu": "ana", "category": "salata", "name": "Çoban salata",
+      "photo": {"src": "img/yemek/coban-salata.webp", "alt": "Çoban salata", "title": "Çoban salata", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:%C3%87oban_salata.jpg"},
+      "items": [
+        {"ingredient": "domates", "grams": 120, "removable": false},
+        {"ingredient": "salatalik", "grams": 100, "removable": false},
+        {"ingredient": "biber", "grams": 30, "removable": true},
+        {"ingredient": "sogan", "grams": 30, "removable": true},
+        {"ingredient": "maydanoz", "grams": 5, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 10, "removable": true}
+      ]
+    },
+    {
+      "id": "kinoali-salata", "menu": "ana", "category": "salata", "name": "Kinoalı salata",
+      "photo": {"src": "img/yemek/kinoali-salata.webp", "alt": "Kinoalı salata", "title": "Summer Quinoa Salad (Vegan) (7475479352)", "author": "Jennifer from Vancouver, Canada", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Summer_Quinoa_Salad_(Vegan)_(7475479352).jpg"},
+      "items": [
+        {"ingredient": "kinoa", "grams": 130, "removable": false},
+        {"ingredient": "yesillik", "grams": 60, "removable": true},
+        {"ingredient": "domates", "grams": 50, "removable": true},
+        {"ingredient": "salatalik", "grams": 50, "removable": true},
+        {"ingredient": "avokado", "grams": 40, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
+      ]
+    },
+    {
+      "id": "akdeniz-salata", "menu": "ana", "category": "salata", "name": "Akdeniz salata",
+      "photo": {"src": "img/yemek/akdeniz-salata.webp", "alt": "Akdeniz salata", "title": "-2019-06-05 Tomato, black olive and feta Greek salad", "author": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:-2019-06-05_Tomato,_black_olive_and_feta_Greek_salad.JPG"},
+      "items": [
+        {"ingredient": "yesillik", "grams": 100, "removable": false},
+        {"ingredient": "beyaz-peynir", "grams": 50, "removable": true},
+        {"ingredient": "zeytin", "grams": 30, "removable": true},
+        {"ingredient": "domates", "grams": 70, "removable": true},
+        {"ingredient": "salatalik", "grams": 60, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
+      ]
+    },
+    {
+      "id": "ton-balikli-salata", "menu": "ana", "category": "salata", "name": "Ton balıklı salata",
+      "photo": {"src": "img/yemek/ton-balikli-salata.webp", "alt": "Ton balıklı salata", "title": "Day 242- Tuna Salad (8028465782)", "author": "Sodanie Chea from Norwalk, Ca, United States", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Day_242-_Tuna_Salad_(8028465782).jpg"},
+      "items": [
+        {"ingredient": "ton-baligi", "grams": 100, "removable": false},
+        {"ingredient": "yesillik", "grams": 100, "removable": false},
+        {"ingredient": "misir", "grams": 40, "removable": true},
+        {"ingredient": "domates", "grams": 60, "removable": true},
+        {"ingredient": "sogan", "grams": 20, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 8, "removable": true}
+      ]
+    },
+    {
+      "id": "mercimek-corbasi", "menu": "ana", "category": "corba", "name": "Mercimek çorbası",
+      "photo": {"src": "img/yemek/mercimek-corbasi.webp", "alt": "Mercimek çorbası", "title": "Homemade Lentil Soup - Lavash 2025-02-10", "author": "Andy Li", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Homemade_Lentil_Soup_-_Lavash_2025-02-10.jpg"},
+      "items": [
+        {"ingredient": "kirmizi-mercimek", "grams": 120, "removable": false},
+        {"ingredient": "sebze-suyu", "grams": 180, "removable": false},
+        {"ingredient": "sogan", "grams": 20, "removable": true},
+        {"ingredient": "havuc", "grams": 20, "removable": true},
+        {"ingredient": "tereyagi", "grams": 5, "removable": true},
+        {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+        {"ingredient": "limon", "grams": 15, "removable": true}
+      ]
+    },
+    {
+      "id": "ezogelin-corbasi", "menu": "ana", "category": "corba", "name": "Ezogelin çorbası",
+      "photo": {"src": "img/yemek/ezogelin-corbasi.webp", "alt": "Ezogelin çorbası", "title": "Ezogelin soup in Turkey", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Ezogelin_soup_in_Turkey.jpg"},
+      "items": [
+        {"ingredient": "kirmizi-mercimek", "grams": 90, "removable": false},
+        {"ingredient": "bulgur", "grams": 30, "removable": false},
+        {"ingredient": "sebze-suyu", "grams": 180, "removable": false},
+        {"ingredient": "salca", "grams": 25, "removable": true},
+        {"ingredient": "tereyagi", "grams": 5, "removable": true},
+        {"ingredient": "nane", "grams": 1, "removable": true},
+        {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+        {"ingredient": "limon", "grams": 15, "removable": true}
+      ]
+    },
+    {
+      "id": "domates-corbasi", "menu": "ana", "category": "corba", "name": "Domates çorbası",
+      "photo": {"src": "img/yemek/domates-corbasi.webp", "alt": "Domates çorbası", "title": "Tomato soup at restaurant Treffi Pub", "author": "JIP", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup_at_restaurant_Treffi_Pub.jpg"},
+      "items": [
+        {"ingredient": "domates-sosu", "grams": 180, "removable": false},
+        {"ingredient": "sebze-suyu", "grams": 100, "removable": false},
+        {"ingredient": "un", "grams": 8, "removable": true},
+        {"ingredient": "krema", "grams": 20, "removable": true},
+        {"ingredient": "kasar", "grams": 10, "removable": true},
+        {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+        {"ingredient": "limon", "grams": 15, "removable": true}
+      ]
+    },
+    {
+      "id": "tavuk-suyu-corbasi", "menu": "ana", "category": "corba", "name": "Tavuk suyu çorbası",
+      "photo": {"src": "img/yemek/tavuk-suyu-corbasi.webp", "alt": "Tavuk suyu çorbası", "title": "Chicken Noodle Soup US", "author": "Nichijyou123", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup_US.jpg"},
+      "items": [
+        {"ingredient": "tavuk-suyu", "grams": 220, "removable": false},
+        {"ingredient": "tavuk-gogsu", "grams": 50, "removable": true},
+        {"ingredient": "tel-sehriye", "grams": 50, "removable": true},
+        {"ingredient": "havuc", "grams": 20, "removable": true},
+        {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+        {"ingredient": "limon", "grams": 15, "removable": true}
+      ]
+    },
+    {
+      "id": "mantar-corbasi", "menu": "ana", "category": "corba", "name": "Mantar çorbası",
+      "photo": {"src": "img/yemek/mantar-corbasi.webp", "alt": "Mantar çorbası", "title": "Cream of mushroom soup", "author": "MichalPL", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Cream_of_mushroom_soup.jpg"},
+      "items": [
+        {"ingredient": "mantar", "grams": 120, "removable": false},
+        {"ingredient": "sebze-suyu", "grams": 140, "removable": false},
+        {"ingredient": "krema", "grams": 40, "removable": true},
+        {"ingredient": "un", "grams": 8, "removable": true},
+        {"ingredient": "kitir-ekmek", "grams": 15, "removable": true},
+        {"ingredient": "limon", "grams": 15, "removable": true}
+      ]
+    },
+    {
+      "id": "menemen", "menu": "ana", "category": "kahvalti", "name": "Menemen",
+      "photo": {"src": "img/yemek/menemen.webp", "alt": "Menemen", "title": "Menemen in a sahan", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Menemen_in_a_sahan.jpg"},
+      "items": [
+        {"ingredient": "yumurta", "grams": 110, "removable": false},
+        {"ingredient": "domates", "grams": 150, "removable": false},
+        {"ingredient": "biber", "grams": 50, "removable": true},
+        {"ingredient": "tereyagi", "grams": 10, "removable": true},
+        {"ingredient": "tam-bugday-ekmegi", "grams": 50, "removable": true}
+      ]
+    },
+    {
+      "id": "sebzeli-omlet", "menu": "ana", "category": "kahvalti", "name": "Sebzeli omlet",
+      "photo": {"src": "img/yemek/sebzeli-omlet.webp", "alt": "Sebzeli omlet", "title": "Omelette-Plate", "author": "MaedaAkihiko", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Omelette-Plate.jpg"},
+      "items": [
+        {"ingredient": "yumurta", "grams": 150, "removable": false},
+        {"ingredient": "mantar", "grams": 40, "removable": true},
+        {"ingredient": "biber", "grams": 40, "removable": true},
+        {"ingredient": "ispanak", "grams": 30, "removable": true},
+        {"ingredient": "kasar", "grams": 25, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+      ]
+    },
+    {
+      "id": "yulaf-kasesi", "menu": "ana", "category": "kahvalti", "name": "Yulaf kâsesi",
+      "photo": {"src": "img/yemek/yulaf-kasesi.webp", "alt": "Yulaf kâsesi", "title": "Banana blueberry oatmeal", "author": "Shisma", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Banana_blueberry_oatmeal.jpg"},
+      "items": [
+        {"ingredient": "yulaf", "grams": 50, "removable": false},
+        {"ingredient": "sut", "grams": 180, "removable": true},
+        {"ingredient": "muz", "grams": 70, "removable": true},
+        {"ingredient": "cilek", "grams": 60, "removable": true},
+        {"ingredient": "ceviz", "grams": 12, "removable": true},
+        {"ingredient": "bal", "grams": 12, "removable": true}
+      ]
+    },
+    {
+      "id": "avokadolu-tost", "menu": "ana", "category": "kahvalti", "name": "Avokadolu tost",
+      "photo": {"src": "img/yemek/avokadolu-tost.webp", "alt": "Avokadolu tost", "title": "Avocado toast", "author": "Pequeño mar", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Avocado_toast.jpg"},
+      "items": [
+        {"ingredient": "tam-bugday-ekmegi", "grams": 80, "removable": false},
+        {"ingredient": "avokado", "grams": 80, "removable": false},
+        {"ingredient": "yumurta", "grams": 55, "removable": true},
+        {"ingredient": "ceri-domates", "grams": 40, "removable": true},
+        {"ingredient": "limon", "grams": 5, "removable": true}
+      ]
+    },
+    {
+      "id": "protein-pankek", "menu": "ana", "category": "kahvalti", "name": "Protein pankek",
+      "photo": {"src": "img/yemek/protein-pankek.webp", "alt": "Protein pankek", "title": "American Pancakes with banana and blueberries - Jonny's Goring Bar & Kitchen 2026-01-29", "author": "Andy Li", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:American_Pancakes_with_banana_and_blueberries_-_Jonny%27s_Goring_Bar_%26_Kitchen_2026-01-29.jpg"},
+      "items": [
+        {"ingredient": "yulaf", "grams": 40, "removable": false},
+        {"ingredient": "yumurta", "grams": 60, "removable": false},
+        {"ingredient": "protein-tozu", "grams": 25, "removable": false},
+        {"ingredient": "muz", "grams": 80, "removable": true},
+        {"ingredient": "yaban-mersini", "grams": 40, "removable": true},
+        {"ingredient": "bal", "grams": 10, "removable": true}
+      ]
+    },
+    {
+      "id": "firin-sutlac", "menu": "ana", "category": "tatli", "name": "Fırın sütlaç",
+      "photo": {"src": "img/yemek/firin-sutlac.webp", "alt": "Fırın sütlaç", "title": "Baked Rice Pudding 11.06.2025", "author": "Wiki leylek", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Baked_Rice_Pudding_11.06.2025.jpg"},
+      "items": [
+        {"ingredient": "sutlac", "grams": 200, "removable": false},
+        {"ingredient": "findik", "grams": 8, "removable": true},
+        {"ingredient": "tarcin", "grams": 1, "removable": true}
+      ]
+    },
+    {
+      "id": "kazandibi", "menu": "ana", "category": "tatli", "name": "Kazandibi",
+      "photo": {"src": "img/yemek/kazandibi.webp", "alt": "Kazandibi", "title": "Kazandibi Dessert", "author": "Garrett Ziegler", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Kazandibi_Dessert.jpg"},
+      "items": [
+        {"ingredient": "kazandibi", "grams": 170, "removable": false},
+        {"ingredient": "tarcin", "grams": 1, "removable": true}
+      ]
+    },
+    {
+      "id": "meyve-salatasi", "menu": "ana", "category": "tatli", "name": "Meyve salatası",
+      "photo": {"src": "img/yemek/meyve-salatasi.webp", "alt": "Meyve salatası", "title": "Fruit salad (1)", "author": "Renee Comet (Photographer)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Fruit_salad_(1).jpg"},
+      "items": [
+        {"ingredient": "elma", "grams": 60, "removable": false},
+        {"ingredient": "portakal", "grams": 60, "removable": false},
+        {"ingredient": "muz", "grams": 50, "removable": true},
+        {"ingredient": "cilek", "grams": 50, "removable": true},
+        {"ingredient": "kivi", "grams": 50, "removable": true}
+      ]
+    },
+    {
+      "id": "dondurmali-brownie", "menu": "ana", "category": "tatli", "name": "Dondurmalı brownie",
+      "photo": {"src": "img/yemek/dondurmali-brownie.webp", "alt": "Dondurmalı brownie", "title": "Brownie with ice cream", "author": "Alexjj0110", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Brownie_with_ice_cream.jpg"},
+      "items": [
+        {"ingredient": "brownie", "grams": 80, "removable": false},
+        {"ingredient": "vanilyali-dondurma", "grams": 60, "removable": true},
+        {"ingredient": "cikolata-sosu", "grams": 15, "removable": true},
+        {"ingredient": "cilek", "grams": 20, "removable": true}
+      ]
+    },
+    {
+      "id": "yogurtlu-meyve-kasesi", "menu": "ana", "category": "tatli", "name": "Yoğurtlu meyve kâsesi",
+      "photo": {"src": "img/yemek/yogurtlu-meyve-kasesi.webp", "alt": "Yoğurtlu meyve kâsesi", "title": "Seattle in July 2024 - 08", "author": "Another Believer", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Seattle_in_July_2024_-_08.jpg"},
+      "items": [
+        {"ingredient": "yogurt", "grams": 180, "removable": false},
+        {"ingredient": "cilek", "grams": 60, "removable": true},
+        {"ingredient": "muz", "grams": 50, "removable": true},
+        {"ingredient": "granola", "grams": 25, "removable": true},
+        {"ingredient": "bal", "grams": 8, "removable": true}
+      ]
+    },
+    {
+      "id": "chia-puding", "menu": "ana", "category": "tatli", "name": "Chia puding",
+      "photo": {"src": "img/yemek/chia-puding.webp", "alt": "Chia puding", "title": "Lima Region chia pudding (Unsplash)", "author": "Sebastián LP elmundoderabbitlp", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Lima_Region_chia_pudding_(Unsplash).jpg"},
+      "items": [
+        {"ingredient": "chia", "grams": 30, "removable": false},
+        {"ingredient": "badem-sutu", "grams": 180, "removable": false},
+        {"ingredient": "yaban-mersini", "grams": 40, "removable": true},
+        {"ingredient": "cilek", "grams": 40, "removable": true},
+        {"ingredient": "bal", "grams": 12, "removable": true}
+      ]
+    },
+    {
+      "id": "ayran", "menu": "ana", "category": "icecek", "name": "Ayran",
+      "photo": {"src": "img/yemek/ayran.webp", "alt": "Ayran", "title": "Selbst gemachter Ayran im original-türkischen Glas", "author": "Manfred&Barbara Aulbach", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Selbst_gemachter_Ayran_im_original-t%C3%BCrkischen_Glas.jpg"},
+      "items": [
+        {"ingredient": "ayran", "grams": 250, "removable": false}
+      ]
+    },
+    {
+      "id": "portakal-suyu", "menu": "ana", "category": "icecek", "name": "Taze portakal suyu",
+      "photo": {"src": "img/yemek/portakal-suyu.webp", "alt": "Taze portakal suyu", "title": "Orange juice 1 edit1", "author": "Agency of the United States Department of Agriculture Edited Version by: Arad", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg"},
+      "items": [
+        {"ingredient": "portakal-suyu", "grams": 250, "removable": false}
+      ]
+    },
+    {
+      "id": "muzlu-cilekli-smoothie", "menu": "ana", "category": "icecek", "name": "Muz ve çilekli smoothie",
+      "photo": {"src": "img/yemek/muzlu-cilekli-smoothie.webp", "alt": "Muz ve çilekli smoothie", "title": "Innocent Smoothie", "author": "Mx. Granger", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Innocent_Smoothie.jpg"},
+      "items": [
+        {"ingredient": "muz", "grams": 100, "removable": false},
+        {"ingredient": "cilek", "grams": 100, "removable": false},
+        {"ingredient": "sut", "grams": 150, "removable": true},
+        {"ingredient": "bal", "grams": 8, "removable": true}
+      ]
+    },
+    {
+      "id": "limonata", "menu": "ana", "category": "icecek", "name": "Ev yapımı limonata",
+      "photo": {"src": "img/yemek/limonata.webp", "alt": "Ev yapımı limonata", "title": "Lemonade - 27682817724", "author": "HarshLight", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Lemonade_-_27682817724.jpg"},
+      "items": [
+        {"ingredient": "limon-suyu", "grams": 50, "removable": false},
+        {"ingredient": "seker", "grams": 22, "removable": true},
+        {"ingredient": "nane", "grams": 2, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-tavuk-brokoli", "menu": "fit", "category": "protein", "name": "Tavuk ve brokoli",
+      "photo": {"src": "img/yemek/fit-tavuk-brokoli.webp", "alt": "Tavuk ve brokoli", "title": "Chicken breast with paprika and other spices, sauteed broccoli, and sauteed, sliced potato - Massachusetts", "author": "Daderot", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Chicken_breast_with_paprika_and_other_spices,_sauteed_broccoli,_and_sauteed,_sliced_potato_-_Massachusetts.jpg"},
+      "items": [
+        {"ingredient": "tavuk-gogsu", "grams": 180, "removable": false},
+        {"ingredient": "brokoli", "grams": 200, "removable": false},
+        {"ingredient": "zeytinyagi", "grams": 6, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-ton-yumurta", "menu": "fit", "category": "protein", "name": "Ton balıklı yumurta salatası",
+      "photo": {"src": "img/yemek/fit-ton-yumurta.webp", "alt": "Ton balıklı yumurta salatası", "title": "Tuna & Boiled Egg Caesar Salad", "author": "Sannidhishetty", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Tuna_%26_Boiled_Egg_Caesar_Salad.jpg"},
+      "items": [
+        {"ingredient": "ton-baligi", "grams": 125, "removable": false},
+        {"ingredient": "yumurta", "grams": 110, "removable": false},
+        {"ingredient": "yesillik", "grams": 80, "removable": true},
+        {"ingredient": "domates", "grams": 55, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-hindi-lor", "menu": "fit", "category": "protein", "name": "Hindi füme ve lor kâsesi",
+      "photo": {"src": "img/yemek/fit-hindi-lor.webp", "alt": "Hindi füme ve lor kâsesi", "title": "Liat Portal for Foodie Disorder - Israeli avocado salad dinner", "author": "HaJunkiyada", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Israeli_avocado_salad_dinner.jpg"},
+      "items": [
+        {"ingredient": "hindi-fume", "grams": 130, "removable": false},
+        {"ingredient": "lor", "grams": 130, "removable": false},
+        {"ingredient": "ceri-domates", "grams": 80, "removable": true},
+        {"ingredient": "salatalik", "grams": 80, "removable": true},
+        {"ingredient": "tam-bugday-ekmegi", "grams": 25, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-somon-kinoa", "menu": "fit", "category": "protein", "name": "Somonlu kinoa",
+      "photo": {"src": "img/yemek/fit-somon-kinoa.webp", "alt": "Somonlu kinoa", "title": "Spicy salmon on bed of arugula, \"pilaf\" of red beans and quinoa, and curried cauliflower サーモンのスパイス焼きとルッコラ、キヌアと赤豆のピラフもどき、カリフラワーのカレー炒め", "author": "naotakem", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Spicy_salmon_on_bed_of_arugula,_%22pilaf%22_of_red_beans_and_quinoa,_and_curried_cauliflower_%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3%E3%81%AE%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9%E7%84%BC%E3%81%8D%E3%81%A8%E3%83%AB%E3%83%83%E3%82%B3%E3%83%A9%E3%80%81%E3%82%AD%E3%83%8C%E3%82%A2%E3%81%A8%E8%B5%A4%E8%B1%86%E3%81%AE%E3%83%94%E3%83%A9%E3%83%95%E3%82%82%E3%81%A9%E3%81%8D%E3%80%81%E3%82%AB%E3%83%AA%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%81%AE%E3%82%AB%E3%83%AC%E3%83%BC%E7%82%92%E3%82%81.jpg"},
+      "items": [
+        {"ingredient": "somon", "grams": 155, "removable": false},
+        {"ingredient": "kinoa", "grams": 120, "removable": false},
+        {"ingredient": "ispanak", "grams": 60, "removable": true},
+        {"ingredient": "limon", "grams": 15, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-yogurtlu-kofte", "menu": "fit", "category": "protein", "name": "Yoğurtlu yağsız köfte",
+      "photo": {"src": "img/yemek/fit-yogurtlu-kofte.webp", "alt": "Yoğurtlu yağsız köfte", "title": "Tire köftesi", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Tire_k%C3%B6ftesi.jpg"},
+      "items": [
+        {"ingredient": "yagsiz-kofte", "grams": 190, "removable": false},
+        {"ingredient": "suzme-yogurt", "grams": 120, "removable": true},
+        {"ingredient": "kozlenmis-sebze", "grams": 125, "removable": true},
+        {"ingredient": "nane", "grams": 1, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-makarna-tavuk", "menu": "fit", "category": "karbonhidrat", "name": "Tam buğday makarna ve tavuk",
+      "photo": {"src": "img/yemek/fit-makarna-tavuk.webp", "alt": "Tam buğday makarna ve tavuk", "title": "Fresh Chicken in Tomato Sauce Pasta", "author": "Ralff Nestor Nacor", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Fresh_Chicken_in_Tomato_Sauce_Pasta.jpg"},
+      "items": [
+        {"ingredient": "tam-bugday-makarna", "grams": 220, "removable": false},
+        {"ingredient": "tavuk-gogsu", "grams": 125, "removable": false},
+        {"ingredient": "domates-sosu", "grams": 80, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-bulgur-nohut", "menu": "fit", "category": "karbonhidrat", "name": "Bulgur ve nohut",
+      "photo": {"src": "img/yemek/fit-bulgur-nohut.webp", "alt": "Bulgur ve nohut", "title": "Nohut yahni and bulgur", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Nohut_yahni_and_bulgur.jpg"},
+      "items": [
+        {"ingredient": "bulgur", "grams": 235, "removable": false},
+        {"ingredient": "nohut", "grams": 130, "removable": false},
+        {"ingredient": "domates", "grams": 75, "removable": true},
+        {"ingredient": "maydanoz", "grams": 5, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-tatli-patates-tavuk", "menu": "fit", "category": "karbonhidrat", "name": "Tatlı patates ve tavuk",
+      "photo": {"src": "img/yemek/fit-tatli-patates-tavuk.webp", "alt": "Tatlı patates ve tavuk", "title": "Chicken piccata, rainbow salad with beets and blood orange, sweet potato puree, and roasted cauliflower with pesto - Boston, MA", "author": "Daderot", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:Chicken_piccata,_rainbow_salad_with_beets_and_blood_orange,_sweet_potato_puree,_and_roasted_cauliflower_with_pesto_-_Boston,_MA.jpg"},
+      "items": [
+        {"ingredient": "tatli-patates", "grams": 235, "removable": false},
+        {"ingredient": "tavuk-gogsu", "grams": 160, "removable": false},
+        {"ingredient": "yesillik", "grams": 50, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-yulaf-muz", "menu": "fit", "category": "karbonhidrat", "name": "Yulaf ve muz",
+      "photo": {"src": "img/yemek/fit-yulaf-muz.webp", "alt": "Yulaf ve muz", "title": "Banana Oatmeal Breakfast Bowl (44302857265)", "author": "Ella Olsson from Stockholm, Sweden", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Banana_Oatmeal_Breakfast_Bowl_(44302857265).jpg"},
+      "items": [
+        {"ingredient": "yulaf", "grams": 70, "removable": false},
+        {"ingredient": "muz", "grams": 100, "removable": false},
+        {"ingredient": "sut", "grams": 155, "removable": true},
+        {"ingredient": "tarcin", "grams": 1, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-avokadolu-omlet", "menu": "fit", "category": "keto", "name": "Avokadolu omlet",
+      "photo": {"src": "img/yemek/fit-avokadolu-omlet.webp", "alt": "Avokadolu omlet", "title": "Tips Roadside - March 2022 - Sarah Stierch 02", "author": "Missvain", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Tips_Roadside_-_March_2022_-_Sarah_Stierch_02.jpg"},
+      "items": [
+        {"ingredient": "yumurta", "grams": 145, "removable": false},
+        {"ingredient": "avokado", "grams": 85, "removable": false},
+        {"ingredient": "ispanak", "grams": 42, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 4, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-kabak-bolonez", "menu": "fit", "category": "keto", "name": "Kabak spagetti bolonez",
+      "photo": {"src": "img/yemek/fit-kabak-bolonez.webp", "alt": "Kabak spagetti bolonez", "title": "Zucchini noodles (zoodles) with chicken Italian sausage and spaghetti sauce. On the side is chicken sopas (Filipino chicken noodle soup) -keroscookingadventures", "author": "Kristin", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Zucchini_noodles_(zoodles)_with_chicken_Italian_sausage_and_spaghetti_sauce._On_the_side_is_chicken_sopas_(Filipino_chicken_noodle_soup)_-keroscookingadventures.jpg"},
+      "items": [
+        {"ingredient": "kabak", "grams": 250, "removable": false},
+        {"ingredient": "bolonez-sos", "grams": 215, "removable": false},
+        {"ingredient": "parmesan", "grams": 15, "removable": true},
+        {"ingredient": "feslegen", "grams": 3, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-karnabahar-biftek", "menu": "fit", "category": "keto", "name": "Karnabahar pilavlı biftek",
+      "photo": {"src": "img/yemek/fit-karnabahar-biftek.webp", "alt": "Karnabahar pilavlı biftek", "title": "Liat Portal for Foodie Disorder - Sirloin steak with Tu B’Shvat vegetables", "author": "HaJunkiyada", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Sirloin_steak_with_Tu_B%E2%80%99Shvat_vegetables.jpg"},
+      "items": [
+        {"ingredient": "biftek", "grams": 180, "removable": false},
+        {"ingredient": "karnabahar-pilavi", "grams": 185, "removable": false},
+        {"ingredient": "tereyagi", "grams": 8, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-somon-ispanak", "menu": "fit", "category": "keto", "name": "Somon ve ıspanak",
+      "photo": {"src": "img/yemek/fit-somon-ispanak.webp", "alt": "Somon ve ıspanak", "title": "Savory Cedar Salmon, Applebee's", "author": "ray_explores", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Savory_Cedar_Salmon,_Applebee%27s.jpg"},
+      "items": [
+        {"ingredient": "somon", "grams": 180, "removable": false},
+        {"ingredient": "ispanak", "grams": 160, "removable": false},
+        {"ingredient": "zeytinyagi", "grams": 7, "removable": true},
+        {"ingredient": "limon", "grams": 15, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-mercimek-kinoa", "menu": "fit", "category": "vegan", "name": "Mercimekli kinoa bowl",
+      "photo": {"src": "img/yemek/fit-mercimek-kinoa.webp", "alt": "Mercimekli kinoa bowl", "title": "Couscous and lentil salad (3658113458)", "author": "Karen and Brad Emerson", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Couscous_and_lentil_salad_(3658113458).jpg"},
+      "items": [
+        {"ingredient": "kirmizi-mercimek", "grams": 140, "removable": false},
+        {"ingredient": "kinoa", "grams": 165, "removable": false},
+        {"ingredient": "havuc", "grams": 50, "removable": true},
+        {"ingredient": "yesillik", "grams": 40, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 7, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-nohut-ispanak-kori", "menu": "fit", "category": "vegan", "name": "Nohut ve ıspanak köri",
+      "photo": {"src": "img/yemek/fit-nohut-ispanak-kori.webp", "alt": "Nohut ve ıspanak köri", "title": "Spinach-Chickpea Curry (3117324894)", "author": "Kari Sullivan from Austin, TX", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "source": "https://commons.wikimedia.org/wiki/File:Spinach-Chickpea_Curry_(3117324894).jpg"},
+      "items": [
+        {"ingredient": "nohut", "grams": 185, "removable": false},
+        {"ingredient": "ispanak", "grams": 150, "removable": false},
+        {"ingredient": "domates-sosu", "grams": 85, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 4, "removable": true},
+        {"ingredient": "sogan", "grams": 20, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-tofu-sote", "menu": "fit", "category": "vegan", "name": "Tofu sebze sote",
+      "photo": {"src": "img/yemek/fit-tofu-sote.webp", "alt": "Tofu sebze sote", "title": "Tofu and Broccoli 1", "author": "Miscellaneous contributor", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Tofu_and_Broccoli_1.jpg"},
+      "items": [
+        {"ingredient": "tofu", "grams": 215, "removable": false},
+        {"ingredient": "biber", "grams": 75, "removable": true},
+        {"ingredient": "brokoli", "grams": 100, "removable": true},
+        {"ingredient": "soya-sosu", "grams": 15, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 5, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-edamame-salata", "menu": "fit", "category": "vegan", "name": "Edamame salata",
+      "photo": {"src": "img/yemek/fit-edamame-salata.webp", "alt": "Edamame salata", "title": "Corn And Edamame Sesame Salad (140491193)", "author": "J Doll", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0", "source": "https://commons.wikimedia.org/wiki/File:Corn_And_Edamame_Sesame_Salad_(140491193).jpeg"},
+      "items": [
+        {"ingredient": "edamame", "grams": 165, "removable": false},
+        {"ingredient": "yesillik", "grams": 60, "removable": true},
+        {"ingredient": "salatalik", "grams": 60, "removable": true},
+        {"ingredient": "havuc", "grams": 41, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 7, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-sebze-corbasi", "menu": "fit", "category": "dusuk", "name": "Sebze çorbası ve yoğurt",
+      "photo": {"src": "img/yemek/fit-sebze-corbasi.webp", "alt": "Sebze çorbası ve yoğurt", "title": "Traditional Vegetable Soup from Argentina", "author": "Horacio Cambeiro", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Traditional_Vegetable_Soup_from_Argentina.jpg"},
+      "items": [
+        {"ingredient": "sebze-suyu", "grams": 200, "removable": false},
+        {"ingredient": "havuc", "grams": 80, "removable": false},
+        {"ingredient": "kabak", "grams": 105, "removable": false},
+        {"ingredient": "brokoli", "grams": 85, "removable": false},
+        {"ingredient": "zeytinyagi", "grams": 6, "removable": true},
+        {"ingredient": "yogurt", "grams": 165, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-levrek-roka", "menu": "fit", "category": "dusuk", "name": "Levrek ve roka",
+      "photo": {"src": "img/yemek/fit-levrek-roka.webp", "alt": "Levrek ve roka", "title": "Sea bass fillet at the White Hart Inn, Moreton, Essex, England", "author": "Acabashi", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Sea_bass_fillet_at_the_White_Hart_Inn,_Moreton,_Essex,_England.jpg"},
+      "items": [
+        {"ingredient": "levrek", "grams": 205, "removable": false},
+        {"ingredient": "roka", "grams": 60, "removable": false},
+        {"ingredient": "ceri-domates", "grams": 65, "removable": true},
+        {"ingredient": "limon", "grams": 16, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 7, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-enginar", "menu": "fit", "category": "dusuk", "name": "Zeytinyağlı enginar",
+      "photo": {"src": "img/yemek/fit-enginar.webp", "alt": "Zeytinyağlı enginar", "title": "Enginar", "author": "E4024", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Enginar.jpg"},
+      "items": [
+        {"ingredient": "enginar", "grams": 180, "removable": false},
+        {"ingredient": "havuc", "grams": 40, "removable": true},
+        {"ingredient": "bezelye", "grams": 42, "removable": true},
+        {"ingredient": "zeytinyagi", "grams": 9, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-mucver", "menu": "fit", "category": "dusuk", "name": "Fırında mücver",
+      "photo": {"src": "img/yemek/fit-mucver.webp", "alt": "Fırında mücver", "title": "Mücver - Etci Kitchen 2025-09-22", "author": "Andy Li", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "source": "https://commons.wikimedia.org/wiki/File:M%C3%BCcver_-_Etci_Kitchen_2025-09-22.jpg"},
+      "items": [
+        {"ingredient": "kabak", "grams": 195, "removable": false},
+        {"ingredient": "yumurta", "grams": 70, "removable": false},
+        {"ingredient": "un", "grams": 18, "removable": false},
+        {"ingredient": "beyaz-peynir", "grams": 25, "removable": true},
+        {"ingredient": "yogurt", "grams": 40, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-chia-puding", "menu": "fit", "category": "atistirmalik", "name": "Chia puding",
+      "photo": {"src": "img/yemek/fit-chia-puding.webp", "alt": "Chia puding", "title": "Chia Seed Pudding in a cup", "author": "Gogerr", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Chia_Seed_Pudding_in_a_cup.jpg"},
+      "items": [
+        {"ingredient": "chia", "grams": 37, "removable": false},
+        {"ingredient": "badem-sutu", "grams": 170, "removable": false},
+        {"ingredient": "yaban-mersini", "grams": 50, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-protein-yogurt", "menu": "fit", "category": "atistirmalik", "name": "Proteinli yoğurt kâsesi",
+      "photo": {"src": "img/yemek/fit-protein-yogurt.webp", "alt": "Proteinli yoğurt kâsesi", "title": "Parfaits at Harvest Table - February 2023 - Sarah Stierch", "author": "Missvain", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0", "source": "https://commons.wikimedia.org/wiki/File:Parfaits_at_Harvest_Table_-_February_2023_-_Sarah_Stierch.jpg"},
+      "items": [
+        {"ingredient": "suzme-yogurt", "grams": 160, "removable": false},
+        {"ingredient": "protein-tozu", "grams": 15, "removable": false},
+        {"ingredient": "cilek", "grams": 80, "removable": true},
+        {"ingredient": "yaban-mersini", "grams": 28, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-elma-tarcin", "menu": "fit", "category": "atistirmalik", "name": "Fırında elma ve tarçın",
+      "photo": {"src": "img/yemek/fit-elma-tarcin.webp", "alt": "Fırında elma ve tarçın", "title": "Food in Catalonia 05", "author": "Kritzolina", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Food_in_Catalonia_05.jpg"},
+      "items": [
+        {"ingredient": "elma", "grams": 190, "removable": false},
+        {"ingredient": "tarcin", "grams": 2, "removable": false},
+        {"ingredient": "ceviz", "grams": 7, "removable": true}
+      ]
+    },
+    {
+      "id": "fit-hurma-toplari", "menu": "fit", "category": "atistirmalik", "name": "Hurmalı enerji topları",
+      "photo": {"src": "img/yemek/fit-hurma-toplari.webp", "alt": "Hurmalı enerji topları", "title": "Chokladbollar", "author": "No machine-readable author provided. Stefan w~commonswiki assumed (based on copyright claims).", "license": "CC BY 2.5", "licenseUrl": "https://creativecommons.org/licenses/by/2.5", "source": "https://commons.wikimedia.org/wiki/File:Chokladbollar.jpg"},
+      "items": [
+        {"ingredient": "hurma", "grams": 36, "removable": false},
+        {"ingredient": "yulaf", "grams": 11, "removable": false},
+        {"ingredient": "findik", "grams": 8, "removable": true},
+        {"ingredient": "kakao", "grams": 3, "removable": true}
+      ]
+    }
   ]
 }
